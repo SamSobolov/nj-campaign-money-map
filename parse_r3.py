@@ -7,6 +7,7 @@ has an original and an amendment, the latest-filed one wins.
 """
 import glob, json, re, sys
 from datetime import datetime
+from multiprocessing import Pool
 import pdfplumber
 
 COUNTIES = ["Atlantic", "Bergen", "Burlington", "Camden", "Cape May", "Cumberland", "Essex", "Gloucester", "Hudson",
@@ -99,7 +100,7 @@ def parse_report(path):
         "contributions": [], "expenses": [], "accounts": [],
     }
     # per-account balances from the Depository Summary
-    for m in re.finditer(r"Account Name Asset Type\s*\n([^\n]+)\n(?:.*\n){0,8}?.*?(\*{4}\d{4})\s*\n"
+    for m in re.finditer(r"Account Name Asset Type\s*\n([^\n]+)\n(?:.*\n){0,8}?.*?(\*{4}\w{4})\s*\n"
                          r"Opening Balance Deposits Disbursements Closing Balance\s*\n"
                          r"(\(?\$[\d,.]+\)?) (\(?\$[\d,.]+\)?) (\(?\$[\d,.]+\)?) (\(?\$[\d,.]+\)?)", full):
         rep["accounts"].append({"name": re.sub(r"\s+(Depository|Investment|Other)\b.*$", "", m.group(1)).strip(), "number": m.group(2),
@@ -235,16 +236,31 @@ def parse_report(path):
                     else:
                         mode = "addr"; cur["address"] = (cur["address"] + " " + part).strip()
     flush()
+    # Some filers itemize their small gifts in Schedule 1 and also report them as the "$200 or less"
+    # lump sum. Take the overlap out of the lump sum so total raised doesn't count it twice.
+    m = re.search(r"2\. Monetary Contributions \(In Excess.*?(\$[\d,]+\.\d{2})", full, re.S)
+    if m:
+        over = round(sum(c["amount"] for c in rep["contributions"] if not c["inKind"]) - money(m.group(1)), 2)
+        if 0 < over <= rep["unitemized"]:
+            rep["unitemized"] = round(rep["unitemized"] - over, 2)
+            rep["itemizedSmall"] = over
     return rep
+
+
+def _safe_parse(f):
+    try:
+        return f, parse_report(f), None
+    except Exception as e:  # report the file and keep going
+        return f, None, repr(e)
 
 
 def main(src, out):
     reports = []
-    for f in sorted(glob.glob(src + "/*.pdf")):
-        try:
-            r = parse_report(f)
-        except Exception as e:  # report the file and keep going
-            print("FAILED", f, e); continue
+    with Pool(4) as pool:
+        parsed = pool.map(_safe_parse, sorted(glob.glob(src + "/*.pdf")), chunksize=1)
+    for f, r, err in parsed:
+        if err:
+            print("FAILED", f, err); continue
         if not r or r["year"] != 2026:
             continue
         county, party = committee_of(r["committee"])

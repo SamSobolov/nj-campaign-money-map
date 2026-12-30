@@ -14,10 +14,10 @@ An interactive map of New Jersey political party fundraising and spending, built
 
 | Layer | Source | Period | Status |
 |---|---|---|---|
-| County party committees | ELEC Form R-3 quarterly reports | 2026 Q1–Q2 | Loaded (79 reports) |
+| County party committees | ELEC Form R-3 quarterly reports | 2026 Q1–Q3 | Loaded (122 reports) |
 | Legislative districts | Candidate and joint committee reports | 2027 primary cycle | Not loaded yet |
 
-No filings were in the data for Hudson GOP, Warren Dem, or Cape May GOP Q1.
+ELEC lists no quarterly reports for Warren Dem, or for Cape May GOP Q1. Filings are current as of December 30, 2026.
 
 ## Spreadsheet export
 
@@ -46,10 +46,12 @@ python3 assemble.py                                   # write docs/index.html
   Schedules 8, 10 and 11 as expenditures, using each word's position on the page to separate columns. Sub-payee
   breakdowns are skipped so nothing is counted twice. Voided checks are kept as negative amounts, as filed.
 - **Amendments.** When a quarter has an original and an amended report, the latest amendment is used.
-- **Reconciliation.** 77 of 79 reports match their cover-page totals to the cent. The two Monmouth Democratic reports
+- **Reconciliation.** 119 of 122 reports match their cover-page totals to the cent. The three Monmouth Democratic reports
   differ by a few hundred dollars because the filer's own candidate allocations don't sum to the checks written; the
   check amounts are shown as filed.
 - **Cash on hand** is the report's closing balance; per-account balances come from the Depository Summary.
+- **Small gifts listed twice.** Burlington GOP Q3 itemizes its small gifts and also reports them as the "$200 or less" lump
+  sum. The overlap ($1,483.72) is counted once.
 - **Total raised** includes unitemized contributions ($200 or less) from Table I. Averages and contributor counts use
   itemized contributions only.
 
@@ -73,6 +75,6 @@ python3 assemble.py                                   # write docs/index.html
 | `parse_r3.py`, `check_r3.py`, `build_data.py`, `assemble.py` | Data pipeline |
 | `data/site_data.json` | Data the site embeds |
 | `data/bucket_mapping.csv` | Every ELEC purpose and the bucket it was assigned |
-| `reports/county/` | Source ELEC R-3 PDFs, named by ELEC filing number |
+| `reports/county/` | Source ELEC R-3 PDFs, named by ELEC filing number (the original Q1–Q2 set; later filings are on ELEC's site) |
 | `geo/build_geo.py`, `geo.json` | Map shapes from Census 2023 cartographic boundary files |
 | `SPEC.md` | Product spec |

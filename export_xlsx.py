@@ -35,7 +35,7 @@ summary.title = "Summary"
 S_HEAD = ["County", "Party", "Committee", "Quarter", "Filed", "Amendment", "ELEC filing #", "Opening balance",
           "Total receipts", "Unitemized ($200 or less)", "Itemized contributions", "# contributions",
           "Total expenditures (filed)", "# expenditures", "Closing balance (cash on hand)", "Tab"]
-summary.append(["NJ Campaign Money Map: county party committees, 2026 Q1–Q2 (ELEC Form R-3)"])
+summary.append([f"NJ Campaign Money Map: county party committees, {D['period']} (ELEC Form R-3)"])
 summary["A1"].font = TITLE
 summary.append(["One tab per committee per quarter. Individuals' home addresses are omitted. Source PDFs and parser: "
                 "github.com/SamSobolov/nj-campaign-money-map"])
@@ -127,7 +127,7 @@ widths(key, {1: 26, 2: 60, 3: 14, 4: 14})
 
 notes = wb.create_sheet("Notes")
 for line in [
-    "Source: NJ ELEC Form R-3 quarterly reports for county party committees, 2026 Q1–Q2.",
+    f"Source: NJ ELEC Form R-3 quarterly reports for county party committees, {D['period']}.",
     "Contributions = Schedule 1 (monetary, over $200) and Schedule 2 (in-kind). Unitemized ($200 or less) appears only as a total.",
     "Expenditures = Schedules 8 (operating), 10 (contributions to candidates/committees) and 11 (on behalf of candidates). Sub-payee breakdowns are not repeated.",
     "Voided checks appear as negative amounts, as filed. When a quarter was amended, the latest amendment is used.",

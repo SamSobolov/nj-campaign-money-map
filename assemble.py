@@ -4,7 +4,7 @@
   index.html       Claude Artifact build (the artifact host adds its own <head>)
   preview.html     local check
 """
-import os, re
+import json, os, re
 
 s = open("src.html").read()
 # Google Sheet export link (data/sheet_url.txt); the button is removed until the sheet exists
@@ -12,7 +12,7 @@ sheet_url = open("data/sheet_url.txt").read().strip() if os.path.exists("data/sh
 if not sheet_url:
     s = re.sub(r'\s*<a class="sheet-btn".*?</a>', "", s, flags=re.S)
 page = (s.replace("__GEO__", open("geo.json").read()).replace("__DATA__", open("data/site_data.json").read())
-         .replace("__SHEET_URL__", sheet_url))
+         .replace("__SHEET_URL__", sheet_url).replace("__PERIOD__", json.load(open("data/site_data.json"))["period"]))
 
 HEAD = """<!doctype html>
 <html lang="en">

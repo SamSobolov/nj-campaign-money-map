@@ -71,12 +71,12 @@ def main():
         bal = {a["number"]: a for a in r["accounts"]}
 
         def ent_for(account_str):
-            m = re.search(r"\*{4}\d{4}", account_str or "")
+            m = re.search(r"\*{4}\w{4}", account_str or "")
             num = m.group(0) if m else (r["accounts"][0]["number"] if r["accounts"] else "main")
             eid = f'CO-{r["county"]}-{r["party"]}-{num}'
             e = entities.get(eid)
             if not e:
-                label = bal[num]["name"] if num in bal else re.sub(r"\s*\*{4}\d{4}", "", account_str or "Main account")
+                label = bal[num]["name"] if num in bal else re.sub(r"\s*\*{4}\w{4}", "", account_str or "Main account")
                 e = entities[eid] = {"id": eid, "name": com["name"], "account": f"{title(label)} {num}".strip(),
                                      "type": "County Committee", "party": r["party"], "ld": "", "county": r["county"],
                                      "cashOnHand": 0, "asOf": "", "_q": 0}
@@ -101,7 +101,9 @@ def main():
                                  "q": r["quarter"]})
     for e in entities.values():
         e.pop("_q")
-    out = {"source": "ELEC Form R-3 quarterly reports, 2026 Q1–Q2", "key": KEY,
+    qs = sorted({r["quarter"] for r in reports})
+    period = f"2026 Q{qs[0]}" + (f"–Q{qs[-1]}" if len(qs) > 1 else "")
+    out = {"source": f"ELEC Form R-3 quarterly reports, {period}", "period": period, "key": KEY,
            "committees": committees, "entities": list(entities.values()),
            "contributions": contributions, "expenditures": expenditures}
     json.dump(out, open("data/site_data.json", "w"), separators=(",", ":"))

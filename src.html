@@ -181,7 +181,7 @@ tr.sub td:first-child { padding-left: 28px; }
   <header class="bar">
     <div class="brand">
       <h1>NJ Campaign Money Map</h1>
-      <small id="periodNote">ELEC Form R-3 reports · County party committees · 2026 Q1–Q2</small>
+      <small id="periodNote">ELEC Form R-3 reports · County party committees · __PERIOD__</small>
     </div>
     <div class="ctl"><span class="ctl-label">Party</span>
       <div class="seg party" role="group" aria-label="Party">
@@ -367,7 +367,7 @@ function renderPanel() {
   const has = ents.length > 0;
   panel.innerHTML = `
     <div class="p-head">
-      <div class="p-title"><div><h2>${esc(title)}<span class="party-chip">${partyName}</span></h2><div class="sub">${S.layer === "ld" ? "Candidate election funds + joint committee · 2027 primary cycle" : "County party committee · 2026 Q1–Q2 · ELEC Form R-3"}</div></div>
+      <div class="p-title"><div><h2>${esc(title)}<span class="party-chip">${partyName}</span></h2><div class="sub">${S.layer === "ld" ? "Candidate election funds + joint committee · 2027 primary cycle" : "County party committee · __PERIOD__ · ELEC Form R-3"}</div></div>
         <button class="x" id="close" aria-label="Close">×</button></div>
       ${switcher}${note}
       ${has ? `<div><div class="seg" role="group" aria-label="Report side"><button data-side="c" aria-pressed="${S.side === "c"}">Contributions</button><button data-side="e" aria-pressed="${S.side === "e"}">Expenditures</button></div></div>` : ""}
@@ -511,7 +511,7 @@ function renderExpend(body) {
   body.innerHTML = `
     <div class="kpis" style="--cols:4">
       <div class="kpi hl"><span class="k">Cash on hand</span><span class="v">${usd(coh)}</span><span class="s">as of ${fdate(asOf)}</span></div>
-      <div class="kpi"><span class="k">Total spent</span><span class="v">${usd(total)}</span><span class="s">2026 Q1–Q2</span></div>
+      <div class="kpi"><span class="k">Total spent</span><span class="v">${usd(total)}</span><span class="s">__PERIOD__</span></div>
       <div class="kpi"><span class="k">Expenditures</span><span class="v">${rows.length.toLocaleString()}</span><span class="s">line items</span></div>
       <div class="kpi"><span class="k">Vendors</span><span class="v">${vendors.length}</span><span class="s">after merging names</span></div>
     </div>

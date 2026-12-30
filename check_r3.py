@@ -13,7 +13,7 @@ for r in d['reports']:
     c1=sum(c['amount'] for c in r['contributions'] if not c['inKind']); f1=line(r'2\. Monetary Contributions \(In Excess')
     c2=sum(c['amount'] for c in r['contributions'] if c['inKind']); f2=line(r'4\. In-kind contributions, more than')
     bad=[f"S{k} parsed {s[k]:,.2f} filed {filed[k]:,.2f}" for k in (8,10,11) if abs(s[k]-filed[k])>0.5]
-    if abs(c1-f1)>0.5: bad.append(f"S1 parsed {c1:,.2f} filed {f1:,.2f}")
+    if abs(c1-f1-r.get('itemizedSmall',0))>0.5: bad.append(f"S1 parsed {c1:,.2f} filed {f1:,.2f}")
     if abs(c2-f2)>0.5: bad.append(f"S2 parsed {c2:,.2f} filed {f2:,.2f}")
     if bad: print(r['county'],r['party'],'Q%d'%r['quarter'],r['file'],'; '.join(bad))
     else: ok+=1
