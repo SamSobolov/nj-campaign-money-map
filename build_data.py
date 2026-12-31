@@ -56,6 +56,9 @@ QEND = {1: "2026-03-31", 2: "2026-06-30", 3: "2026-09-30", 4: "2026-12-31"}
 
 
 QDAY = {1: "03-31", 2: "06-30", 3: "09-30", 4: "12-31"}
+# ELEC doesn't record who left office or isn't running; these are set by hand (ELEC entity number: label)
+FORMER = {"460922": "Former State Senator"}      # Nellie Pou, LD 35
+DISPLAY_NAMES = {"POU, NELLI": "Nellie Pou"}     # misspelled in ELEC's index; her committee uses Nellie
 # joint committees whose filed name doesn't contain each member's surname as ELEC lists it
 JOINT_MEMBERS = {"OWEN SAUICKE & CLIFTON": ["HENRY, OWEN", "SAUICKIE, ALEXANDER", "CLIFTON, ROBERT"]}
 
@@ -186,7 +189,9 @@ def legislative(contributions, expenditures):
                "first": f"Q{rs[0]['quarter']} {rs[0]['year']}" if rs else "",
                "last": f"Q{rs[-1]['quarter']} {rs[-1]['year']}" if rs else "", "elecName": e["name"], "listed": len(e["reports"]), "opened": bool(set(e["allForms"]) & {"D-1", "A-1"})}
         if not joint:
-            ent["candidate"], ent["office"] = person(e["name"]), title(e["office"])
+            ent["candidate"], ent["office"] = DISPLAY_NAMES.get(e["name"]) or person(e["name"]), title(e["office"])
+            if e["entityId"] in FORMER:
+                ent["former"] = FORMER[e["entityId"]]
         ents.append(ent)
         add_rows(ent["id"], rs, contributions, expenditures)
     for j in (e for e in ents if e["type"] == "Joint"):
@@ -214,6 +219,7 @@ def legislative(contributions, expenditures):
     for e in kept:
         e.pop("elecName"); e.pop("listed"); e.pop("opened")
     kept += prior
+    kept.sort(key=lambda e: "former" in e)      # listed last, so never the one a district opens on
     rs = [(r["year"], r["quarter"]) for r in parsed["reports"]]
     return kept, {"year": parsed["year"], "through": "Q{1} {0}".format(*max(rs)) if rs else "",
                   "notFiled": [{"ld": a, "party": b, "candidate": c} for a, b, c in none]}
