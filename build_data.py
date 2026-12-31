@@ -56,8 +56,24 @@ QEND = {1: "2026-03-31", 2: "2026-06-30", 3: "2026-09-30", 4: "2026-12-31"}
 
 
 QDAY = {1: "03-31", 2: "06-30", 3: "09-30", 4: "12-31"}
-# ELEC doesn't record who left office or isn't running; these are set by hand (ELEC entity number: label)
-FORMER = {"460922": "Former State Senator"}      # Nellie Pou, LD 35
+# People left off the map although ELEC still lists an account: they lost their most recent run for the
+# Legislature, or moved to another office. ELEC doesn't record either, so this is kept by hand from the
+# state's official results (checked 2026-12-31). Delete a line to bring someone back.
+LEFT_OFF = {
+    (35, "D", "Nellie Pou"): "elected to Congress",
+    (2, "R", "Claire Swift"): "lost 2025 general",
+    (13, "D", "Jason M Corley Sr"): "lost 2025 general",
+    (16, "R", "Catherine Payne"): "lost 2025 general",
+    (23, "D", "Guy Citron"): "lost 2025 general",
+    (23, "D", "Tyler Powell"): "lost 2025 general",
+    (25, "R", "Christian E Barranco"): "lost 2025 general",
+    (38, "R", "Barry C Wilkes"): "lost 2025 general",
+    (16, "R", "Michael Pappas"): "lost 2023 Senate general",
+    (3, "R", "Edward R Durr Jr"): "lost 2023 Senate general",
+    (26, "R", "Thomas Mastrangelo"): "lost 2023 Senate primary",
+    (16, "R", "Jeffrey E Grant"): "lost 2021 Senate primary",
+    (28, "D", "Quadir Selby"): "lost 2021 Senate general",
+}
 DISPLAY_NAMES = {"POU, NELLI": "Nellie Pou"}     # misspelled in ELEC's index; her committee uses Nellie
 # joint committees whose filed name doesn't contain each member's surname as ELEC lists it
 JOINT_MEMBERS = {"OWEN SAUICKE & CLIFTON": ["HENRY, OWEN", "SAUICKIE, ALEXANDER", "CLIFTON, ROBERT"]}
@@ -190,8 +206,6 @@ def legislative(contributions, expenditures):
                "last": f"Q{rs[-1]['quarter']} {rs[-1]['year']}" if rs else "", "elecName": e["name"], "listed": len(e["reports"]), "opened": bool(set(e["allForms"]) & {"D-1", "A-1"})}
         if not joint:
             ent["candidate"], ent["office"] = DISPLAY_NAMES.get(e["name"]) or person(e["name"]), title(e["office"])
-            if e["entityId"] in FORMER:
-                ent["former"] = FORMER[e["entityId"]]
         ents.append(ent)
         add_rows(ent["id"], rs, contributions, expenditures)
     for j in (e for e in ents if e["type"] == "Joint"):
@@ -219,7 +233,19 @@ def legislative(contributions, expenditures):
     for e in kept:
         e.pop("elecName"); e.pop("listed"); e.pop("opened")
     kept += prior
-    kept.sort(key=lambda e: "former" in e)      # listed last, so never the one a district opens on
+    who = lambda e: (e["ld"], e["party"], e["candidate"])
+    unused = set(LEFT_OFF) - {who(e) for e in kept if e["type"] == "Candidate"} - set(none)
+    assert not unused, f"LEFT_OFF names not found: {unused}"
+    gone = {e["id"] for e in kept if e["type"] == "Candidate" and who(e) in LEFT_OFF}
+    for j in (e for e in kept if e["type"] == "Joint" and gone & set(e["members"])):
+        j.setdefault("of", len(j["members"]))     # everyone still shown keeps the same share
+        j["members"] = [m for m in j["members"] if m not in gone]
+        if not j["members"]:
+            gone.add(j["id"])
+    kept = [e for e in kept if e["id"] not in gone]
+    none = [n for n in none if n not in LEFT_OFF]
+    for rows in (contributions, expenditures):
+        rows[:] = [r for r in rows if r["entityId"] not in gone]
     rs = [(r["year"], r["quarter"]) for r in parsed["reports"]]
     return kept, {"year": parsed["year"], "through": "Q{1} {0}".format(*max(rs)) if rs else "",
                   "notFiled": [{"ld": a, "party": b, "candidate": c} for a, b, c in none]}

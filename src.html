@@ -324,7 +324,7 @@ function drawMap() {
     p.setAttribute("tabindex", "0");
     const label = S.layer === "ld" ? `Legislative District ${f.id}` : `${f.id} County`;
     p.setAttribute("aria-label", `${label}: ${totals[i] != null ? usd(totals[i]) + " cash on hand" : "no filings yet"}`);
-    p.addEventListener("mousemove", ev => { tip.hidden = false; tip.innerHTML = `<b>${esc(label)}</b>${totals[i] != null ? usd(totals[i]) + " cash on hand" : "No filings yet"}`; tip.style.left = Math.min(ev.clientX + 14, innerWidth - tip.offsetWidth - 8) + "px"; tip.style.top = (ev.clientY + 14) + "px"; });
+    p.addEventListener("mousemove", ev => { tip.hidden = false; tip.innerHTML = `<b>${esc(label)}</b>${totals[i] != null ? usd(totals[i]) + " cash on hand" : S.layer === "ld" ? "No reports to show" : "No filings yet"}`; tip.style.left = Math.min(ev.clientX + 14, innerWidth - tip.offsetWidth - 8) + "px"; tip.style.top = (ev.clientY + 14) + "px"; });
     p.addEventListener("mouseleave", () => tip.hidden = true);
     p.addEventListener("click", () => openGeo(f.id));
     p.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); openGeo(f.id); } });
@@ -340,7 +340,7 @@ function drawMap() {
   lg.innerHTML = `<div class="t">Cash on hand · ${S.party === "D" ? "Democratic" : "Republican"}</div>
     <div class="ramp">${ramp.map(v => `<span style="background:var(${v})"></span>`).join("")}</div>
     <div class="ticks num"><span>${short(bounds[0])}</span><span>${short(bounds[5])}</span></div>
-    <div class="none"><i></i>No filings yet</div>`;
+    <div class="none"><i></i>${S.layer === "ld" ? "No reports to show" : "No filings yet"}</div>`;
 }
 
 /* =========================================================================
@@ -365,9 +365,9 @@ function renderPanel() {
   if (S.layer === "ld") {
     const cands = ldCandidates(S.geo, S.party);
     if (cands.length && !cands.some(c => c.id === S.entity)) S.entity = cands[0].id;
-    switcher = cands.length ? `<div class="pills" role="group" aria-label="Candidate">${cands.map(c => `<button class="pill" data-ent="${c.id}" aria-pressed="${c.id === S.entity}"><span>${esc(c.candidate.replace(/ \(LD \d+\)$/, ""))}</span><small>${c.former ? esc(c.former) : c.prior ? c.prior + " account" : esc(c.office)} · Cash on hand ${usd(c.cashOnHand + ldJoints(c.id).reduce((s, j) => s + j.cashOnHand * jointShare(j), 0))}${pillDate(c)}</small></button>`).join("")}</div>` : "";
+    switcher = cands.length ? `<div class="pills" role="group" aria-label="Candidate">${cands.map(c => `<button class="pill" data-ent="${c.id}" aria-pressed="${c.id === S.entity}"><span>${esc(c.candidate.replace(/ \(LD \d+\)$/, ""))}</span><small>${c.prior ? c.prior + " account" : esc(c.office)} · Cash on hand ${usd(c.cashOnHand + ldJoints(c.id).reduce((s, j) => s + j.cashOnHand * jointShare(j), 0))}${pillDate(c)}</small></button>`).join("")}</div>` : "";
     const cand = ENT[S.entity], none = (DATA.legislative?.notFiled || []).filter(x => x.ld === S.geo && x.party === S.party);
-    if (cand) note = `<div class="p-note">${cand.former ? `<b>${esc(cand.former)}.</b> Shown because this account is still filing reports, not as a 2027 candidate. ` : ""}${cand.prior ? `<b>Older account.</b> 2026 reports filed under the ${cand.prior} campaign, kept apart from any 2027 money because funds can move between the two. ` : ""}${cand.reports ? `${esc(cand.name)} · ${cand.reports} quarterly report${cand.reports > 1 ? "s" : ""}, ${esc(cand.reports > 1 ? cand.first + " to " + cand.last : cand.last)}` : "No quarterly reports of their own yet"}${ldJoints(cand.id).map(j => `. Includes a 1/${j.of || j.members.length} share of <b>${esc(j.name)}</b>, split evenly across its ${j.of || j.members.length} members`).join("")}.</div>`;
+    if (cand) note = `<div class="p-note">${cand.prior ? `<b>Older account.</b> 2026 reports filed under the ${cand.prior} campaign, kept apart from any 2027 money because funds can move between the two. ` : ""}${cand.reports ? `${esc(cand.name)} · ${cand.reports} quarterly report${cand.reports > 1 ? "s" : ""}, ${esc(cand.reports > 1 ? cand.first + " to " + cand.last : cand.last)}` : "No quarterly reports of their own yet"}${ldJoints(cand.id).map(j => `. Includes a 1/${j.of || j.members.length} share of <b>${esc(j.name)}</b>, split evenly across its ${j.of || j.members.length} members`).join("")}.</div>`;
     if (none.length) note += `<div class="p-note">Opened a 2027 account, no quarterly reports yet: ${none.map(x => esc(x.candidate)).join(", ")}.</div>`;
   } else if (ents.length) {
     switcher = `<div class="pills" role="group" aria-label="Account">${[{ id: "all", account: "All accounts combined" }, ...ents].map(e => `<button class="pill" data-acct="${e.id}" aria-pressed="${S.acct === e.id}"><span>${esc(e.account)}</span><small>${e.id === "all" ? ents.length + " ELEC account" + (ents.length > 1 ? "s" : "") : "Cash on hand " + usd(e.cashOnHand)}</small></button>`).join("")}</div>`;
@@ -382,7 +382,7 @@ function renderPanel() {
       ${switcher}${note}
       ${has ? `<div><div class="seg" role="group" aria-label="Report side"><button data-side="c" aria-pressed="${S.side === "c"}">Contributions</button><button data-side="e" aria-pressed="${S.side === "e"}">Expenditures</button></div></div>` : ""}
     </div>
-    <div class="p-body" id="pbody">${has ? "" : `<div class="empty-state">${S.layer === "ld" ? `<b>No filings yet</b>No ${partyName} candidate for ${esc(title)} has filed a quarterly report for the 2027 primary.` : `<b>No filings yet</b>No ${partyName} county committee reports are in the data for ${esc(title)}.`}</div>`}</div>`;
+    <div class="p-body" id="pbody">${has ? "" : `<div class="empty-state">${S.layer === "ld" ? `<b>No reports to show</b>There are no quarterly reports from current ${partyName} candidates for ${esc(title)}. People who lost their last race or moved to another office are left off.` : `<b>No filings yet</b>No ${partyName} county committee reports are in the data for ${esc(title)}.`}</div>`}</div>`;
   panel.querySelector("#close").onclick = closePanel;
   panel.querySelectorAll("[data-ent]").forEach(b => b.onclick = () => { S.entity = b.dataset.ent; S.open = {}; renderPanel(); });
   panel.querySelectorAll("[data-acct]").forEach(b => b.onclick = () => { S.acct = b.dataset.acct; S.open = {}; renderPanel(); });
