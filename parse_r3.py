@@ -5,7 +5,7 @@ Usage: python3 parse_r3.py reports/county data/county.json
 Keeps only 2026 quarterly R-3s from the 21 county committees; when a quarter
 has an original and an amendment, the latest-filed one wins.
 """
-import glob, json, re, sys
+import glob, json, os, re, subprocess, sys, tempfile
 from datetime import datetime
 from multiprocessing import Pool
 import pdfplumber
@@ -15,6 +15,9 @@ COUNTIES = ["Atlantic", "Bergen", "Burlington", "Camden", "Cape May", "Cumberlan
             "Union", "Warren"]
 # committee names as filed that don't spell out the county or party
 ALIASES = {"GCGOP": ("Gloucester", "R"), "CCGOP": ("Camden", "R")}
+
+_manual = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data/manual_totals.json")
+MANUAL = json.load(open(_manual)) if os.path.exists(_manual) else {}
 
 DATE = re.compile(r"^\d{2}/\d{2}/\d{4}$")
 MONEY = re.compile(r"^\(?\$[\d,]+\.\d{2}\)?$")
@@ -35,6 +38,59 @@ def page_lines(page):
                 break
         rows.setdefault(key, []).append((w["x0"], w["text"]))
     return [(t, sorted(ws)) for t, ws in sorted(rows.items())]
+
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+OCR_BIN = os.path.join(HERE, ".build/ocr_page")
+
+
+def fix_amounts(ws):
+    """Repair the ways picture reading garbles a dollar amount: "$49 47", "$2.275.73", and "$130.001"
+    (the table border read as a 1). check_reports.py proves the result against the printed totals."""
+    out = []
+    for x, w in ws:
+        if out and re.fullmatch(r"\d\d", w) and re.fullmatch(r"\(?\$[\d,]+", out[-1][1]):
+            out[-1] = (out[-1][0], f"{out[-1][1]}.{w}")
+            continue
+        m = re.fullmatch(r"(\(?\$)([\d.,]*\d)[.,](\d\d)1?(\)?)", w)
+        if m:
+            w = f"{m.group(1)}{int(re.sub(r'[.,]', '', m.group(2))):,}.{m.group(3)}{m.group(4)}"
+        out.append((x, w))
+    return out
+
+
+def ocr_lines(page, pdf_path):
+    """Some PDF pages are pictures with no text. Read them with macOS Vision and return the same
+    shape as page_lines(). Results are kept next to the PDF in ocr/ so each page is read once."""
+    folder = os.path.join(os.path.dirname(pdf_path), "ocr")
+    kept = os.path.join(folder, f"{os.path.basename(pdf_path)[:-4]}_{page.page_number}.tsv")
+    if not os.path.exists(kept):
+        if not os.path.exists(OCR_BIN):
+            raise RuntimeError("picture page found: build the reader first (see README)")
+        os.makedirs(folder, exist_ok=True)
+        with tempfile.NamedTemporaryFile(suffix=".png") as png:
+            page.to_image(resolution=250).save(png.name)
+            out = subprocess.run([OCR_BIN, png.name], capture_output=True, text=True, check=True, timeout=120).stdout
+        open(kept, "w").write(out)
+    words = []
+    for row in open(kept).read().splitlines():
+        x0, top, _, word = row.split("\t")
+        if float(top) * float(page.height) < 765:      # leave out the page footer
+            words.append((float(top) * float(page.height), float(x0) * float(page.width), word))
+    lines = []
+    for top, x, word in sorted(words):
+        if lines and top - lines[-1][0] <= 4:
+            lines[-1][1].append((x, word))
+        else:
+            lines.append((top, [(x, word)]))
+    return [(t, fix_amounts(sorted(ws))) for t, ws in lines]
+
+
+def read_page(page, pdf_path):
+    if len(page.chars) < 20 and page.images:
+        lines = ocr_lines(page, pdf_path)
+        return "\n".join(txt(ws) for _, ws in lines), lines, True
+    return page.extract_text() or "", page_lines(page), False
 
 
 def txt(ws, lo=-1, hi=9999):
@@ -81,24 +137,35 @@ def contributor_type(name, employer, occupation):
 
 
 def parse_report(path):
+    """One quarterly report: Form R-3 (party committees) or Form R-1 (candidates and joint committees)."""
     with pdfplumber.open(path) as pdf:
-        pages = [(p.extract_text() or "", page_lines(p)) for p in pdf.pages]
+        read = [read_page(p, path) for p in pdf.pages]
+    pages = [(t, lines) for t, lines, _ in read]
     full = "\n".join(t for t, _ in pages)
-    if "FORM R-3" not in full[:400] or not re.search(r"\((\d{4})-Q(\d)\)", full[:600]):
+    form = re.search(r"FORM (R-[13])\b", full[:400])
+    if not form or not re.search(r"\((\d{4})-Q(\d)\)", full[:600]):
         return None
     year, q = re.search(r"\((\d{4})-Q(\d)\)", full[:600]).groups()
-    name = re.search(r"COMMITTEE NAME OR APPROVED ACRONYM\s*\n(.+)", full).group(1).strip()
+    name = re.search(r"(?:COMMITTEE NAME OR APPROVED ACRONYM|CANDIDATE OR COMMITTEE NAME)\s*\n(.+)", full).group(1).strip()
     filed = re.search(r"(\d{2}/\d{2}/\d{4} \d{2}:\d{2}:\d{2} [AP]M)", full[:800])
     amend = re.search(r"Amendment #(\d+)", full[:900])
-    num = lambda label: money(re.search(label + r"[^\$]*(\$[\d,]+\.\d{2})", full).group(1))
+    num = lambda label: money(re.search(label + r"[^\$]*?(\(?\$[\d,]+\.\d{2}\)?)", full).group(1))
     rep = {
-        "file": path.split("/")[-1], "committee": name, "year": int(year), "quarter": int(q),
+        "file": path.split("/")[-1], "form": form.group(1), "committee": name, "year": int(year), "quarter": int(q),
         "filed": filed.group(1) if filed else "", "amendment": int(amend.group(1)) if amend else 0,
         "opening": num(r"OPENING BALANCE"), "receipts": num(r"RECEIPTS \(\+\)"),
         "expenditures": num(r"EXPENDITURES \(-\)"), "closing": num(r"CLOSING BALANCE"),
-        "unitemized": num(r"1\. Monetary Contributions, \$\d+ or less"),
+        "unitemized": 0.0,
         "contributions": [], "expenses": [], "accounts": [],
+        "picturePages": sum(ocr for *_, ocr in read),
     }
+    small = re.search(r"1\. Monetary Contributions, \$\d+ or less[^\$]*(\$[\d,]+\.\d{2})", full)
+    if small:
+        rep["unitemized"] = money(small.group(1))
+    elif rep["file"] in MANUAL:
+        rep["unitemized"] = MANUAL[rep["file"]]["unitemized"]
+    else:
+        rep["noSummaryText"] = True   # Table I is a picture; add it to data/manual_totals.json
     # per-account balances from the Depository Summary
     for m in re.finditer(r"Account Name Asset Type\s*\n([^\n]+)\n(?:.*\n){0,8}?.*?(\*{4}\w{4})\s*\n"
                          r"Opening Balance Deposits Disbursements Closing Balance\s*\n"
@@ -141,7 +208,7 @@ def parse_report(path):
                 if int(m.group(1)) != sched:
                     flush(); sched = int(m.group(1)); skip = False; mode = None
                 continue
-            if line.startswith("New Jersey Election Law Enforcement Commission") or line.startswith("FORM R-3"):
+            if line.startswith("New Jersey Election Law Enforcement Commission") or line.startswith("FORM R-"):
                 continue
             if line.startswith("Account:"):
                 flush(); account = re.sub(r"^Account:\s*", "", line).strip(); continue
@@ -181,7 +248,7 @@ def parse_report(path):
                     cur["employerAddress"] = (cur.get("employerAddress", "") + " " + a).strip()
                 elif mode == "occupation":
                     cur["occupation"] = (cur.get("occupation", "") + " " + line).strip()
-            elif sched in (8, 11):
+            elif sched in (8, 9, 11):
                 if line.startswith("Sub Payee List") or line.startswith("ALLOCATION OF EXPENDITURES"):
                     skip = True; continue
                 if line.startswith("Check No") or line.startswith("Check"):
@@ -261,7 +328,7 @@ def main(src, out):
     for f, r, err in parsed:
         if err:
             print("FAILED", f, err); continue
-        if not r or r["year"] != 2026:
+        if not r or r["form"] != "R-3" or r["year"] != 2026:
             continue
         county, party = committee_of(r["committee"])
         if not county:

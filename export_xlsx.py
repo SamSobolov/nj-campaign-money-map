@@ -2,7 +2,7 @@
 
 Usage: python3 export_xlsx.py  ->  data/nj_campaign_money_export.xlsx
 """
-import csv, json
+import json, re, shutil
 from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill
 from openpyxl.utils import get_column_letter
@@ -119,8 +119,14 @@ key = wb.create_sheet("Bucket Key")
 key.append(["Spending bucket", "ELEC purpose as filed", "Total", "# expenditures"])
 for c in key[1]:
     c.font = BOLD; c.fill = HEAD_FILL
-for row in csv.DictReader(open("data/bucket_mapping.csv")):
-    key.append([row["bucket"], row["purpose_as_filed"], float(row["total"]), int(row["count"])])
+seen = {}      # county spending only, like the rest of this workbook
+for x in D["expenditures"]:
+    if ENT[x["entityId"]]["county"]:
+        p = re.sub(r"\s+", " ", x["purpose"].upper()).strip() or "(blank)"
+        s = seen.setdefault(p, [x["code"], 0.0, 0])
+        s[1] += x["amount"]; s[2] += 1
+for p, (code, total, n) in sorted(seen.items(), key=lambda kv: -round(kv[1][1], 2)):
+    key.append([KEY[code], p, round(total, 2), n])
     key.cell(key.max_row, 3).number_format = MONEY
 key.freeze_panes = "A2"
 widths(key, {1: 26, 2: 60, 3: 14, 4: 14})
@@ -139,4 +145,5 @@ for line in [
 notes.column_dimensions["A"].width = 140
 
 wb.save("data/nj_campaign_money_export.xlsx")
+shutil.copy("data/nj_campaign_money_export.xlsx", "docs/nj_campaign_money_export.xlsx")   # public download copy
 print(len(wb.sheetnames), "tabs ->", "data/nj_campaign_money_export.xlsx")

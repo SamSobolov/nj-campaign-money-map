@@ -1,0 +1,1427 @@
+{
+ "generated": "2026-12-30T14:53:27",
+ "entities": [
+  {
+   "entityId": "482624",
+   "name": "ATLANTIC COUNTY DEMOCRATIC CMTE",
+   "location": "ATLANTIC COUNTY",
+   "party": "DEMOCRAT",
+   "office": "COUNTY DEM PARTY",
+   "allForms": [
+    "72/24 HR",
+    "D-3",
+    "R-3"
+   ],
+   "reports": [
+    {
+     "form": "R-3",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-13",
+     "docId": "3927261"
+    },
+    {
+     "form": "R-3",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-13",
+     "docId": "3944317"
+    },
+    {
+     "form": "R-3",
+     "period": 3,
+     "amendment": 3,
+     "received": "2026-11-13",
+     "docId": "3968137"
+    }
+   ]
+  },
+  {
+   "entityId": "482626",
+   "name": "BURLINGTON COUNTY DEMOCRATIC CMTE",
+   "location": "BURLINGTON COUNTY",
+   "party": "DEMOCRAT",
+   "office": "COUNTY DEM PARTY",
+   "allForms": [
+    "72/24 HR",
+    "D-3",
+    "R-3"
+   ],
+   "reports": [
+    {
+     "form": "R-3",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-13",
+     "docId": "3927530"
+    },
+    {
+     "form": "R-3",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-14",
+     "docId": "3944464"
+    },
+    {
+     "form": "R-3",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-14",
+     "docId": "3960192"
+    }
+   ]
+  },
+  {
+   "entityId": "482627",
+   "name": "CAMDEN COUNTY DEMOCRATIC CMTE",
+   "location": "CAMDEN COUNTY",
+   "party": "DEMOCRAT",
+   "office": "COUNTY DEM PARTY",
+   "allForms": [
+    "72/24 HR",
+    "D-3",
+    "R-3"
+   ],
+   "reports": [
+    {
+     "form": "R-3",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-13",
+     "docId": "3927518"
+    },
+    {
+     "form": "R-3",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-15",
+     "docId": "3944965"
+    },
+    {
+     "form": "R-3",
+     "period": 3,
+     "amendment": 1,
+     "received": "2026-11-10",
+     "docId": "3967958"
+    }
+   ]
+  },
+  {
+   "entityId": "482628",
+   "name": "CAPE MAY REGULAR DEMOCRATIC ORGANIZATION",
+   "location": "CAPE MAY COUNTY",
+   "party": "DEMOCRAT",
+   "office": "COUNTY DEM PARTY",
+   "allForms": [
+    "A-3",
+    "D-3",
+    "R-3"
+   ],
+   "reports": [
+    {
+     "form": "R-3",
+     "period": 1,
+     "amendment": 4,
+     "received": "2026-06-04",
+     "docId": "3937508"
+    },
+    {
+     "form": "R-3",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-09",
+     "docId": "3943206"
+    },
+    {
+     "form": "R-3",
+     "period": 3,
+     "amendment": 1,
+     "received": "2026-10-05",
+     "docId": "3950307"
+    }
+   ]
+  },
+  {
+   "entityId": "482629",
+   "name": "CUMBERLAND COUNTY DEMOCRATIC ORGANIZATION",
+   "location": "CUMBERLAND COUNTY",
+   "party": "DEMOCRAT",
+   "office": "COUNTY DEM PARTY",
+   "allForms": [
+    "72/24 HR",
+    "C-3",
+    "D-3",
+    "R-3"
+   ],
+   "reports": [
+    {
+     "form": "R-3",
+     "period": 1,
+     "amendment": 1,
+     "received": "2026-04-21",
+     "docId": "3928848"
+    },
+    {
+     "form": "R-3",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-13",
+     "docId": "3944336"
+    },
+    {
+     "form": "R-3",
+     "period": 3,
+     "amendment": 2,
+     "received": "2026-10-30",
+     "docId": "3964959"
+    }
+   ]
+  },
+  {
+   "entityId": "482625",
+   "name": "DEMOCRATIC COMMITTEE OF BERGEN COUNTY",
+   "location": "BERGEN COUNTY",
+   "party": "DEMOCRAT",
+   "office": "COUNTY DEM PARTY",
+   "allForms": [
+    "D-3",
+    "R-3"
+   ],
+   "reports": [
+    {
+     "form": "R-3",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-14",
+     "docId": "3927699"
+    },
+    {
+     "form": "R-3",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-15",
+     "docId": "3944773"
+    },
+    {
+     "form": "R-3",
+     "period": 3,
+     "amendment": 1,
+     "received": "2026-10-28",
+     "docId": "3964735"
+    }
+   ]
+  },
+  {
+   "entityId": "482630",
+   "name": "ESSEX COUNTY DEMOCRATIC CMTE",
+   "location": "ESSEX COUNTY",
+   "party": "DEMOCRAT",
+   "office": "COUNTY DEM PARTY",
+   "allForms": [
+    "D-3",
+    "R-3"
+   ],
+   "reports": [
+    {
+     "form": "R-3",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-16",
+     "docId": "3928366"
+    },
+    {
+     "form": "R-3",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-15",
+     "docId": "3944991"
+    },
+    {
+     "form": "R-3",
+     "period": 3,
+     "amendment": 1,
+     "received": "2026-10-26",
+     "docId": "3964356"
+    }
+   ]
+  },
+  {
+   "entityId": "482631",
+   "name": "GLOUCESTER COUNTY DEMOCRAT EXECUTIVE CMTE",
+   "location": "GLOUCESTER COUNTY",
+   "party": "DEMOCRAT",
+   "office": "COUNTY DEM PARTY",
+   "allForms": [
+    "72/24 HR",
+    "D-3",
+    "R-3"
+   ],
+   "reports": [
+    {
+     "form": "R-3",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-15",
+     "docId": "3927905"
+    },
+    {
+     "form": "R-3",
+     "period": 2,
+     "amendment": 2,
+     "received": "2026-10-15",
+     "docId": "3960368"
+    },
+    {
+     "form": "R-3",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-15",
+     "docId": "3960371"
+    }
+   ]
+  },
+  {
+   "entityId": "482632",
+   "name": "HUDSON COUNTY DEMOCRATIC ORGANIZATION",
+   "location": "HUDSON COUNTY",
+   "party": "DEMOCRAT",
+   "office": "COUNTY DEM PARTY",
+   "allForms": [
+    "R-3"
+   ],
+   "reports": [
+    {
+     "form": "R-3",
+     "period": 1,
+     "amendment": 1,
+     "received": "2026-11-09",
+     "docId": "3967875"
+    },
+    {
+     "form": "R-3",
+     "period": 2,
+     "amendment": 1,
+     "received": "2026-11-09",
+     "docId": "3967876"
+    },
+    {
+     "form": "R-3",
+     "period": 3,
+     "amendment": 1,
+     "received": "2026-11-09",
+     "docId": "3967877"
+    }
+   ]
+  },
+  {
+   "entityId": "482633",
+   "name": "HUNTERDON COUNTY DEMOCRATIC CMTE",
+   "location": "HUNTERDON COUNTY",
+   "party": "DEMOCRAT",
+   "office": "COUNTY DEM PARTY",
+   "allForms": [
+    "72/24 HR",
+    "D-3",
+    "R-3"
+   ],
+   "reports": [
+    {
+     "form": "R-3",
+     "period": 1,
+     "amendment": 1,
+     "received": "2026-05-26",
+     "docId": "3936279"
+    },
+    {
+     "form": "R-3",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-16",
+     "docId": "3945220"
+    },
+    {
+     "form": "R-3",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-15",
+     "docId": "3960780"
+    }
+   ]
+  },
+  {
+   "entityId": "482634",
+   "name": "MERCER COUNTY DEMOCRATIC CMTE",
+   "location": "MERCER COUNTY",
+   "party": "DEMOCRAT",
+   "office": "COUNTY DEM PARTY",
+   "allForms": [
+    "72/24 HR",
+    "D-3",
+    "R-3"
+   ],
+   "reports": [
+    {
+     "form": "R-3",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-13",
+     "docId": "3927214"
+    },
+    {
+     "form": "R-3",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-15",
+     "docId": "3944653"
+    },
+    {
+     "form": "R-3",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-05",
+     "docId": "3951054"
+    }
+   ]
+  },
+  {
+   "entityId": "482635",
+   "name": "MIDDLESEX COUNTY DEMOCRATIC ORGANIZATION",
+   "location": "MIDDLESEX COUNTY",
+   "party": "DEMOCRAT",
+   "office": "COUNTY DEM PARTY",
+   "allForms": [
+    "72/24 HR",
+    "D-3",
+    "R-3"
+   ],
+   "reports": [
+    {
+     "form": "R-3",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-15",
+     "docId": "3927882"
+    },
+    {
+     "form": "R-3",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-15",
+     "docId": "3944995"
+    },
+    {
+     "form": "R-3",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-15",
+     "docId": "3960579"
+    }
+   ]
+  },
+  {
+   "entityId": "482636",
+   "name": "MONMOUTH COUNTY DEMOCRATIC ORGANIZATION",
+   "location": "MONMOUTH COUNTY",
+   "party": "DEMOCRAT",
+   "office": "COUNTY DEM PARTY",
+   "allForms": [
+    "72/24 HR",
+    "D-3",
+    "R-3"
+   ],
+   "reports": [
+    {
+     "form": "R-3",
+     "period": 1,
+     "amendment": 1,
+     "received": "2026-06-12",
+     "docId": "3937887"
+    },
+    {
+     "form": "R-3",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-15",
+     "docId": "3944795"
+    },
+    {
+     "form": "R-3",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-09",
+     "docId": "3958992"
+    }
+   ]
+  },
+  {
+   "entityId": "482637",
+   "name": "MORRIS COUNTY DEMOCRATIC CMTE",
+   "location": "MORRIS COUNTY",
+   "party": "DEMOCRAT",
+   "office": "COUNTY DEM PARTY",
+   "allForms": [
+    "72/24 HR",
+    "D-3",
+    "R-3"
+   ],
+   "reports": [
+    {
+     "form": "R-3",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-15",
+     "docId": "3927940"
+    },
+    {
+     "form": "R-3",
+     "period": 2,
+     "amendment": 1,
+     "received": "2026-07-15",
+     "docId": "3944650"
+    },
+    {
+     "form": "R-3",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-16",
+     "docId": "3967642"
+    }
+   ]
+  },
+  {
+   "entityId": "482638",
+   "name": "OCEAN COUNTY DEMOCRATIC CMTE",
+   "location": "OCEAN COUNTY",
+   "party": "DEMOCRAT",
+   "office": "COUNTY DEM PARTY",
+   "allForms": [
+    "D-3",
+    "R-3"
+   ],
+   "reports": [
+    {
+     "form": "R-3",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-27",
+     "docId": "3929303"
+    },
+    {
+     "form": "R-3",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-28",
+     "docId": "3945834"
+    },
+    {
+     "form": "R-3",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-11-12",
+     "docId": "3967994"
+    }
+   ]
+  },
+  {
+   "entityId": "482639",
+   "name": "PASSAIC COUNTY DEMOCRATIC CMTE",
+   "location": "PASSAIC COUNTY",
+   "party": "DEMOCRAT",
+   "office": "COUNTY DEM PARTY",
+   "allForms": [
+    "72/24 HR",
+    "D-3",
+    "R-3"
+   ],
+   "reports": [
+    {
+     "form": "R-3",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-14",
+     "docId": "3927775"
+    },
+    {
+     "form": "R-3",
+     "period": 2,
+     "amendment": 1,
+     "received": "2026-07-23",
+     "docId": "3945640"
+    },
+    {
+     "form": "R-3",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-13",
+     "docId": "3959332"
+    }
+   ]
+  },
+  {
+   "entityId": "482640",
+   "name": "SALEM COUNTY DEMOCRATIC CMTE",
+   "location": "SALEM COUNTY",
+   "party": "DEMOCRAT",
+   "office": "COUNTY DEM PARTY",
+   "allForms": [
+    "D-3",
+    "R-3"
+   ],
+   "reports": [
+    {
+     "form": "R-3",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-05-14",
+     "docId": "3934256"
+    },
+    {
+     "form": "R-3",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-20",
+     "docId": "3945423"
+    },
+    {
+     "form": "R-3",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-22",
+     "docId": "3961756"
+    }
+   ]
+  },
+  {
+   "entityId": "482641",
+   "name": "SOMERSET COUNTY DEMOCRATIC CMTE",
+   "location": "SOMERSET COUNTY",
+   "party": "DEMOCRAT",
+   "office": "COUNTY DEM PARTY",
+   "allForms": [
+    "72/24 HR",
+    "D-3",
+    "R-3"
+   ],
+   "reports": [
+    {
+     "form": "R-3",
+     "period": 1,
+     "amendment": 1,
+     "received": "2026-07-16",
+     "docId": "3945031"
+    },
+    {
+     "form": "R-3",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-16",
+     "docId": "3945032"
+    },
+    {
+     "form": "R-3",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-20",
+     "docId": "3961264"
+    }
+   ]
+  },
+  {
+   "entityId": "482642",
+   "name": "SUSSEX COUNTY DEMOCRATIC CMTE",
+   "location": "SUSSEX COUNTY",
+   "party": "DEMOCRAT",
+   "office": "COUNTY DEM PARTY",
+   "allForms": [
+    "72/24 HR",
+    "D-3",
+    "R-3"
+   ],
+   "reports": [
+    {
+     "form": "R-3",
+     "period": 1,
+     "amendment": 2,
+     "received": "2026-05-27",
+     "docId": "3936419"
+    },
+    {
+     "form": "R-3",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-14",
+     "docId": "3944377"
+    },
+    {
+     "form": "R-3",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-13",
+     "docId": "3959552"
+    }
+   ]
+  },
+  {
+   "entityId": "482643",
+   "name": "UNION COUNTY DEMOCRATIC CMTE",
+   "location": "UNION COUNTY",
+   "party": "DEMOCRAT",
+   "office": "COUNTY DEM PARTY",
+   "allForms": [
+    "72/24 HR",
+    "D-3",
+    "R-3"
+   ],
+   "reports": [
+    {
+     "form": "R-3",
+     "period": 1,
+     "amendment": 2,
+     "received": "2026-06-22",
+     "docId": "3938241"
+    },
+    {
+     "form": "R-3",
+     "period": 2,
+     "amendment": 1,
+     "received": "2026-09-28",
+     "docId": "3949471"
+    },
+    {
+     "form": "R-3",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-05",
+     "docId": "3950336"
+    }
+   ]
+  },
+  {
+   "entityId": "482644",
+   "name": "WARREN COUNTY DEMOCRATIC CMTE",
+   "location": "WARREN COUNTY",
+   "party": "DEMOCRAT",
+   "office": "COUNTY DEM PARTY",
+   "allForms": [
+    "A-3",
+    "D-3"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "482645",
+   "name": "ATLANTIC COUNTY REPUBLICAN CMTE",
+   "location": "ATLANTIC COUNTY",
+   "party": "REPUBLICAN",
+   "office": "COUNTY REP PARTY",
+   "allForms": [
+    "R-3"
+   ],
+   "reports": [
+    {
+     "form": "R-3",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-14",
+     "docId": "3927810"
+    },
+    {
+     "form": "R-3",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-13",
+     "docId": "3943849"
+    },
+    {
+     "form": "R-3",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-15",
+     "docId": "3960607"
+    }
+   ]
+  },
+  {
+   "entityId": "482646",
+   "name": "BERGEN COUNTY REPUBLICAN ORGANIZATION",
+   "location": "BERGEN COUNTY",
+   "party": "REPUBLICAN",
+   "office": "COUNTY REP PARTY",
+   "allForms": [
+    "72/24 HR",
+    "D-3",
+    "R-3"
+   ],
+   "reports": [
+    {
+     "form": "R-3",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-08",
+     "docId": "3926288"
+    },
+    {
+     "form": "R-3",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-10",
+     "docId": "3943460"
+    },
+    {
+     "form": "R-3",
+     "period": 3,
+     "amendment": 1,
+     "received": "2026-10-21",
+     "docId": "3961494"
+    }
+   ]
+  },
+  {
+   "entityId": "482647",
+   "name": "BURLINGTON COUNTY REPUBLICAN CMTE",
+   "location": "BURLINGTON COUNTY",
+   "party": "REPUBLICAN",
+   "office": "COUNTY REP PARTY",
+   "allForms": [
+    "72/24 HR",
+    "D-3",
+    "R-3"
+   ],
+   "reports": [
+    {
+     "form": "R-3",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-16",
+     "docId": "3928515"
+    },
+    {
+     "form": "R-3",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-14",
+     "docId": "3944435"
+    },
+    {
+     "form": "R-3",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-15",
+     "docId": "3960753"
+    }
+   ]
+  },
+  {
+   "entityId": "482648",
+   "name": "CAMDEN COUNTY REPUBLICAN CMTE CCGOP, INC",
+   "location": "CAMDEN COUNTY",
+   "party": "REPUBLICAN",
+   "office": "COUNTY REP PARTY",
+   "allForms": [
+    "D-3",
+    "R-3"
+   ],
+   "reports": [
+    {
+     "form": "R-3",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-13",
+     "docId": "3927429"
+    },
+    {
+     "form": "R-3",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-06",
+     "docId": "3942131"
+    },
+    {
+     "form": "R-3",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-13",
+     "docId": "3959455"
+    }
+   ]
+  },
+  {
+   "entityId": "482649",
+   "name": "CAPE MAY COUNTY REGULAR REPUBLICAN ORGANIZATION",
+   "location": "CAPE MAY COUNTY",
+   "party": "REPUBLICAN",
+   "office": "COUNTY REP PARTY",
+   "allForms": [
+    "R-3"
+   ],
+   "reports": [
+    {
+     "form": "R-3",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-15",
+     "docId": "3944980"
+    },
+    {
+     "form": "R-3",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-16",
+     "docId": "3967654"
+    }
+   ]
+  },
+  {
+   "entityId": "482650",
+   "name": "CUMBERLAND COUNTY REPUBLICAN ORGANIZATION",
+   "location": "CUMBERLAND COUNTY",
+   "party": "REPUBLICAN",
+   "office": "COUNTY REP PARTY",
+   "allForms": [
+    "72/24 HR",
+    "D-3",
+    "R-3"
+   ],
+   "reports": [
+    {
+     "form": "R-3",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-15",
+     "docId": "3928138"
+    },
+    {
+     "form": "R-3",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-06",
+     "docId": "3942321"
+    },
+    {
+     "form": "R-3",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-13",
+     "docId": "3959256"
+    }
+   ]
+  },
+  {
+   "entityId": "482651",
+   "name": "ESSEX COUNTY REPUBLICAN CMTE",
+   "location": "ESSEX COUNTY",
+   "party": "REPUBLICAN",
+   "office": "COUNTY REP PARTY",
+   "allForms": [
+    "R-3"
+   ],
+   "reports": [
+    {
+     "form": "R-3",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-14",
+     "docId": "3927671"
+    },
+    {
+     "form": "R-3",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-01",
+     "docId": "3939299"
+    },
+    {
+     "form": "R-3",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-09",
+     "docId": "3959099"
+    }
+   ]
+  },
+  {
+   "entityId": "482652",
+   "name": "GLOUCESTER COUNTY REPUBLICAN EXECUTIVE CMTE GCGOP",
+   "location": "GLOUCESTER COUNTY",
+   "party": "REPUBLICAN",
+   "office": "COUNTY REP PARTY",
+   "allForms": [
+    "D-3",
+    "R-3"
+   ],
+   "reports": [
+    {
+     "form": "R-3",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-10",
+     "docId": "3926666"
+    },
+    {
+     "form": "R-3",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-06",
+     "docId": "3942133"
+    },
+    {
+     "form": "R-3",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-15",
+     "docId": "3960362"
+    }
+   ]
+  },
+  {
+   "entityId": "482653",
+   "name": "HUDSON COUNTY REPUBLICAN PARTY INC",
+   "location": "HUDSON COUNTY",
+   "party": "REPUBLICAN",
+   "office": "COUNTY REP PARTY",
+   "allForms": [
+    "D-3",
+    "R-3"
+   ],
+   "reports": [
+    {
+     "form": "R-3",
+     "period": 1,
+     "amendment": 1,
+     "received": "2026-10-14",
+     "docId": "3960131"
+    },
+    {
+     "form": "R-3",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-10-14",
+     "docId": "3960114"
+    },
+    {
+     "form": "R-3",
+     "period": 3,
+     "amendment": 1,
+     "received": "2026-12-15",
+     "docId": "3971008"
+    }
+   ]
+  },
+  {
+   "entityId": "482654",
+   "name": "HUNTERDON COUNTY REPUBLICAN CMTE",
+   "location": "HUNTERDON COUNTY",
+   "party": "REPUBLICAN",
+   "office": "COUNTY REP PARTY",
+   "allForms": [
+    "72/24 HR",
+    "D-3",
+    "R-3"
+   ],
+   "reports": [
+    {
+     "form": "R-3",
+     "period": 1,
+     "amendment": 1,
+     "received": "2026-04-22",
+     "docId": "3929016"
+    },
+    {
+     "form": "R-3",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-09",
+     "docId": "3943039"
+    },
+    {
+     "form": "R-3",
+     "period": 3,
+     "amendment": 1,
+     "received": "2026-10-06",
+     "docId": "3951722"
+    }
+   ]
+  },
+  {
+   "entityId": "482655",
+   "name": "MERCER COUNTY REPUBLICAN CMTE",
+   "location": "MERCER COUNTY",
+   "party": "REPUBLICAN",
+   "office": "COUNTY REP PARTY",
+   "allForms": [
+    "D-3",
+    "R-3"
+   ],
+   "reports": [
+    {
+     "form": "R-3",
+     "period": 1,
+     "amendment": 1,
+     "received": "2026-08-18",
+     "docId": "3946785"
+    },
+    {
+     "form": "R-3",
+     "period": 2,
+     "amendment": 2,
+     "received": "2026-09-08",
+     "docId": "3948623"
+    },
+    {
+     "form": "R-3",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-15",
+     "docId": "3960523"
+    }
+   ]
+  },
+  {
+   "entityId": "482656",
+   "name": "MIDDLESEX COUNTY REPUBLICAN ORGANIZATION",
+   "location": "MIDDLESEX COUNTY",
+   "party": "REPUBLICAN",
+   "office": "COUNTY REP PARTY",
+   "allForms": [
+    "D-3",
+    "R-3"
+   ],
+   "reports": [
+    {
+     "form": "R-3",
+     "period": 1,
+     "amendment": 1,
+     "received": "2026-06-18",
+     "docId": "3938135"
+    },
+    {
+     "form": "R-3",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-13",
+     "docId": "3944354"
+    },
+    {
+     "form": "R-3",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-13",
+     "docId": "3959506"
+    }
+   ]
+  },
+  {
+   "entityId": "482657",
+   "name": "MONMOUTH COUNTY REPUBLICAN CMTE",
+   "location": "MONMOUTH COUNTY",
+   "party": "REPUBLICAN",
+   "office": "COUNTY REP PARTY",
+   "allForms": [
+    "72/24 HR",
+    "D-3",
+    "R-3"
+   ],
+   "reports": [
+    {
+     "form": "R-3",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-15",
+     "docId": "3928171"
+    },
+    {
+     "form": "R-3",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-15",
+     "docId": "3944703"
+    },
+    {
+     "form": "R-3",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-13",
+     "docId": "3959486"
+    }
+   ]
+  },
+  {
+   "entityId": "482658",
+   "name": "MORRIS COUNTY REPUBLICAN CMTE",
+   "location": "MORRIS COUNTY",
+   "party": "REPUBLICAN",
+   "office": "COUNTY REP PARTY",
+   "allForms": [
+    "72/24 HR",
+    "D-3",
+    "R-3"
+   ],
+   "reports": [
+    {
+     "form": "R-3",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-16",
+     "docId": "3928395"
+    },
+    {
+     "form": "R-3",
+     "period": 2,
+     "amendment": 1,
+     "received": "2026-10-13",
+     "docId": "3959204"
+    },
+    {
+     "form": "R-3",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-13",
+     "docId": "3959206"
+    }
+   ]
+  },
+  {
+   "entityId": "482659",
+   "name": "OCEAN COUNTY REPUBLICAN FINANCE CMTE",
+   "location": "OCEAN COUNTY",
+   "party": "REPUBLICAN",
+   "office": "COUNTY REP PARTY",
+   "allForms": [
+    "72/24 HR",
+    "D-3",
+    "R-3"
+   ],
+   "reports": [
+    {
+     "form": "R-3",
+     "period": 1,
+     "amendment": 1,
+     "received": "2026-04-17",
+     "docId": "3928661"
+    },
+    {
+     "form": "R-3",
+     "period": 2,
+     "amendment": 1,
+     "received": "2026-10-19",
+     "docId": "3961067"
+    },
+    {
+     "form": "R-3",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-19",
+     "docId": "3961068"
+    }
+   ]
+  },
+  {
+   "entityId": "482751",
+   "name": "PASSAIC COUNTY REGULAR REPUBLICAN ORGANIZATION PCRRO",
+   "location": "PASSAIC COUNTY",
+   "party": "REPUBLICAN",
+   "office": "COUNTY REP PARTY",
+   "allForms": [
+    "D-3",
+    "R-3"
+   ],
+   "reports": [
+    {
+     "form": "R-3",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-14",
+     "docId": "3927850"
+    },
+    {
+     "form": "R-3",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-13",
+     "docId": "3943837"
+    },
+    {
+     "form": "R-3",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-13",
+     "docId": "3959522"
+    }
+   ]
+  },
+  {
+   "entityId": "482752",
+   "name": "SALEM COUNTY REPUBLICAN CMTE",
+   "location": "SALEM COUNTY",
+   "party": "REPUBLICAN",
+   "office": "COUNTY REP PARTY",
+   "allForms": [
+    "72/24 HR",
+    "D-3",
+    "R-3"
+   ],
+   "reports": [
+    {
+     "form": "R-3",
+     "period": 1,
+     "amendment": 1,
+     "received": "2026-05-21",
+     "docId": "3935634"
+    },
+    {
+     "form": "R-3",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-13",
+     "docId": "3943886"
+    },
+    {
+     "form": "R-3",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-15",
+     "docId": "3960522"
+    }
+   ]
+  },
+  {
+   "entityId": "482753",
+   "name": "SOMERSET COUNTY REPUBLICAN CMTE",
+   "location": "SOMERSET COUNTY",
+   "party": "REPUBLICAN",
+   "office": "COUNTY REP PARTY",
+   "allForms": [
+    "72/24 HR",
+    "R-3"
+   ],
+   "reports": [
+    {
+     "form": "R-3",
+     "period": 1,
+     "amendment": 1,
+     "received": "2026-10-13",
+     "docId": "3959273"
+    },
+    {
+     "form": "R-3",
+     "period": 2,
+     "amendment": 2,
+     "received": "2026-10-13",
+     "docId": "3959274"
+    },
+    {
+     "form": "R-3",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-13",
+     "docId": "3959296"
+    }
+   ]
+  },
+  {
+   "entityId": "482754",
+   "name": "SUSSEX COUNTY REPUBLICAN CMTE",
+   "location": "SUSSEX COUNTY",
+   "party": "REPUBLICAN",
+   "office": "COUNTY REP PARTY",
+   "allForms": [
+    "72/24 HR",
+    "D-3",
+    "R-3"
+   ],
+   "reports": [
+    {
+     "form": "R-3",
+     "period": 1,
+     "amendment": 1,
+     "received": "2026-05-14",
+     "docId": "3934308"
+    },
+    {
+     "form": "R-3",
+     "period": 2,
+     "amendment": 1,
+     "received": "2026-07-13",
+     "docId": "3944290"
+    },
+    {
+     "form": "R-3",
+     "period": 3,
+     "amendment": 1,
+     "received": "2026-10-22",
+     "docId": "3961830"
+    }
+   ]
+  },
+  {
+   "entityId": "482755",
+   "name": "UNION COUNTY REPUBLICAN COMMITTEE",
+   "location": "UNION COUNTY",
+   "party": "REPUBLICAN",
+   "office": "COUNTY REP PARTY",
+   "allForms": [
+    "72/24 HR",
+    "D-3",
+    "R-3"
+   ],
+   "reports": [
+    {
+     "form": "R-3",
+     "period": 1,
+     "amendment": 1,
+     "received": "2026-05-12",
+     "docId": "3934027"
+    },
+    {
+     "form": "R-3",
+     "period": 2,
+     "amendment": 1,
+     "received": "2026-08-04",
+     "docId": "3946143"
+    },
+    {
+     "form": "R-3",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-13",
+     "docId": "3959964"
+    }
+   ]
+  },
+  {
+   "entityId": "482756",
+   "name": "WARREN COUNTY REPUBLICAN CMTE",
+   "location": "WARREN COUNTY",
+   "party": "REPUBLICAN",
+   "office": "COUNTY REP PARTY",
+   "allForms": [
+    "72/24 HR",
+    "D-3",
+    "R-3"
+   ],
+   "reports": [
+    {
+     "form": "R-3",
+     "period": 1,
+     "amendment": 2,
+     "received": "2026-08-03",
+     "docId": "3946068"
+    },
+    {
+     "form": "R-3",
+     "period": 2,
+     "amendment": 1,
+     "received": "2026-08-03",
+     "docId": "3946067"
+    },
+    {
+     "form": "R-3",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-16",
+     "docId": "3967653"
+    }
+   ]
+  }
+ ]
+}

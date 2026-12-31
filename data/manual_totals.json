@@ -1,0 +1,30 @@
+{
+ "_note": "Summary pages (Table I/II) that are pictures in the PDF, read by eye. Keys 1-11 are schedule totals for this report. check_reports.py compares against these, so they independently test the picture-page reader.",
+ "3853720.pdf": {
+  "unitemized": 100.0,
+  "1": 23500.0,
+  "2": 2697.65,
+  "8": 6766.32,
+  "9": 0,
+  "10": 300.0,
+  "11": 0
+ },
+ "3840684.pdf": {
+  "unitemized": 13800.61,
+  "1": 540885.0,
+  "2": 0,
+  "8": 83010.04,
+  "9": 1000.0,
+  "10": 10966.67,
+  "11": 0
+ },
+ "3854814.pdf": {
+  "unitemized": 7139.13,
+  "1": 185607.38,
+  "2": 15033.27,
+  "8": 53540.31,
+  "9": 0,
+  "10": 18743.34,
+  "11": 4991.31
+ }
+}

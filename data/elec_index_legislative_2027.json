@@ -1,0 +1,7588 @@
+{
+ "generated": "2026-12-30T15:08:56",
+ "entities": [
+  {
+   "entityId": "454562",
+   "name": "AMATO, CARMEN F JR",
+   "location": " 9TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2024",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2024",
+     "period": 1,
+     "amendment": 0,
+     "received": "2024-05-20",
+     "docId": "3814340"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 2,
+     "amendment": 0,
+     "received": "2024-07-22",
+     "docId": "3826141"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 3,
+     "amendment": 0,
+     "received": "2024-10-16",
+     "docId": "3840793"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 4,
+     "amendment": 0,
+     "received": "2025-01-13",
+     "docId": "3853720"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 1,
+     "amendment": 0,
+     "received": "2025-04-16",
+     "docId": "3865672"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 0,
+     "received": "2025-07-15",
+     "docId": "3883569"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 1,
+     "received": "2025-10-28",
+     "docId": "3898532"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-15",
+     "docId": "3915909"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-21",
+     "docId": "3928804"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-15",
+     "docId": "3944644"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-13",
+     "docId": "3959293"
+    }
+   ]
+  },
+  {
+   "entityId": "458996",
+   "name": "BEACH, JAMES",
+   "location": " 6TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "RQ-2024",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2024",
+     "period": 1,
+     "amendment": 0,
+     "received": "2024-04-15",
+     "docId": "3808914"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 2,
+     "amendment": 0,
+     "received": "2024-07-12",
+     "docId": "3824237"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 3,
+     "amendment": 0,
+     "received": "2024-10-15",
+     "docId": "3839930"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 4,
+     "amendment": 0,
+     "received": "2025-01-13",
+     "docId": "3853671"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 1,
+     "amendment": 0,
+     "received": "2025-04-10",
+     "docId": "3862273"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 0,
+     "received": "2025-07-15",
+     "docId": "3883571"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 0,
+     "received": "2025-10-10",
+     "docId": "3893987"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-12",
+     "docId": "3914466"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-10",
+     "docId": "3926676"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-15",
+     "docId": "3944952"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-08",
+     "docId": "3958885"
+    }
+   ]
+  },
+  {
+   "entityId": "545568",
+   "name": "BOBBITT, CHRISTOPHER",
+   "location": "15TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "A-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "458985",
+   "name": "BRAMNICK, JON",
+   "location": "21ST LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "DX",
+    "RQ-2024",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2024",
+     "period": 1,
+     "amendment": 0,
+     "received": "2024-04-15",
+     "docId": "3809309"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 2,
+     "amendment": 0,
+     "received": "2024-07-12",
+     "docId": "3824126"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 3,
+     "amendment": 2,
+     "received": "2026-04-15",
+     "docId": "3927889"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 4,
+     "amendment": 0,
+     "received": "2025-01-10",
+     "docId": "3853579"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 1,
+     "amendment": 0,
+     "received": "2025-04-09",
+     "docId": "3861817"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 0,
+     "received": "2025-07-14",
+     "docId": "3883282"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 0,
+     "received": "2025-10-14",
+     "docId": "3894599"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-12",
+     "docId": "3914609"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-13",
+     "docId": "3927290"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-14",
+     "docId": "3944468"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-14",
+     "docId": "3960091"
+    }
+   ]
+  },
+  {
+   "entityId": "461203",
+   "name": "BUCCO, ANTHONY M",
+   "location": "25TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2024",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2024",
+     "period": 1,
+     "amendment": 0,
+     "received": "2024-04-15",
+     "docId": "3809596"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 2,
+     "amendment": 0,
+     "received": "2024-07-08",
+     "docId": "3822792"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 3,
+     "amendment": 0,
+     "received": "2024-10-07",
+     "docId": "3837982"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 4,
+     "amendment": 0,
+     "received": "2025-01-10",
+     "docId": "3853300"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 1,
+     "amendment": 0,
+     "received": "2025-04-14",
+     "docId": "3862949"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 0,
+     "received": "2025-07-14",
+     "docId": "3883343"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 0,
+     "received": "2025-10-15",
+     "docId": "3895306"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-12",
+     "docId": "3914702"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-06",
+     "docId": "3925686"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 1,
+     "received": "2026-07-16",
+     "docId": "3945098"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-05",
+     "docId": "3950877"
+    }
+   ]
+  },
+  {
+   "entityId": "461345",
+   "name": "BURGESS, RENEE C",
+   "location": "28TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "RQ-2024",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2024",
+     "period": 1,
+     "amendment": 0,
+     "received": "2024-04-15",
+     "docId": "3808966"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 2,
+     "amendment": 0,
+     "received": "2024-07-15",
+     "docId": "3824401"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 3,
+     "amendment": 0,
+     "received": "2025-01-28",
+     "docId": "3855787"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 4,
+     "amendment": 0,
+     "received": "2025-01-28",
+     "docId": "3855788"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 1,
+     "amendment": 0,
+     "received": "2025-04-15",
+     "docId": "3865154"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 0,
+     "received": "2025-07-23",
+     "docId": "3884615"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 0,
+     "received": "2025-10-20",
+     "docId": "3895874"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-13",
+     "docId": "3915154"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-10",
+     "docId": "3926794"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-16",
+     "docId": "3945013"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-07",
+     "docId": "3958471"
+    }
+   ]
+  },
+  {
+   "entityId": "510023",
+   "name": "BURRELL, HOWARD",
+   "location": "24TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "459078",
+   "name": "BURZICHELLI, JOHN J",
+   "location": " 3RD LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2024",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2024",
+     "period": 1,
+     "amendment": 1,
+     "received": "2024-04-12",
+     "docId": "3808637"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 2,
+     "amendment": 0,
+     "received": "2024-07-10",
+     "docId": "3823503"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 3,
+     "amendment": 0,
+     "received": "2024-10-15",
+     "docId": "3840058"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 4,
+     "amendment": 0,
+     "received": "2025-01-13",
+     "docId": "3853767"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 1,
+     "amendment": 2,
+     "received": "2025-05-14",
+     "docId": "3868427"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 0,
+     "received": "2025-07-14",
+     "docId": "3883252"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 1,
+     "received": "2025-10-23",
+     "docId": "3896742"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-12",
+     "docId": "3914970"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-09",
+     "docId": "3926399"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-09",
+     "docId": "3942974"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-09",
+     "docId": "3958913"
+    }
+   ]
+  },
+  {
+   "entityId": "461719",
+   "name": "CORRADO, KRISTIN M",
+   "location": "40TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2024",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2024",
+     "period": 2,
+     "amendment": 0,
+     "received": "2024-07-16",
+     "docId": "3825657"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 3,
+     "amendment": 0,
+     "received": "2024-10-15",
+     "docId": "3840704"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 4,
+     "amendment": 0,
+     "received": "2025-01-15",
+     "docId": "3854358"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 1,
+     "amendment": 0,
+     "received": "2025-04-14",
+     "docId": "3862836"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 0,
+     "received": "2025-07-16",
+     "docId": "3883966"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 0,
+     "received": "2025-10-15",
+     "docId": "3894985"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-15",
+     "docId": "3915498"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 1,
+     "received": "2026-04-29",
+     "docId": "3929517"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-16",
+     "docId": "3945005"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-15",
+     "docId": "3960309"
+    }
+   ]
+  },
+  {
+   "entityId": "458997",
+   "name": "CRUZ-PEREZ, NILSA",
+   "location": " 5TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2024",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2024",
+     "period": 1,
+     "amendment": 0,
+     "received": "2024-04-15",
+     "docId": "3809015"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 2,
+     "amendment": 0,
+     "received": "2024-07-12",
+     "docId": "3824270"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 3,
+     "amendment": 0,
+     "received": "2024-10-15",
+     "docId": "3840065"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 4,
+     "amendment": 0,
+     "received": "2025-01-13",
+     "docId": "3853676"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 1,
+     "amendment": 0,
+     "received": "2025-04-10",
+     "docId": "3862328"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 0,
+     "received": "2025-07-15",
+     "docId": "3883574"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 0,
+     "received": "2025-10-14",
+     "docId": "3894386"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-12",
+     "docId": "3914452"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-14",
+     "docId": "3927778"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-14",
+     "docId": "3944363"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-08",
+     "docId": "3958634"
+    }
+   ]
+  },
+  {
+   "entityId": "459588",
+   "name": "CRYAN, JOSEPH",
+   "location": "20TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2024",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2024",
+     "period": 1,
+     "amendment": 2,
+     "received": "2026-03-16",
+     "docId": "3922595"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 2,
+     "amendment": 1,
+     "received": "2024-07-29",
+     "docId": "3826696"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 3,
+     "amendment": 1,
+     "received": "2025-01-03",
+     "docId": "3848569"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 4,
+     "amendment": 0,
+     "received": "2025-01-14",
+     "docId": "3854148"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 1,
+     "amendment": 4,
+     "received": "2026-03-27",
+     "docId": "3923235"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 1,
+     "received": "2025-07-10",
+     "docId": "3879633"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 0,
+     "received": "2025-10-16",
+     "docId": "3895505"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-07",
+     "docId": "3913814"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 1,
+     "received": "2026-05-04",
+     "docId": "3933016"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-13",
+     "docId": "3943823"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 1,
+     "received": "2026-12-23",
+     "docId": "3971296"
+    }
+   ]
+  },
+  {
+   "entityId": "461372",
+   "name": "DIEGNAN, PATRICK J JR",
+   "location": "18TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2024",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2024",
+     "period": 1,
+     "amendment": 1,
+     "received": "2024-06-27",
+     "docId": "3821794"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 2,
+     "amendment": 0,
+     "received": "2024-07-16",
+     "docId": "3825686"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 3,
+     "amendment": 0,
+     "received": "2024-10-15",
+     "docId": "3840579"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 4,
+     "amendment": 2,
+     "received": "2025-02-11",
+     "docId": "3857191"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 1,
+     "amendment": 0,
+     "received": "2025-04-15",
+     "docId": "3865443"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 2,
+     "received": "2025-08-20",
+     "docId": "3886543"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 0,
+     "received": "2025-10-15",
+     "docId": "3895364"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-16",
+     "docId": "3916088"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-16",
+     "docId": "3928381"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 1,
+     "received": "2026-09-21",
+     "docId": "3949191"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-15",
+     "docId": "3960626"
+    }
+   ]
+  },
+  {
+   "entityId": "459589",
+   "name": "DURR, EDWARD R JR",
+   "location": " 3RD LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "COS",
+    "D-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "459582",
+   "name": "GOPAL, VIN",
+   "location": "11TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "DX",
+    "RQ-2024",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2024",
+     "period": 1,
+     "amendment": 0,
+     "received": "2024-04-15",
+     "docId": "3809361"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 2,
+     "amendment": 0,
+     "received": "2024-07-15",
+     "docId": "3825642"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 3,
+     "amendment": 0,
+     "received": "2024-10-15",
+     "docId": "3840684"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 4,
+     "amendment": 0,
+     "received": "2025-01-15",
+     "docId": "3854814"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 1,
+     "amendment": 1,
+     "received": "2025-05-27",
+     "docId": "3872070"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 2,
+     "received": "2025-10-20",
+     "docId": "3895814"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 1,
+     "received": "2025-10-20",
+     "docId": "3895815"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-16",
+     "docId": "3916016"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 1,
+     "received": "2026-05-20",
+     "docId": "3935434"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-15",
+     "docId": "3944750"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-15",
+     "docId": "3960717"
+    }
+   ]
+  },
+  {
+   "entityId": "449166",
+   "name": "GRANT, JEFFREY E",
+   "location": "16TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "A-1",
+    "D-1",
+    "RQ-2022",
+    "RQ-2023",
+    "RQ-2024",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2022",
+     "period": 2,
+     "amendment": 0,
+     "received": "2022-07-18",
+     "docId": "3702806"
+    },
+    {
+     "form": "RQ-2022",
+     "period": 3,
+     "amendment": 0,
+     "received": "2022-10-14",
+     "docId": "3719136"
+    },
+    {
+     "form": "RQ-2022",
+     "period": 4,
+     "amendment": 1,
+     "received": "2023-01-25",
+     "docId": "3734920"
+    },
+    {
+     "form": "RQ-2023",
+     "period": 1,
+     "amendment": 0,
+     "received": "2023-05-08",
+     "docId": "3751294"
+    },
+    {
+     "form": "RQ-2023",
+     "period": 2,
+     "amendment": 0,
+     "received": "2023-07-19",
+     "docId": "3764816"
+    },
+    {
+     "form": "RQ-2023",
+     "period": 3,
+     "amendment": 0,
+     "received": "2023-09-15",
+     "docId": "3769231"
+    },
+    {
+     "form": "RQ-2023",
+     "period": 4,
+     "amendment": 0,
+     "received": "2024-02-12",
+     "docId": "3800218"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 1,
+     "amendment": 1,
+     "received": "2024-05-28",
+     "docId": "3818220"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 2,
+     "amendment": 1,
+     "received": "2024-08-09",
+     "docId": "3828144"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 3,
+     "amendment": 1,
+     "received": "2025-03-25",
+     "docId": "3860077"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 4,
+     "amendment": 0,
+     "received": "2025-03-17",
+     "docId": "3859645"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 1,
+     "amendment": 0,
+     "received": "2025-03-17",
+     "docId": "3859646"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 1,
+     "received": "2025-07-14",
+     "docId": "3883381"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 1,
+     "received": "2025-10-29",
+     "docId": "3898871"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-12",
+     "docId": "3914563"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-05-11",
+     "docId": "3933898"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-09",
+     "docId": "3943022"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-16",
+     "docId": "3960850"
+    }
+   ]
+  },
+  {
+   "entityId": "460817",
+   "name": "GREENSTEIN, LINDA R",
+   "location": "14TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2024",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2024",
+     "period": 1,
+     "amendment": 0,
+     "received": "2024-04-15",
+     "docId": "3809396"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 2,
+     "amendment": 0,
+     "received": "2024-07-15",
+     "docId": "3825535"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 3,
+     "amendment": 0,
+     "received": "2024-10-15",
+     "docId": "3840569"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 4,
+     "amendment": 0,
+     "received": "2025-01-15",
+     "docId": "3854683"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 1,
+     "amendment": 0,
+     "received": "2025-04-15",
+     "docId": "3865335"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 0,
+     "received": "2025-07-15",
+     "docId": "3883694"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 0,
+     "received": "2025-10-15",
+     "docId": "3895092"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-14",
+     "docId": "3915406"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-13",
+     "docId": "3927440"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-15",
+     "docId": "3944879"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-14",
+     "docId": "3960179"
+    }
+   ]
+  },
+  {
+   "entityId": "458989",
+   "name": "HENRY, OWEN",
+   "location": "12TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2024",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2024",
+     "period": 1,
+     "amendment": 0,
+     "received": "2024-04-08",
+     "docId": "3807538"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 2,
+     "amendment": 0,
+     "received": "2024-07-05",
+     "docId": "3822689"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 3,
+     "amendment": 0,
+     "received": "2024-10-07",
+     "docId": "3838252"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 4,
+     "amendment": 1,
+     "received": "2025-01-15",
+     "docId": "3854420"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 1,
+     "amendment": 0,
+     "received": "2025-04-11",
+     "docId": "3862557"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 0,
+     "received": "2025-07-09",
+     "docId": "3879249"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 1,
+     "received": "2025-11-19",
+     "docId": "3906863"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-05",
+     "docId": "3910114"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-15",
+     "docId": "3928136"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-10",
+     "docId": "3943239"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-13",
+     "docId": "3959248"
+    }
+   ]
+  },
+  {
+   "entityId": "459957",
+   "name": "HOLZAPFEL, JAMES W",
+   "location": "10TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2024",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2024",
+     "period": 1,
+     "amendment": 0,
+     "received": "2024-04-01",
+     "docId": "3804565"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 2,
+     "amendment": 0,
+     "received": "2024-07-01",
+     "docId": "3822159"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 3,
+     "amendment": 0,
+     "received": "2024-10-15",
+     "docId": "3840084"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 4,
+     "amendment": 0,
+     "received": "2025-01-16",
+     "docId": "3854845"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 1,
+     "amendment": 0,
+     "received": "2025-04-02",
+     "docId": "3860699"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 0,
+     "received": "2025-07-03",
+     "docId": "3878543"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 0,
+     "received": "2025-10-06",
+     "docId": "3892039"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-12",
+     "docId": "3914433"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-14",
+     "docId": "3927739"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-07",
+     "docId": "3942638"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-05",
+     "docId": "3950333"
+    }
+   ]
+  },
+  {
+   "entityId": "466237",
+   "name": "JOHNSON, GORDON M",
+   "location": "37TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "A-1",
+    "D-1",
+    "DX",
+    "RQ-2024",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2024",
+     "period": 4,
+     "amendment": 0,
+     "received": "2025-01-15",
+     "docId": "3854725"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 1,
+     "amendment": 1,
+     "received": "2025-10-22",
+     "docId": "3896327"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 1,
+     "received": "2025-10-22",
+     "docId": "3896326"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 1,
+     "received": "2025-10-22",
+     "docId": "3896325"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-14",
+     "docId": "3915448"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 1,
+     "received": "2026-05-12",
+     "docId": "3934140"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-15",
+     "docId": "3944818"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-15",
+     "docId": "3960389"
+    }
+   ]
+  },
+  {
+   "entityId": "509189",
+   "name": "JONES, KEVIN",
+   "location": "28TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "459594",
+   "name": "LAGANA, JOSEPH A",
+   "location": "38TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "RQ-2024",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2024",
+     "period": 1,
+     "amendment": 2,
+     "received": "2024-07-22",
+     "docId": "3826268"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 2,
+     "amendment": 0,
+     "received": "2024-08-08",
+     "docId": "3828093"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 3,
+     "amendment": 0,
+     "received": "2024-11-15",
+     "docId": "3846187"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 4,
+     "amendment": 1,
+     "received": "2025-05-12",
+     "docId": "3867766"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 1,
+     "amendment": 0,
+     "received": "2025-04-30",
+     "docId": "3866414"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 1,
+     "received": "2025-08-26",
+     "docId": "3886754"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 0,
+     "received": "2025-10-27",
+     "docId": "3898256"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 3,
+     "received": "2026-05-21",
+     "docId": "3935667"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 1,
+     "received": "2026-05-13",
+     "docId": "3934229"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-16",
+     "docId": "3945159"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-15",
+     "docId": "3960646"
+    }
+   ]
+  },
+  {
+   "entityId": "509921",
+   "name": "LEE, A KEN",
+   "location": " 6TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "536538",
+   "name": "MACURDY, ANDREW",
+   "location": "21ST LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-14",
+     "docId": "3944434"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-15",
+     "docId": "3960457"
+    }
+   ]
+  },
+  {
+   "entityId": "454586",
+   "name": "MCKEON, JOHN",
+   "location": "27TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "DX",
+    "RQ-2023",
+    "RQ-2024",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2023",
+     "period": 4,
+     "amendment": 0,
+     "received": "2024-01-12",
+     "docId": "3797056"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 1,
+     "amendment": 0,
+     "received": "2024-04-15",
+     "docId": "3809094"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 2,
+     "amendment": 0,
+     "received": "2024-07-15",
+     "docId": "3824534"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 3,
+     "amendment": 0,
+     "received": "2024-10-15",
+     "docId": "3840448"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 4,
+     "amendment": 0,
+     "received": "2025-01-15",
+     "docId": "3854387"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 1,
+     "amendment": 2,
+     "received": "2026-10-13",
+     "docId": "3959212"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 1,
+     "received": "2026-10-13",
+     "docId": "3959213"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 1,
+     "received": "2026-10-13",
+     "docId": "3959214"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 1,
+     "received": "2026-10-13",
+     "docId": "3959215"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 1,
+     "received": "2026-10-13",
+     "docId": "3959216"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-10-13",
+     "docId": "3959232"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-13",
+     "docId": "3959237"
+    }
+   ]
+  },
+  {
+   "entityId": "461346",
+   "name": "MCKNIGHT, ANGELA V",
+   "location": "31ST LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2024",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2024",
+     "period": 2,
+     "amendment": 1,
+     "received": "2024-07-31",
+     "docId": "3826872"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 3,
+     "amendment": 0,
+     "received": "2024-10-18",
+     "docId": "3841083"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 4,
+     "amendment": 1,
+     "received": "2025-01-16",
+     "docId": "3855030"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 1,
+     "amendment": 0,
+     "received": "2025-04-15",
+     "docId": "3865109"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 0,
+     "received": "2025-07-07",
+     "docId": "3878574"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 0,
+     "received": "2025-10-15",
+     "docId": "3895067"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-16",
+     "docId": "3916108"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-06",
+     "docId": "3925748"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 1,
+     "received": "2026-08-10",
+     "docId": "3946403"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-14",
+     "docId": "3960059"
+    }
+   ]
+  },
+  {
+   "entityId": "454601",
+   "name": "MORIARTY, PAUL D",
+   "location": " 4TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "RQ-2024",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2024",
+     "period": 1,
+     "amendment": 0,
+     "received": "2024-04-09",
+     "docId": "3807746"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 2,
+     "amendment": 0,
+     "received": "2024-07-10",
+     "docId": "3823491"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 3,
+     "amendment": 0,
+     "received": "2024-10-11",
+     "docId": "3839921"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 4,
+     "amendment": 0,
+     "received": "2025-01-14",
+     "docId": "3854226"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 1,
+     "amendment": 0,
+     "received": "2025-04-14",
+     "docId": "3865073"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 0,
+     "received": "2025-07-09",
+     "docId": "3879486"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 0,
+     "received": "2025-10-10",
+     "docId": "3894264"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-09",
+     "docId": "3914280"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-09",
+     "docId": "3926580"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-06",
+     "docId": "3942379"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-13",
+     "docId": "3959169"
+    }
+   ]
+  },
+  {
+   "entityId": "545587",
+   "name": "MOUDED, KIM",
+   "location": "21ST LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "459745",
+   "name": "MUKHERJI, RAJ",
+   "location": "32ND LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "DX",
+    "RQ-2024",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2024",
+     "period": 1,
+     "amendment": 0,
+     "received": "2024-04-16",
+     "docId": "3809746"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 2,
+     "amendment": 0,
+     "received": "2024-07-16",
+     "docId": "3825661"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 3,
+     "amendment": 0,
+     "received": "2024-10-15",
+     "docId": "3840661"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 4,
+     "amendment": 0,
+     "received": "2025-01-15",
+     "docId": "3854456"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 1,
+     "amendment": 0,
+     "received": "2025-04-16",
+     "docId": "3865551"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 0,
+     "received": "2025-07-16",
+     "docId": "3884019"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 0,
+     "received": "2025-10-16",
+     "docId": "3895516"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-16",
+     "docId": "3916200"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-16",
+     "docId": "3928407"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 1,
+     "received": "2026-10-15",
+     "docId": "3960409"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-15",
+     "docId": "3960411"
+    }
+   ]
+  },
+  {
+   "entityId": "459018",
+   "name": "O'SCANLON, DECLAN",
+   "location": "13TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "RQ-2024",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2024",
+     "period": 1,
+     "amendment": 3,
+     "received": "2024-07-26",
+     "docId": "3826571"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 2,
+     "amendment": 1,
+     "received": "2024-07-26",
+     "docId": "3826572"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 3,
+     "amendment": 0,
+     "received": "2024-10-15",
+     "docId": "3840015"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 4,
+     "amendment": 0,
+     "received": "2025-01-15",
+     "docId": "3854424"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 1,
+     "amendment": 0,
+     "received": "2025-04-14",
+     "docId": "3862873"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 0,
+     "received": "2025-07-14",
+     "docId": "3883199"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 0,
+     "received": "2025-10-14",
+     "docId": "3894408"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-15",
+     "docId": "3915798"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-13",
+     "docId": "3927298"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-08",
+     "docId": "3942821"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-14",
+     "docId": "3960051"
+    }
+   ]
+  },
+  {
+   "entityId": "545571",
+   "name": "ONYEMA, CHIGOZIE",
+   "location": "28TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-05-19",
+     "docId": "3935331"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-05-19",
+     "docId": "3935333"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-09-16",
+     "docId": "3949030"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-19",
+     "docId": "3961189"
+    }
+   ]
+  },
+  {
+   "entityId": "460280",
+   "name": "PAPPAS, MICHAEL",
+   "location": "16TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "A-1",
+    "D-1",
+    "RQ-2024",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2024",
+     "period": 2,
+     "amendment": 0,
+     "received": "2024-07-01",
+     "docId": "3822061"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 3,
+     "amendment": 0,
+     "received": "2024-10-01",
+     "docId": "3836419"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 4,
+     "amendment": 0,
+     "received": "2025-01-06",
+     "docId": "3848665"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 1,
+     "amendment": 0,
+     "received": "2025-04-01",
+     "docId": "3860628"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 0,
+     "received": "2025-07-03",
+     "docId": "3878542"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 0,
+     "received": "2025-10-02",
+     "docId": "3891081"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-05",
+     "docId": "3910240"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-01",
+     "docId": "3923471"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-01",
+     "docId": "3939307"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-01",
+     "docId": "3949992"
+    }
+   ]
+  },
+  {
+   "entityId": "461365",
+   "name": "PENNACCHIO, JOSEPH",
+   "location": "26TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2024",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2024",
+     "period": 1,
+     "amendment": 0,
+     "received": "2024-04-15",
+     "docId": "3808912"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 2,
+     "amendment": 0,
+     "received": "2024-07-15",
+     "docId": "3824737"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 3,
+     "amendment": 0,
+     "received": "2024-10-15",
+     "docId": "3840682"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 4,
+     "amendment": 0,
+     "received": "2025-01-15",
+     "docId": "3854341"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 1,
+     "amendment": 0,
+     "received": "2025-04-16",
+     "docId": "3865474"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 1,
+     "received": "2025-10-15",
+     "docId": "3895312"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 0,
+     "received": "2025-10-15",
+     "docId": "3895308"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-15",
+     "docId": "3915621"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-14",
+     "docId": "3927754"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-09",
+     "docId": "3943110"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-14",
+     "docId": "3960282"
+    }
+   ]
+  },
+  {
+   "entityId": "459062",
+   "name": "POLISTINA, VINCE",
+   "location": " 2ND LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2023",
+    "RQ-2024",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2023",
+     "period": 4,
+     "amendment": 1,
+     "received": "2025-01-16",
+     "docId": "3855107"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 1,
+     "amendment": 1,
+     "received": "2025-01-16",
+     "docId": "3855108"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 2,
+     "amendment": 1,
+     "received": "2025-01-16",
+     "docId": "3855110"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 3,
+     "amendment": 1,
+     "received": "2025-01-16",
+     "docId": "3855111"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 4,
+     "amendment": 1,
+     "received": "2025-01-16",
+     "docId": "3855113"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 1,
+     "amendment": 0,
+     "received": "2025-04-09",
+     "docId": "3861910"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 0,
+     "received": "2025-07-07",
+     "docId": "3878914"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 1,
+     "received": "2026-08-05",
+     "docId": "3946206"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-13",
+     "docId": "3914998"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-13",
+     "docId": "3927151"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-13",
+     "docId": "3944274"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-13",
+     "docId": "3959331"
+    }
+   ]
+  },
+  {
+   "entityId": "460922",
+   "name": "POU, NELLI",
+   "location": "35TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2024",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2024",
+     "period": 1,
+     "amendment": 2,
+     "received": "2026-01-15",
+     "docId": "3915528"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 2,
+     "amendment": 2,
+     "received": "2026-01-15",
+     "docId": "3915625"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 3,
+     "amendment": 1,
+     "received": "2026-01-15",
+     "docId": "3915629"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 4,
+     "amendment": 3,
+     "received": "2026-01-15",
+     "docId": "3915598"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 1,
+     "amendment": 1,
+     "received": "2026-01-15",
+     "docId": "3915531"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 1,
+     "received": "2026-01-15",
+     "docId": "3915533"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 1,
+     "received": "2026-01-15",
+     "docId": "3915535"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-15",
+     "docId": "3915628"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-06",
+     "docId": "3925718"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-13",
+     "docId": "3943906"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-13",
+     "docId": "3959550"
+    }
+   ]
+  },
+  {
+   "entityId": "459540",
+   "name": "RUIZ, M TERESA",
+   "location": "29TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2024",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2024",
+     "period": 1,
+     "amendment": 1,
+     "received": "2025-01-13",
+     "docId": "3854088"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 2,
+     "amendment": 1,
+     "received": "2025-01-13",
+     "docId": "3854089"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 3,
+     "amendment": 1,
+     "received": "2025-01-13",
+     "docId": "3854092"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 4,
+     "amendment": 1,
+     "received": "2025-01-13",
+     "docId": "3854093"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 1,
+     "amendment": 0,
+     "received": "2025-04-15",
+     "docId": "3865400"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 0,
+     "received": "2025-07-14",
+     "docId": "3883482"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 0,
+     "received": "2025-10-16",
+     "docId": "3895502"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-16",
+     "docId": "3916026"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 1,
+     "received": "2026-04-27",
+     "docId": "3929297"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 1,
+     "received": "2026-09-04",
+     "docId": "3948504"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 1,
+     "received": "2026-10-16",
+     "docId": "3967648"
+    }
+   ]
+  },
+  {
+   "entityId": "454569",
+   "name": "SARLO, PAUL A",
+   "location": "36TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2023",
+    "RQ-2024",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2023",
+     "period": 4,
+     "amendment": 0,
+     "received": "2024-01-16",
+     "docId": "3797233"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 1,
+     "amendment": 0,
+     "received": "2024-04-08",
+     "docId": "3807328"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 2,
+     "amendment": 0,
+     "received": "2024-07-11",
+     "docId": "3824014"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 3,
+     "amendment": 0,
+     "received": "2024-10-04",
+     "docId": "3837199"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 4,
+     "amendment": 0,
+     "received": "2025-01-08",
+     "docId": "3849177"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 1,
+     "amendment": 0,
+     "received": "2025-04-15",
+     "docId": "3865146"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 0,
+     "received": "2025-07-07",
+     "docId": "3878668"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 0,
+     "received": "2025-10-08",
+     "docId": "3893487"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-12",
+     "docId": "3914495"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-06",
+     "docId": "3925616"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 1,
+     "received": "2026-07-23",
+     "docId": "3945643"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-13",
+     "docId": "3959292"
+    }
+   ]
+  },
+  {
+   "entityId": "459260",
+   "name": "SCHEPISI, HOLLY",
+   "location": "39TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "RQ-2024",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2024",
+     "period": 1,
+     "amendment": 1,
+     "received": "2024-04-17",
+     "docId": "3810021"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 2,
+     "amendment": 1,
+     "received": "2025-01-02",
+     "docId": "3848374"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 3,
+     "amendment": 1,
+     "received": "2025-01-02",
+     "docId": "3848375"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 4,
+     "amendment": 0,
+     "received": "2025-01-13",
+     "docId": "3853934"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 1,
+     "amendment": 1,
+     "received": "2025-06-05",
+     "docId": "3874798"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 0,
+     "received": "2025-07-07",
+     "docId": "3878765"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 1,
+     "received": "2025-11-05",
+     "docId": "3900525"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-15",
+     "docId": "3915639"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-15",
+     "docId": "3927879"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-14",
+     "docId": "3944362"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-14",
+     "docId": "3960038"
+    }
+   ]
+  },
+  {
+   "entityId": "459103",
+   "name": "SCUTARI, NICHOLAS",
+   "location": "22ND LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "DX",
+    "RQ-2024",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2024",
+     "period": 1,
+     "amendment": 1,
+     "received": "2024-11-08",
+     "docId": "3844462"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 2,
+     "amendment": 1,
+     "received": "2024-11-08",
+     "docId": "3844463"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 3,
+     "amendment": 1,
+     "received": "2024-11-08",
+     "docId": "3844464"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 4,
+     "amendment": 0,
+     "received": "2025-01-13",
+     "docId": "3853715"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 1,
+     "amendment": 0,
+     "received": "2025-04-07",
+     "docId": "3861268"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 0,
+     "received": "2025-07-14",
+     "docId": "3883407"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 0,
+     "received": "2025-10-07",
+     "docId": "3893113"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-12",
+     "docId": "3914651"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-13",
+     "docId": "3927509"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-13",
+     "docId": "3943998"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-06",
+     "docId": "3951735"
+    }
+   ]
+  },
+  {
+   "entityId": "510031",
+   "name": "SELBY, QUADIR",
+   "location": "28TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "459081",
+   "name": "SINGER, ROBERT W",
+   "location": "30TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "DX"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "509491",
+   "name": "SINGH RIAR, SIMRAN",
+   "location": "15TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 1,
+     "received": "2026-10-27",
+     "docId": "3964403"
+    }
+   ]
+  },
+  {
+   "entityId": "454599",
+   "name": "SINGLETON, TROY E",
+   "location": " 7TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2024",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2024",
+     "period": 1,
+     "amendment": 0,
+     "received": "2024-04-01",
+     "docId": "3804579"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 2,
+     "amendment": 0,
+     "received": "2024-07-02",
+     "docId": "3822266"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 3,
+     "amendment": 0,
+     "received": "2024-10-01",
+     "docId": "3836414"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 4,
+     "amendment": 1,
+     "received": "2025-05-01",
+     "docId": "3866480"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 1,
+     "amendment": 0,
+     "received": "2025-04-01",
+     "docId": "3860574"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 0,
+     "received": "2025-06-26",
+     "docId": "3876967"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 0,
+     "received": "2025-10-02",
+     "docId": "3891049"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-06",
+     "docId": "3910270"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 3,
+     "received": "2026-06-12",
+     "docId": "3937917"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-02",
+     "docId": "3939440"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-02",
+     "docId": "3950215"
+    }
+   ]
+  },
+  {
+   "entityId": "473812",
+   "name": "SMITH, BOB",
+   "location": "17TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 0,
+     "received": "2025-07-10",
+     "docId": "3882644"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 0,
+     "received": "2025-10-14",
+     "docId": "3894827"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-14",
+     "docId": "3915314"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-13",
+     "docId": "3927465"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-15",
+     "docId": "3944737"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-15",
+     "docId": "3960684"
+    }
+   ]
+  },
+  {
+   "entityId": "538816",
+   "name": "SOOY, SARA",
+   "location": "23RD LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "459069",
+   "name": "SPACE, F PARKER",
+   "location": "24TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2024",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2024",
+     "period": 1,
+     "amendment": 0,
+     "received": "2024-04-03",
+     "docId": "3804825"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 2,
+     "amendment": 0,
+     "received": "2024-07-11",
+     "docId": "3823991"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 3,
+     "amendment": 0,
+     "received": "2024-10-15",
+     "docId": "3840102"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 4,
+     "amendment": 0,
+     "received": "2025-01-13",
+     "docId": "3853978"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 1,
+     "amendment": 0,
+     "received": "2025-04-10",
+     "docId": "3862404"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 0,
+     "received": "2025-07-02",
+     "docId": "3878297"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 0,
+     "received": "2025-10-09",
+     "docId": "3893829"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-13",
+     "docId": "3915046"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-13",
+     "docId": "3927278"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-07",
+     "docId": "3942605"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-15",
+     "docId": "3960526"
+    }
+   ]
+  },
+  {
+   "entityId": "460258",
+   "name": "STACK, BRIAN P",
+   "location": "33RD LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2024",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2024",
+     "period": 2,
+     "amendment": 0,
+     "received": "2024-07-12",
+     "docId": "3824104"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 3,
+     "amendment": 1,
+     "received": "2024-11-04",
+     "docId": "3844059"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 4,
+     "amendment": 0,
+     "received": "2025-01-15",
+     "docId": "3854337"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 1,
+     "amendment": 0,
+     "received": "2025-04-04",
+     "docId": "3861237"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 0,
+     "received": "2025-07-10",
+     "docId": "3879600"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 0,
+     "received": "2025-10-14",
+     "docId": "3894603"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-09",
+     "docId": "3914141"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-13",
+     "docId": "3927239"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-08",
+     "docId": "3942781"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-16",
+     "docId": "3967658"
+    }
+   ]
+  },
+  {
+   "entityId": "509954",
+   "name": "STATKUS, CAITLIN",
+   "location": "24TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "459029",
+   "name": "STEINHARDT, DOUGLAS",
+   "location": "23RD LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "DX",
+    "RQ-2024",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2024",
+     "period": 1,
+     "amendment": 0,
+     "received": "2024-04-12",
+     "docId": "3808604"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 2,
+     "amendment": 0,
+     "received": "2024-07-10",
+     "docId": "3823522"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 3,
+     "amendment": 0,
+     "received": "2024-10-15",
+     "docId": "3840034"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 4,
+     "amendment": 0,
+     "received": "2025-01-15",
+     "docId": "3854425"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 1,
+     "amendment": 0,
+     "received": "2025-04-07",
+     "docId": "3861352"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 0,
+     "received": "2025-07-14",
+     "docId": "3883200"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 0,
+     "received": "2025-10-14",
+     "docId": "3894390"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-15",
+     "docId": "3915654"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-09",
+     "docId": "3926390"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-06",
+     "docId": "3942367"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-14",
+     "docId": "3960013"
+    }
+   ]
+  },
+  {
+   "entityId": "509736",
+   "name": "SULEIMAN, MICHAEL",
+   "location": " 2ND LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "DX"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "510021",
+   "name": "SWEENEY, CONOR",
+   "location": "21ST LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "COS",
+    "D-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "454584",
+   "name": "TESTA, MICHAEL L JR",
+   "location": " 1ST LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2024",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2024",
+     "period": 1,
+     "amendment": 0,
+     "received": "2024-04-15",
+     "docId": "3808839"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 2,
+     "amendment": 0,
+     "received": "2024-07-02",
+     "docId": "3822230"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 3,
+     "amendment": 0,
+     "received": "2024-10-07",
+     "docId": "3837424"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 4,
+     "amendment": 0,
+     "received": "2025-01-08",
+     "docId": "3849291"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 1,
+     "amendment": 0,
+     "received": "2025-04-11",
+     "docId": "3862678"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 0,
+     "received": "2025-07-09",
+     "docId": "3879244"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 0,
+     "received": "2025-10-07",
+     "docId": "3892866"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-05",
+     "docId": "3910058"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-15",
+     "docId": "3928140"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-10",
+     "docId": "3943663"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 1,
+     "received": "2026-10-13",
+     "docId": "3959286"
+    }
+   ]
+  },
+  {
+   "entityId": "461391",
+   "name": "TIMBERLAKE, BRITNEE",
+   "location": "34TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2024",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2024",
+     "period": 1,
+     "amendment": 0,
+     "received": "2024-04-16",
+     "docId": "3809671"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 2,
+     "amendment": 0,
+     "received": "2024-07-16",
+     "docId": "3825687"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 3,
+     "amendment": 1,
+     "received": "2025-01-16",
+     "docId": "3854986"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 4,
+     "amendment": 0,
+     "received": "2025-01-16",
+     "docId": "3855004"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 1,
+     "amendment": 0,
+     "received": "2025-04-17",
+     "docId": "3865686"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 0,
+     "received": "2025-07-18",
+     "docId": "3884285"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 1,
+     "received": "2026-01-14",
+     "docId": "3915193"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-16",
+     "docId": "3916082"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-20",
+     "docId": "3928719"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-16",
+     "docId": "3945016"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-16",
+     "docId": "3967671"
+    }
+   ]
+  },
+  {
+   "entityId": "454583",
+   "name": "TIVER, LATHAM",
+   "location": " 8TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2024",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2024",
+     "period": 1,
+     "amendment": 0,
+     "received": "2024-04-15",
+     "docId": "3809066"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 2,
+     "amendment": 1,
+     "received": "2024-10-07",
+     "docId": "3837421"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 3,
+     "amendment": 0,
+     "received": "2024-10-07",
+     "docId": "3837422"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 4,
+     "amendment": 0,
+     "received": "2024-12-27",
+     "docId": "3848079"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 1,
+     "amendment": 0,
+     "received": "2025-04-04",
+     "docId": "3861216"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 0,
+     "received": "2025-07-09",
+     "docId": "3879243"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 0,
+     "received": "2025-10-07",
+     "docId": "3892865"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2025-12-31",
+     "docId": "3909864"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-15",
+     "docId": "3928149"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-06",
+     "docId": "3942234"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-13",
+     "docId": "3959243"
+    }
+   ]
+  },
+  {
+   "entityId": "461282",
+   "name": "TURNER, SHIRLEY K",
+   "location": "15TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2024",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2024",
+     "period": 1,
+     "amendment": 2,
+     "received": "2024-05-20",
+     "docId": "3814376"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 2,
+     "amendment": 1,
+     "received": "2025-01-15",
+     "docId": "3854417"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 3,
+     "amendment": 1,
+     "received": "2024-10-28",
+     "docId": "3842873"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 4,
+     "amendment": 1,
+     "received": "2025-01-15",
+     "docId": "3854418"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 1,
+     "amendment": 0,
+     "received": "2025-04-09",
+     "docId": "3861798"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 0,
+     "received": "2025-07-10",
+     "docId": "3879680"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 0,
+     "received": "2025-10-15",
+     "docId": "3894963"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-15",
+     "docId": "3915630"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 1,
+     "received": "2026-04-27",
+     "docId": "3929241"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-08",
+     "docId": "3942720"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 1,
+     "received": "2026-12-16",
+     "docId": "3971027"
+    }
+   ]
+  },
+  {
+   "entityId": "460814",
+   "name": "VITALE, JOSEPH F",
+   "location": "19TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "DX",
+    "RQ-2024",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2024",
+     "period": 1,
+     "amendment": 0,
+     "received": "2024-04-15",
+     "docId": "3809404"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 2,
+     "amendment": 0,
+     "received": "2024-07-15",
+     "docId": "3824692"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 3,
+     "amendment": 0,
+     "received": "2024-10-15",
+     "docId": "3840433"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 4,
+     "amendment": 0,
+     "received": "2025-01-14",
+     "docId": "3854254"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 1,
+     "amendment": 0,
+     "received": "2025-04-14",
+     "docId": "3865061"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 0,
+     "received": "2025-07-15",
+     "docId": "3883861"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 0,
+     "received": "2025-10-15",
+     "docId": "3895208"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-15",
+     "docId": "3915800"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-15",
+     "docId": "3928236"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-15",
+     "docId": "3944895"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-15",
+     "docId": "3960747"
+    }
+   ]
+  },
+  {
+   "entityId": "509932",
+   "name": "WALKER, JEREMIAH",
+   "location": "31ST LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "507267",
+   "name": "WIMBERLY, BENJIE",
+   "location": "35TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "461609",
+   "name": "ZWICKER, ANDREW",
+   "location": "16TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "RQ-2024",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2024",
+     "period": 2,
+     "amendment": 0,
+     "received": "2024-07-12",
+     "docId": "3824239"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 3,
+     "amendment": 0,
+     "received": "2024-10-09",
+     "docId": "3839210"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 4,
+     "amendment": 0,
+     "received": "2025-01-14",
+     "docId": "3854134"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 1,
+     "amendment": 0,
+     "received": "2025-04-14",
+     "docId": "3862869"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 0,
+     "received": "2025-07-11",
+     "docId": "3883062"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 0,
+     "received": "2025-10-09",
+     "docId": "3893686"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-12",
+     "docId": "3914564"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-15",
+     "docId": "3927901"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-15",
+     "docId": "3944656"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-13",
+     "docId": "3959196"
+    }
+   ]
+  },
+  {
+   "entityId": "502795",
+   "name": "ABDELAZIZ, ALAA",
+   "location": "35TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 1,
+     "received": "2026-04-15",
+     "docId": "3927954"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-23",
+     "docId": "3945614"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-26",
+     "docId": "3964251"
+    }
+   ]
+  },
+  {
+   "entityId": "459746",
+   "name": "ALLEN, JOHN",
+   "location": "32ND LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [],
+   "reports": []
+  },
+  {
+   "entityId": "502743",
+   "name": "ANGELOZZI, ANTHONY",
+   "location": " 8TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-10",
+     "docId": "3926865"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-06",
+     "docId": "3942418"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-13",
+     "docId": "3959217"
+    }
+   ]
+  },
+  {
+   "entityId": "502855",
+   "name": "AZZARITI, JOHN V JR",
+   "location": "39TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-06",
+     "docId": "3925661"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-14",
+     "docId": "3944381"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-14",
+     "docId": "3960016"
+    }
+   ]
+  },
+  {
+   "entityId": "502693",
+   "name": "BAGOLIE, ROSAURA",
+   "location": "27TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-15",
+     "docId": "3915575"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-15",
+     "docId": "3928243"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-15",
+     "docId": "3944992"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-15",
+     "docId": "3960359"
+    }
+   ]
+  },
+  {
+   "entityId": "503871",
+   "name": "BAILEY, DAVE JR",
+   "location": " 3RD LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-16",
+     "docId": "3928394"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 1,
+     "received": "2026-07-30",
+     "docId": "3945952"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-16",
+     "docId": "3960796"
+    }
+   ]
+  },
+  {
+   "entityId": "508572",
+   "name": "BARLAS, AL",
+   "location": "40TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 1,
+     "received": "2026-11-23",
+     "docId": "3968586"
+    }
+   ]
+  },
+  {
+   "entityId": "502818",
+   "name": "BARRANCO, CHRISTIAN E",
+   "location": "25TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-16",
+     "docId": "3928436"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-23",
+     "docId": "3945646"
+    }
+   ]
+  },
+  {
+   "entityId": "509993",
+   "name": "BENJAMIN, MATTHEW",
+   "location": "15TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "DX"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "505073",
+   "name": "BERGEN, BRIAN",
+   "location": "26TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 1,
+     "received": "2026-08-18",
+     "docId": "3946807"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 1,
+     "received": "2026-08-19",
+     "docId": "3946808"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 1,
+     "received": "2026-10-27",
+     "docId": "3964431"
+    }
+   ]
+  },
+  {
+   "entityId": "505256",
+   "name": "BHALLA, RAVI S",
+   "location": "32ND LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "503851",
+   "name": "BRENNAN, KATIE",
+   "location": "32ND LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "510012",
+   "name": "BUDESHEIM, TORI",
+   "location": "26TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [],
+   "reports": []
+  },
+  {
+   "entityId": "502670",
+   "name": "CALABRESE, CLINTON",
+   "location": "36TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "DX",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-15",
+     "docId": "3928194"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-15",
+     "docId": "3944768"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-13",
+     "docId": "3959712"
+    }
+   ]
+  },
+  {
+   "entityId": "481932",
+   "name": "CAPUTO, RALPH",
+   "location": "34TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 0,
+     "received": "2025-10-14",
+     "docId": "3894792"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-02-10",
+     "docId": "3917554"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 2,
+     "received": "2026-09-03",
+     "docId": "3948489"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 1,
+     "received": "2026-07-09",
+     "docId": "3943129"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-13",
+     "docId": "3959228"
+    }
+   ]
+  },
+  {
+   "entityId": "502624",
+   "name": "CARTER, LINDA",
+   "location": "22ND LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-06",
+     "docId": "3925697"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-06",
+     "docId": "3942207"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-05",
+     "docId": "3950316"
+    }
+   ]
+  },
+  {
+   "entityId": "502683",
+   "name": "CITRON, GUY",
+   "location": "23RD LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [],
+   "reports": []
+  },
+  {
+   "entityId": "505245",
+   "name": "CLIFTON, ROBERT",
+   "location": "12TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-15",
+     "docId": "3928203"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-16",
+     "docId": "3945014"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-15",
+     "docId": "3960720"
+    }
+   ]
+  },
+  {
+   "entityId": "502770",
+   "name": "COLLAZOS-GILL, ALIXON",
+   "location": "27TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-13",
+     "docId": "3927225"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-13",
+     "docId": "3943782"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-06",
+     "docId": "3951374"
+    }
+   ]
+  },
+  {
+   "entityId": "504716",
+   "name": "CORLEY, JASON M SR",
+   "location": "13TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 1,
+     "received": "2026-04-30",
+     "docId": "3929647"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-15",
+     "docId": "3944597"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-15",
+     "docId": "3960329"
+    }
+   ]
+  },
+  {
+   "entityId": "503625",
+   "name": "COUGHLIN, CRAIG J",
+   "location": "19TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-13",
+     "docId": "3927563"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 3,
+     "received": "2026-08-21",
+     "docId": "3947049"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-09",
+     "docId": "3959108"
+    }
+   ]
+  },
+  {
+   "entityId": "509943",
+   "name": "CROSON, DANIEL",
+   "location": "21ST LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "502780",
+   "name": "DANIELSEN, JOSEPH",
+   "location": "17TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-07-16",
+     "docId": "3945024"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-27",
+     "docId": "3945696"
+    }
+   ]
+  },
+  {
+   "entityId": "502628",
+   "name": "DEANGELO, WAYNE",
+   "location": "14TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-02",
+     "docId": "3925580"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-06",
+     "docId": "3942115"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-05",
+     "docId": "3951089"
+    }
+   ]
+  },
+  {
+   "entityId": "505316",
+   "name": "DEPHILLIPS, CHRISTOPHER P",
+   "location": "40TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-15",
+     "docId": "3960540"
+    }
+   ]
+  },
+  {
+   "entityId": "505199",
+   "name": "DIMAIO, JOHN",
+   "location": "23RD LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-15",
+     "docId": "3927926"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-14",
+     "docId": "3944500"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-14",
+     "docId": "3960101"
+    }
+   ]
+  },
+  {
+   "entityId": "502656",
+   "name": "DONLON, MARGIE",
+   "location": "11TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-15",
+     "docId": "3928331"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-15",
+     "docId": "3944755"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-14",
+     "docId": "3960177"
+    }
+   ]
+  },
+  {
+   "entityId": "502772",
+   "name": "DRULIS, MITCHELLE",
+   "location": "16TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "RQ-2023",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2023",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-02-24",
+     "docId": "3919301"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-15",
+     "docId": "3928280"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-15",
+     "docId": "3944972"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-14",
+     "docId": "3960055"
+    }
+   ]
+  },
+  {
+   "entityId": "502735",
+   "name": "DUNN, AURA  K",
+   "location": "25TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 1,
+     "received": "2026-06-08",
+     "docId": "3937692"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 1,
+     "received": "2026-10-14",
+     "docId": "3960197"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-14",
+     "docId": "3960198"
+    }
+   ]
+  },
+  {
+   "entityId": "509930",
+   "name": "EGAN, KEVIN P",
+   "location": "17TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-11-06",
+     "docId": "3967718"
+    }
+   ]
+  },
+  {
+   "entityId": "503412",
+   "name": "FANTASIA, DAWN",
+   "location": "24TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-15",
+     "docId": "3928163"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-10",
+     "docId": "3943237"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-13",
+     "docId": "3959244"
+    }
+   ]
+  },
+  {
+   "entityId": "545580",
+   "name": "FIELDS, CHRIS",
+   "location": "23RD LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "503417",
+   "name": "FLYNN, VICTORIA",
+   "location": "13TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-15",
+     "docId": "3928161"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 1,
+     "received": "2026-07-10",
+     "docId": "3943469"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-13",
+     "docId": "3959250"
+    }
+   ]
+  },
+  {
+   "entityId": "502769",
+   "name": "FREIMAN, ROY D",
+   "location": "16TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-13",
+     "docId": "3927240"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-15",
+     "docId": "3944658"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-13",
+     "docId": "3959192"
+    }
+   ]
+  },
+  {
+   "entityId": "509811",
+   "name": "GARCIA-POWERS, ADRIAN",
+   "location": "36TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "509984",
+   "name": "GARRIGA, CORY",
+   "location": "31ST LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "502934",
+   "name": "GREENWALD, LOUIS D",
+   "location": " 6TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-14",
+     "docId": "3927757"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-13",
+     "docId": "3943808"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-15",
+     "docId": "3960361"
+    }
+   ]
+  },
+  {
+   "entityId": "502894",
+   "name": "GUARDIAN, DON",
+   "location": " 2ND LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-06",
+     "docId": "3925717"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 1,
+     "received": "2026-08-05",
+     "docId": "3946194"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-13",
+     "docId": "3959335"
+    }
+   ]
+  },
+  {
+   "entityId": "505087",
+   "name": "HAIDER, SHAMA",
+   "location": "37TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-15",
+     "docId": "3927928"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-15",
+     "docId": "3944761"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-15",
+     "docId": "3960333"
+    }
+   ]
+  },
+  {
+   "entityId": "502742",
+   "name": "HUTCHISON, DAN",
+   "location": " 4TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-09",
+     "docId": "3926588"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-06",
+     "docId": "3942352"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-13",
+     "docId": "3959166"
+    }
+   ]
+  },
+  {
+   "entityId": "504396",
+   "name": "INGANAMORT, MICHAEL",
+   "location": "24TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-06",
+     "docId": "3925709"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-09",
+     "docId": "3943179"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-02",
+     "docId": "3950120"
+    }
+   ]
+  },
+  {
+   "entityId": "502748",
+   "name": "KANE, MELINDA",
+   "location": " 6TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-10",
+     "docId": "3926671"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-06",
+     "docId": "3942450"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-07",
+     "docId": "3958467"
+    }
+   ]
+  },
+  {
+   "entityId": "502915",
+   "name": "KANITRA, PAUL",
+   "location": "10TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-14",
+     "docId": "3927782"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-07",
+     "docId": "3942636"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-05",
+     "docId": "3950335"
+    }
+   ]
+  },
+  {
+   "entityId": "502688",
+   "name": "KARABINCHAK, ROBERT",
+   "location": "18TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "DX",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-15",
+     "docId": "3927937"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 1,
+     "received": "2026-07-14",
+     "docId": "3944423"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-05",
+     "docId": "3950701"
+    }
+   ]
+  },
+  {
+   "entityId": "502744",
+   "name": "KATZ, ANDREA",
+   "location": " 8TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-10",
+     "docId": "3926835"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-06",
+     "docId": "3942384"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-13",
+     "docId": "3959218"
+    }
+   ]
+  },
+  {
+   "entityId": "505071",
+   "name": "KEAN, SEAN",
+   "location": "30TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-13",
+     "docId": "3927222"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-06",
+     "docId": "3942366"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-14",
+     "docId": "3960014"
+    }
+   ]
+  },
+  {
+   "entityId": "502622",
+   "name": "KEARNEY, VINCENT",
+   "location": "21ST LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-06",
+     "docId": "3925601"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-02",
+     "docId": "3942073"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-02",
+     "docId": "3950262"
+    }
+   ]
+  },
+  {
+   "entityId": "502623",
+   "name": "KENNEDY, JAMES",
+   "location": "22ND LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [],
+   "reports": []
+  },
+  {
+   "entityId": "545581",
+   "name": "KIRSH, MICHAEL",
+   "location": "23RD LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "502640",
+   "name": "LOPEZ, YVONNE",
+   "location": "19TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 1,
+     "received": "2026-04-27",
+     "docId": "3929296"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-21",
+     "docId": "3945482"
+    }
+   ]
+  },
+  {
+   "entityId": "503718",
+   "name": "MACURDY, ANDREW",
+   "location": "21ST LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "RDE"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "508239",
+   "name": "MALLOY, STEVENSON",
+   "location": " 2ND LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "A-1",
+    "CQ-2026",
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-06",
+     "docId": "3951444"
+    }
+   ]
+  },
+  {
+   "entityId": "470868",
+   "name": "MAREK, WAYNE",
+   "location": "26TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "PFD-1",
+    "RQ-2020",
+    "RQ-2021",
+    "RQ-2022",
+    "RQ-2023",
+    "RQ-2024",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2020",
+     "period": 4,
+     "amendment": 0,
+     "received": "2021-01-22",
+     "docId": "3635098"
+    },
+    {
+     "form": "RQ-2021",
+     "period": 1,
+     "amendment": 1,
+     "received": "2021-05-17",
+     "docId": "3650558"
+    },
+    {
+     "form": "RQ-2021",
+     "period": 2,
+     "amendment": 0,
+     "received": "2021-07-12",
+     "docId": "3658120"
+    },
+    {
+     "form": "RQ-2021",
+     "period": 3,
+     "amendment": 4,
+     "received": "2021-10-29",
+     "docId": "3673944"
+    },
+    {
+     "form": "RQ-2021",
+     "period": 4,
+     "amendment": 0,
+     "received": "2022-01-10",
+     "docId": "3679585"
+    },
+    {
+     "form": "RQ-2022",
+     "period": 1,
+     "amendment": 1,
+     "received": "2022-04-11",
+     "docId": "3688905"
+    },
+    {
+     "form": "RQ-2022",
+     "period": 2,
+     "amendment": 0,
+     "received": "2022-07-05",
+     "docId": "3699995"
+    },
+    {
+     "form": "RQ-2022",
+     "period": 3,
+     "amendment": 0,
+     "received": "2022-10-04",
+     "docId": "3713572"
+    },
+    {
+     "form": "RQ-2022",
+     "period": 4,
+     "amendment": 0,
+     "received": "2023-01-09",
+     "docId": "3731898"
+    },
+    {
+     "form": "RQ-2023",
+     "period": 1,
+     "amendment": 0,
+     "received": "2023-04-03",
+     "docId": "3740118"
+    },
+    {
+     "form": "RQ-2023",
+     "period": 2,
+     "amendment": 0,
+     "received": "2023-07-10",
+     "docId": "3760795"
+    },
+    {
+     "form": "RQ-2023",
+     "period": 3,
+     "amendment": 0,
+     "received": "2023-10-10",
+     "docId": "3772619"
+    },
+    {
+     "form": "RQ-2023",
+     "period": 4,
+     "amendment": 0,
+     "received": "2024-01-08",
+     "docId": "3795797"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 1,
+     "amendment": 0,
+     "received": "2024-04-08",
+     "docId": "3807261"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 2,
+     "amendment": 0,
+     "received": "2024-07-15",
+     "docId": "3824390"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 3,
+     "amendment": 0,
+     "received": "2024-10-07",
+     "docId": "3837487"
+    },
+    {
+     "form": "RQ-2024",
+     "period": 4,
+     "amendment": 0,
+     "received": "2025-01-13",
+     "docId": "3853762"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 1,
+     "amendment": 1,
+     "received": "2025-04-08",
+     "docId": "3861565"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 2,
+     "amendment": 0,
+     "received": "2025-07-08",
+     "docId": "3878970"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 3,
+     "amendment": 0,
+     "received": "2025-10-14",
+     "docId": "3894409"
+    },
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-05",
+     "docId": "3910051"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-06",
+     "docId": "3925710"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-08",
+     "docId": "3942705"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-05",
+     "docId": "3950446"
+    }
+   ]
+  },
+  {
+   "entityId": "509950",
+   "name": "MASTRANGELO, THOMAS",
+   "location": "26TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "509829",
+   "name": "MCCLELLAN, ANTWAN",
+   "location": " 1ST LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "509854",
+   "name": "MCCOY, TENNILLE",
+   "location": "14TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 1,
+     "received": "2026-10-16",
+     "docId": "3967663"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-16",
+     "docId": "3967664"
+    }
+   ]
+  },
+  {
+   "entityId": "502916",
+   "name": "MCGUCKIN, GREGORY P",
+   "location": "10TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-14",
+     "docId": "3927755"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-07",
+     "docId": "3942637"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-05",
+     "docId": "3950334"
+    }
+   ]
+  },
+  {
+   "entityId": "504899",
+   "name": "MHYRE, GREG",
+   "location": " 9TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-09",
+     "docId": "3926403"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-15",
+     "docId": "3944934"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-14",
+     "docId": "3960024"
+    }
+   ]
+  },
+  {
+   "entityId": "502741",
+   "name": "MILLER, CODY",
+   "location": " 4TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 1,
+     "received": "2026-06-09",
+     "docId": "3937751"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-06",
+     "docId": "3942372"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-13",
+     "docId": "3959167"
+    }
+   ]
+  },
+  {
+   "entityId": "502749",
+   "name": "MOEN, WILLIAM F JR",
+   "location": " 5TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-10",
+     "docId": "3926921"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-09",
+     "docId": "3943187"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-07",
+     "docId": "3958564"
+    }
+   ]
+  },
+  {
+   "entityId": "502674",
+   "name": "MORALES, CARMEN",
+   "location": "34TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 3,
+     "received": "2026-11-24",
+     "docId": "3969194"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 4,
+     "received": "2026-12-29",
+     "docId": "3971444"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 1,
+     "received": "2026-11-24",
+     "docId": "3969202"
+    }
+   ]
+  },
+  {
+   "entityId": "502747",
+   "name": "MURPHY, CAROL A",
+   "location": " 7TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-10",
+     "docId": "3926980"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-14",
+     "docId": "3944367"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-08",
+     "docId": "3958636"
+    }
+   ]
+  },
+  {
+   "entityId": "503335",
+   "name": "ONYEMA, CHIGOZIE",
+   "location": "28TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "RDE"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "505088",
+   "name": "PARK, ELLEN J",
+   "location": "37TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 1,
+     "received": "2026-07-16",
+     "docId": "3945092"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-16",
+     "docId": "3945103"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-16",
+     "docId": "3967667"
+    }
+   ]
+  },
+  {
+   "entityId": "503442",
+   "name": "PAYNE, CATHERINE",
+   "location": "16TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "A-1",
+    "D-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "502655",
+   "name": "PETERPAUL, LUANNE",
+   "location": "11TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-15",
+     "docId": "3928332"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-15",
+     "docId": "3944756"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-14",
+     "docId": "3960176"
+    }
+   ]
+  },
+  {
+   "entityId": "509810",
+   "name": "PETERSON, ERIK",
+   "location": "23RD LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "A-1",
+    "D-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "502734",
+   "name": "PINTOR MARIN, ELIANA",
+   "location": "29TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-14",
+     "docId": "3927839"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 1,
+     "received": "2026-08-05",
+     "docId": "3946204"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-15",
+     "docId": "3960525"
+    }
+   ]
+  },
+  {
+   "entityId": "502684",
+   "name": "POWELL, TYLER",
+   "location": "23RD LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [],
+   "reports": []
+  },
+  {
+   "entityId": "502626",
+   "name": "QUIJANO, ANNETTE",
+   "location": "20TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "DX",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 1,
+     "received": "2026-04-13",
+     "docId": "3927289"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-06",
+     "docId": "3942246"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-05",
+     "docId": "3950305"
+    }
+   ]
+  },
+  {
+   "entityId": "509963",
+   "name": "QUINTERO, JOE",
+   "location": "32ND LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "459747",
+   "name": "RAMIREZ, JESSICA",
+   "location": "32ND LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [],
+   "reports": []
+  },
+  {
+   "entityId": "502608",
+   "name": "REDZIO, SEAN",
+   "location": "35TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "509518",
+   "name": "REYNOLDS-JACKSON, VERLINA",
+   "location": "15TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-15",
+     "docId": "3960659"
+    }
+   ]
+  },
+  {
+   "entityId": "509888",
+   "name": "ROBINSON, PATRICK",
+   "location": " 5TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "502627",
+   "name": "RODRIGUEZ, EDUARDO",
+   "location": "20TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 1,
+     "received": "2026-09-29",
+     "docId": "3949746"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 1,
+     "received": "2026-09-29",
+     "docId": "3949745"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-15",
+     "docId": "3960633"
+    }
+   ]
+  },
+  {
+   "entityId": "507245",
+   "name": "RODRIGUEZ, GABRIEL",
+   "location": "33RD LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-08-24",
+     "docId": "3947060"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-12-03",
+     "docId": "3970184"
+    }
+   ]
+  },
+  {
+   "entityId": "505068",
+   "name": "ROWAN, MAUREEN",
+   "location": " 2ND LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 1,
+     "received": "2026-08-26",
+     "docId": "3947226"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 1,
+     "received": "2026-08-25",
+     "docId": "3947164"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-14",
+     "docId": "3960152"
+    }
+   ]
+  },
+  {
+   "entityId": "504900",
+   "name": "RUMPF, BRIAN",
+   "location": " 9TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-09",
+     "docId": "3926405"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-10",
+     "docId": "3943229"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-14",
+     "docId": "3960026"
+    }
+   ]
+  },
+  {
+   "entityId": "505575",
+   "name": "SAMPSON, WILLIAM B IV",
+   "location": "31ST LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "503415",
+   "name": "SAUICKIE, ALEXANDER",
+   "location": "12TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-15",
+     "docId": "3928157"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-10",
+     "docId": "3943234"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-13",
+     "docId": "3959242"
+    }
+   ]
+  },
+  {
+   "entityId": "502638",
+   "name": "SCHAER, GARY",
+   "location": "36TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "DX",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-22",
+     "docId": "3929021"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 1,
+     "received": "2026-10-19",
+     "docId": "3961160"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-20",
+     "docId": "3961246"
+    }
+   ]
+  },
+  {
+   "entityId": "503416",
+   "name": "SCHARFENBERGER, GERARD",
+   "location": "13TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-15",
+     "docId": "3928158"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-10",
+     "docId": "3943240"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-13",
+     "docId": "3959249"
+    }
+   ]
+  },
+  {
+   "entityId": "505971",
+   "name": "SCHNALL, ALEXANDER",
+   "location": "30TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-14",
+     "docId": "3944546"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-13",
+     "docId": "3959813"
+    }
+   ]
+  },
+  {
+   "entityId": "509991",
+   "name": "SHAW, STEPHEN",
+   "location": "26TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "503872",
+   "name": "SIMMONS, HEATHER",
+   "location": " 3RD LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 1,
+     "received": "2026-04-16",
+     "docId": "3928438"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 1,
+     "received": "2026-08-31",
+     "docId": "3947362"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-16",
+     "docId": "3960793"
+    }
+   ]
+  },
+  {
+   "entityId": "505250",
+   "name": "SIMONSEN, ERIK",
+   "location": " 1ST LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "502666",
+   "name": "SINGH, BALVIR",
+   "location": " 7TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-17",
+     "docId": "3928581"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-16",
+     "docId": "3945070"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-15",
+     "docId": "3960693"
+    }
+   ]
+  },
+  {
+   "entityId": "505341",
+   "name": "SOMMA, ANTHONY",
+   "location": "25TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-13",
+     "docId": "3943867"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-15",
+     "docId": "3960347"
+    }
+   ]
+  },
+  {
+   "entityId": "502750",
+   "name": "SPEARMAN, WILLIAM",
+   "location": " 5TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-10",
+     "docId": "3926948"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-09",
+     "docId": "3943191"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 1,
+     "received": "2026-10-07",
+     "docId": "3958468"
+    }
+   ]
+  },
+  {
+   "entityId": "509883",
+   "name": "SPEIGHT, SHANIQUE",
+   "location": "28TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "D-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "509886",
+   "name": "SPEIGHT, SHANIQUE",
+   "location": "29TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "502649",
+   "name": "STANLEY, STERLEY",
+   "location": "18TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-14",
+     "docId": "3927744"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-15",
+     "docId": "3944616"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-13",
+     "docId": "3959835"
+    }
+   ]
+  },
+  {
+   "entityId": "502689",
+   "name": "STEWART, KENYATTA",
+   "location": "35TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 1,
+     "received": "2026-05-01",
+     "docId": "3929906"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-14",
+     "docId": "3944405"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-13",
+     "docId": "3959952"
+    }
+   ]
+  },
+  {
+   "entityId": "503352",
+   "name": "STUTZEL, KATE",
+   "location": "39TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "A-1",
+    "D-1",
+    "DX",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-07",
+     "docId": "3926068"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-08",
+     "docId": "3942695"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-07",
+     "docId": "3958584"
+    }
+   ]
+  },
+  {
+   "entityId": "502774",
+   "name": "SWAIN, LISA D",
+   "location": "38TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-15",
+     "docId": "3927943"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-16",
+     "docId": "3945080"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 1,
+     "received": "2026-10-15",
+     "docId": "3960328"
+    }
+   ]
+  },
+  {
+   "entityId": "502723",
+   "name": "SWEENEY, MARISA",
+   "location": "25TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-07-14",
+     "docId": "3944397"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-14",
+     "docId": "3944398"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-16",
+     "docId": "3967644"
+    }
+   ]
+  },
+  {
+   "entityId": "503022",
+   "name": "SWIFT, CLAIRE",
+   "location": " 2ND LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-06",
+     "docId": "3925716"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-13",
+     "docId": "3944276"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-13",
+     "docId": "3959333"
+    }
+   ]
+  },
+  {
+   "entityId": "502771",
+   "name": "TULLY, PETER C",
+   "location": "38TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-13",
+     "docId": "3927233"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-15",
+     "docId": "3944660"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-06",
+     "docId": "3951415"
+    }
+   ]
+  },
+  {
+   "entityId": "509940",
+   "name": "URGILEZ, CESAR A",
+   "location": "37TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "A-1",
+    "D-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "502665",
+   "name": "VENEZIA, MICHAEL",
+   "location": "34TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-06",
+     "docId": "3925704"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-06",
+     "docId": "3942242"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-05",
+     "docId": "3950474"
+    }
+   ]
+  },
+  {
+   "entityId": "502669",
+   "name": "VERRELLI, ANTHONY",
+   "location": "15TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "DX",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-15",
+     "docId": "3928074"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-15",
+     "docId": "3960779"
+    }
+   ]
+  },
+  {
+   "entityId": "504249",
+   "name": "WEBBER, JAY",
+   "location": "26TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-14",
+     "docId": "3927672"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-15",
+     "docId": "3944696"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-15",
+     "docId": "3960473"
+    }
+   ]
+  },
+  {
+   "entityId": "502621",
+   "name": "WILKES, BARRY C",
+   "location": "38TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-07",
+     "docId": "3926149"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-04-13",
+     "docId": "3927521"
+    }
+   ]
+  },
+  {
+   "entityId": "509451",
+   "name": "WILLIAMS, QUASHINNA",
+   "location": "24TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "505072",
+   "name": "AMATO MHYRE & RUMPF",
+   "location": " 9TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-2",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-13",
+     "docId": "3927280"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-10",
+     "docId": "3943289"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-14",
+     "docId": "3960030"
+    }
+   ]
+  },
+  {
+   "entityId": "506959",
+   "name": "BRENNAN & QUINTERO             (BHALLA)",
+   "location": "32ND LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-2"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "502685",
+   "name": "CITRON & POWELL LD 23 DEMOCRATS",
+   "location": "23RD LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-2",
+    "RQ-2025",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2025",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-14",
+     "docId": "3915227"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-13",
+     "docId": "3927236"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-15",
+     "docId": "3944640"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-15",
+     "docId": "3960567"
+    }
+   ]
+  },
+  {
+   "entityId": "502773",
+   "name": "DRULIS FREIMAN & ZWICKER 16TH DISTRICT DEMOCRATS",
+   "location": "16TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-13",
+     "docId": "3927238"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-15",
+     "docId": "3944655"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-06",
+     "docId": "3951423"
+    }
+   ]
+  },
+  {
+   "entityId": "503527",
+   "name": "GOPAL DONLON & PETERPAUL FOR LD 11",
+   "location": "11TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-2",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-15",
+     "docId": "3928330"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-15",
+     "docId": "3944752"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-14",
+     "docId": "3960175"
+    }
+   ]
+  },
+  {
+   "entityId": "505310",
+   "name": "HAIDER & PARK FOR ASSEMBLY",
+   "location": "37TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 1,
+     "received": "2026-04-17",
+     "docId": "3928574"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-15",
+     "docId": "3944833"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-15",
+     "docId": "3960334"
+    }
+   ]
+  },
+  {
+   "entityId": "505181",
+   "name": "HOLZAPFEL KANITRA & MCGUCKIN",
+   "location": "10TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-2",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-09",
+     "docId": "3942965"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-05",
+     "docId": "3950332"
+    }
+   ]
+  },
+  {
+   "entityId": "502675",
+   "name": "MORALES & VENEZIA",
+   "location": "34TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-2",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-06",
+     "docId": "3925832"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-09",
+     "docId": "3942959"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-05",
+     "docId": "3950486"
+    }
+   ]
+  },
+  {
+   "entityId": "459748",
+   "name": "MUKHERJI ALLEN & RAMIREZ 32ND DISTRICT DEMOCRATS",
+   "location": "32ND LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-2",
+    "DX",
+    "RQ-2024"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2024",
+     "period": 1,
+     "amendment": 0,
+     "received": "2024-04-16",
+     "docId": "3809744"
+    }
+   ]
+  },
+  {
+   "entityId": "505246",
+   "name": "OWEN SAUICKE & CLIFTON",
+   "location": "12TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-2",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-15",
+     "docId": "3928156"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-10",
+     "docId": "3943238"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-13",
+     "docId": "3959247"
+    }
+   ]
+  },
+  {
+   "entityId": "502625",
+   "name": "SCUTARI KENNEDY & CARTER DISTRICT 22 DEMOCRATS",
+   "location": "22ND LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-2",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-06",
+     "docId": "3925597"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-02",
+     "docId": "3942072"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-02",
+     "docId": "3950261"
+    }
+   ]
+  },
+  {
+   "entityId": "505251",
+   "name": "SIMONSEN & MCCLELLAN",
+   "location": " 1ST LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-2",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 1,
+     "received": "2026-04-15",
+     "docId": "3928268"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-17",
+     "docId": "3945237"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-15",
+     "docId": "3960384"
+    }
+   ]
+  },
+  {
+   "entityId": "505200",
+   "name": "SPACE FANTASIA & INGANAMORT EFO",
+   "location": "24TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-2",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-10",
+     "docId": "3943316"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-15",
+     "docId": "3960539"
+    }
+   ]
+  },
+  {
+   "entityId": "502775",
+   "name": "SWAIN TULLY & LAGANA",
+   "location": "38TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "RQ-2026"
+   ],
+   "reports": [
+    {
+     "form": "RQ-2026",
+     "period": 1,
+     "amendment": 0,
+     "received": "2026-04-13",
+     "docId": "3927229"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 2,
+     "amendment": 0,
+     "received": "2026-07-15",
+     "docId": "3944659"
+    },
+    {
+     "form": "RQ-2026",
+     "period": 3,
+     "amendment": 0,
+     "received": "2026-10-06",
+     "docId": "3951389"
+    }
+   ]
+  }
+ ]
+}

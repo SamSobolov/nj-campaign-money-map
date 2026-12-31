@@ -3,9 +3,9 @@
 Spending buckets are assigned from ELEC's purpose text until the team's own key codes arrive;
 BUCKET_RULES below is the mapping to review.
 """
-import csv, json, re
+import csv, json, os, re
 
-from parse_r3 import contributor_type
+from parse_r3 import BIZ, POLITICAL, UNION, contributor_type
 
 KEY = {
     "M": "Mail",
@@ -52,6 +52,106 @@ def title(s):
 
 
 QEND = {1: "2026-03-31", 2: "2026-06-30", 3: "2026-09-30", 4: "2026-12-31"}
+
+
+QDAY = {1: "03-31", 2: "06-30", 3: "09-30", 4: "12-31"}
+# joint committees whose filed name doesn't contain each member's surname as ELEC lists it
+JOINT_MEMBERS = {"OWEN SAUICKE & CLIFTON": ["HENRY, OWEN", "SAUICKIE, ALEXANDER", "CLIFTON, ROBERT"]}
+
+
+def person(name):
+    """'AMATO, CARMEN F JR' -> 'Carmen F Amato Jr'"""
+    last, _, rest = (x.strip() for x in name.partition(","))
+    m = re.match(r"(.*?)\s+(JR|SR|II|III|IV)$", rest)
+    first, suffix = m.groups() if m else (rest, "")
+    cap = lambda s: re.sub(r"[A-Za-z]+", lambda w: w.group(0).capitalize(), s)
+    last = re.sub(r"^Mc([a-z])", lambda k: "Mc" + k.group(1).upper(), cap(last))
+    return " ".join(x for x in (cap(first), last, suffix.capitalize() if suffix in ("JR", "SR") else suffix) if x)
+
+
+PAID_PERSON = re.compile(r"PAYROLL|SALAR|WAGE|STIPEND|REIMB|CANVASS|CAMPAIGN WORK|CONSULT|INTERN\b")
+
+
+def hide_home_addresses(contributions, expenditures):
+    """Blank the address of anyone who looks like a person but isn't written "LAST, FIRST" (staff, reimbursed
+    candidates, sole proprietors). First names come from the donors themselves. Errs toward hiding: a missing
+    business address costs little, a published home address doesn't."""
+    first = {c["name"].split(",")[1].split()[0].upper() for c in contributions
+             if c["type"] == "Individual" and c["name"].split(",")[1:] and c["name"].split(",")[1].split()}
+    first = {n for n in first if len(n) > 2}
+
+    def personal(name, purpose=""):
+        up = re.sub(r"[^A-Z ,'-]", "", name.upper())
+        words = up.replace(",", " ").split()
+        if not 2 <= len(words) <= 5 or BIZ.search(up) or UNION.search(up) or POLITICAL.search(up):
+            return False
+        return any(w in first for w in words[:2]) or bool(PAID_PERSON.search(purpose.upper()))
+
+    n = 0
+    for r in contributions:
+        if r["address"] and r["type"] != "Individual" and personal(r["name"]):
+            r["address"] = ""; n += 1
+    for r in expenditures:
+        if r["address"] and personal(r["vendor"], r["purpose"]):
+            r["address"] = ""; n += 1
+    print("addresses hidden for names that look like people:", n)
+
+
+def legislative(contributions, expenditures):
+    """Candidate and joint committee accounts for the Legislative Districts layer."""
+    if not os.path.exists("data/legislative.json"):
+        return [], None
+    parsed = json.load(open("data/legislative.json"))
+    index = json.load(open(f"data/elec_index_legislative_{parsed['year']}.json"))["entities"]
+    reports = {}
+    for r in parsed["reports"]:
+        reports.setdefault(r["entityId"], []).append(r)
+    ents = []
+    for e in index:
+        rs = sorted(reports.get(e["entityId"], []), key=lambda r: (r["year"], r["quarter"]))
+        joint = "JOINT" in e["office"]
+        if e["party"] not in ("DEMOCRAT", "REPUBLICAN") or (joint and not rs):
+            continue
+        ent = {"id": f"LD-{e['entityId']}", "type": "Joint" if joint else "Candidate", "party": e["party"][0],
+               "ld": int(re.match(r"\s*(\d+)", e["location"]).group(1)), "county": "",
+               "name": title(re.sub(r"\s+", " ", e["name"])) if joint else (title(rs[-1]["committee"]) if rs else ""),
+               "cashOnHand": rs[-1]["closing"] if rs else 0,
+               "asOf": f"{rs[-1]['year']}-{QDAY[rs[-1]['quarter']]}" if rs else "",
+               "unitemized": round(sum(r["unitemized"] for r in rs), 2), "reports": len(rs),
+               "first": f"Q{rs[0]['quarter']} {rs[0]['year']}" if rs else "",
+               "last": f"Q{rs[-1]['quarter']} {rs[-1]['year']}" if rs else "", "elecName": e["name"], "listed": len(e["reports"])}
+        if not joint:
+            ent["candidate"], ent["office"] = person(e["name"]), title(e["office"])
+        ents.append(ent)
+        for r in rs:
+            for c in r["contributions"]:
+                contributions.append({"entityId": ent["id"], "name": c["name"], "type": "In-kind" if c["inKind"] and c["type"] == "Business" else c["type"],
+                                      "amount": c["amount"], "date": c["date"], "employer": c["employer"], "occupation": c["occupation"],
+                                      "address": "" if c["type"] == "Individual" else c["address"], "inKind": c["inKind"], "q": r["quarter"]})
+            for x in r["expenses"]:
+                expenditures.append({"entityId": ent["id"], "vendor": x["vendor"],
+                                     "address": "" if contributor_type(x["vendor"], "", "") == "Individual" else x["address"],
+                                     "amount": x["amount"], "date": x["date"], "purpose": x["purpose"],
+                                     "code": bucket(x["purpose"], x["schedule"]), "schedule": x["schedule"], "q": r["quarter"]})
+    for j in (e for e in ents if e["type"] == "Joint"):
+        same = [c for c in ents if c["type"] == "Candidate" and (c["ld"], c["party"]) == (j["ld"], j["party"])]
+        want = JOINT_MEMBERS.get(j["elecName"])
+        up = j["elecName"].upper()
+        members = [c for c in same if (c["elecName"] in want if want else re.search(rf"\b{re.escape(c['elecName'].split(',')[0])}\b", up))]
+        j["members"] = [c["id"] for c in members]
+        print(f"  LD {j['ld']} {j['party']} {j['name']}: {', '.join(c['candidate'] for c in members) or 'NO MEMBERS FOUND'}")
+    # keep candidates who have filed, or who share a joint committee that has
+    shared = {m for j in ents if j["type"] == "Joint" for m in j["members"]}
+    kept = [e for e in ents if e["reports"] or e["id"] in shared]
+    none = sorted(((e["ld"], e["party"], e["candidate"]) for e in ents if e not in kept and not e["listed"]))
+    for e in ents:
+        if e["listed"] != e["reports"]:
+            print(f"  INCOMPLETE {e['elecName']}: {e['reports']} of {e['listed']} reports loaded")
+    for e in kept:
+        e.pop("elecName"); e.pop("listed")
+    rs = [(r["year"], r["quarter"]) for r in parsed["reports"]]
+    return kept, {"year": parsed["year"], "through": "Q{1} {0}".format(*max(rs)) if rs else "",
+                  "notFiled": [{"ld": a, "party": b, "candidate": c} for a, b, c in none]}
 
 
 def main():
@@ -101,10 +201,13 @@ def main():
                                  "q": r["quarter"]})
     for e in entities.values():
         e.pop("_q")
+    county_c, county_e = len(contributions), len(expenditures)
+    leg_entities, leg = legislative(contributions, expenditures)
+    hide_home_addresses(contributions, expenditures)
     qs = sorted({r["quarter"] for r in reports})
     period = f"2026 Q{qs[0]}" + (f"–Q{qs[-1]}" if len(qs) > 1 else "")
     out = {"source": f"ELEC Form R-3 quarterly reports, {period}", "period": period, "key": KEY,
-           "committees": committees, "entities": list(entities.values()),
+           "committees": committees, "entities": list(entities.values()) + leg_entities, "legislative": leg,
            "contributions": contributions, "expenditures": expenditures}
     json.dump(out, open("data/site_data.json", "w"), separators=(",", ":"))
     # mapping review file
@@ -121,7 +224,8 @@ def main():
     by = {}
     for x in expenditures:
         by[x["code"]] = by.get(x["code"], 0) + x["amount"]
-    print(len(entities), "accounts,", len(contributions), "contributions,", len(expenditures), "expenditures")
+    print("county:", len(entities), "accounts,", county_c, "contributions,", county_e, "expenditures")
+    print("legislative:", len(leg_entities), "accounts,", len(contributions) - county_c, "contributions,", len(expenditures) - county_e, "expenditures")
     for k, v in sorted(by.items(), key=lambda kv: -kv[1]):
         print(f"  {KEY[k]:<28}${v:>14,.2f}")
 

@@ -14,3 +14,10 @@ geo/*.cpg
 geo/*.xml
 __pycache__/
 .DS_Store
+# scraped PDFs include donor home addresses; they stay local (the Q1-Q2 county set was published earlier)
+reports/county/*.pdf
+reports/legislative/
+reports/*/ocr/
+.build/
+# parsed reports, also with addresses
+data/legislative.json

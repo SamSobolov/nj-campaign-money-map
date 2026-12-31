@@ -7,6 +7,8 @@ An interactive map of New Jersey political party fundraising and spending, built
 
 - Toggle **Democratic / Republican** and **Counties / Legislative Districts** at the top.
 - Counties are shaded by **cash on hand** from each committee's latest filing.
+- In the Legislative Districts view, pick a candidate; joint committee money is split evenly across its members.
+  Totals cover everything filed under the 2027 account, which for many senators starts in Q1 2024.
 - Click a county to see its committee's **contributions** (top contributors, averages, by person, by firm, every
   itemized gift) and **expenditures** (spending by bucket, vendors, every payment).
 
@@ -15,7 +17,7 @@ An interactive map of New Jersey political party fundraising and spending, built
 | Layer | Source | Period | Status |
 |---|---|---|---|
 | County party committees | ELEC Form R-3 quarterly reports | 2026 Q1–Q3 | Loaded (122 reports) |
-| Legislative districts | Candidate and joint committee reports | 2027 primary cycle | Not loaded yet |
+| Legislative districts | ELEC Form R-1 quarterly reports (candidates and joint committees) | 2027 primary accounts, through 2026 Q3 | Loaded (720 reports) |
 
 ELEC lists no quarterly reports for Warren Dem, or for Cape May GOP Q1. Filings are current as of December 30, 2026.
 
@@ -38,6 +40,11 @@ reports/county/*.pdf  ──parse_r3.py──▶  data/county.json  ──build_
 pip install pdfplumber pyshp
 python3 parse_r3.py reports/county data/county.json   # parse every R-3 PDF
 python3 check_r3.py                                   # reconcile parsed schedules against each report's cover totals
+# legislative candidates and joint committees (Form R-1), collected by the scraper
+mkdir -p .build && swiftc -O ocr_page.swift -o .build/ocr_page   # once; reads PDF pages that are pictures (macOS only)
+python3 scrape_elec.py legislative 2027 --download    # index + PDFs (kept local)
+python3 parse_legislative.py 2027                     # -> data/legislative.json (kept local)
+python3 check_reports.py data/legislative.json reports/legislative
 python3 build_data.py                                 # site data model + spending buckets
 python3 assemble.py                                   # write docs/index.html
 ```
@@ -63,7 +70,7 @@ python3 assemble.py                                   # write docs/index.html
   [`data/bucket_mapping.csv`](data/bucket_mapping.csv) and the rules in `build_data.py`. Expenses the filer left
   blank fall into "Other / Unspecified".
 - **Name merging** combines spelling variants of the same donor or vendor only within one county and party.
-- **Home addresses.** The published site data omits street addresses for individual donors and individual payees.
+- **Home addresses.** The published site data omits street addresses for individual donors and for payees whose names look like a person's. That is a name-based rule (`hide_home_addresses` in `build_data.py`) that errs toward hiding, but it can miss an unusual name.
   The original ELEC PDFs in `reports/` are public records and include them.
 
 ## Repository layout
@@ -73,6 +80,8 @@ python3 assemble.py                                   # write docs/index.html
 | `docs/index.html` | The built site (served by GitHub Pages) |
 | `src.html` | Site source: markup, styles and app code with `__GEO__` / `__DATA__` placeholders |
 | `parse_r3.py`, `check_r3.py`, `build_data.py`, `assemble.py` | Data pipeline |
+| `elec_client.py`, `scrape_elec.py` | Finds and downloads filings from ELEC's search site ([log](SCRAPER_LOG.md)) |
+| `parse_legislative.py`, `check_reports.py`, `ocr_page.swift` | Legislative reports: parse, reconcile, read picture pages |
 | `data/site_data.json` | Data the site embeds |
 | `data/bucket_mapping.csv` | Every ELEC purpose and the bucket it was assigned |
 | `reports/county/` | Source ELEC R-3 PDFs, named by ELEC filing number (the original Q1–Q2 set; later filings are on ELEC's site) |
