@@ -119,7 +119,7 @@ def legislative(contributions, expenditures):
                "asOf": f"{rs[-1]['year']}-{QDAY[rs[-1]['quarter']]}" if rs else "",
                "unitemized": round(sum(r["unitemized"] for r in rs), 2), "reports": len(rs),
                "first": f"Q{rs[0]['quarter']} {rs[0]['year']}" if rs else "",
-               "last": f"Q{rs[-1]['quarter']} {rs[-1]['year']}" if rs else "", "elecName": e["name"], "listed": len(e["reports"])}
+               "last": f"Q{rs[-1]['quarter']} {rs[-1]['year']}" if rs else "", "elecName": e["name"], "listed": len(e["reports"]), "opened": bool(set(e["allForms"]) & {"D-1", "A-1"})}
         if not joint:
             ent["candidate"], ent["office"] = person(e["name"]), title(e["office"])
         ents.append(ent)
@@ -140,15 +140,20 @@ def legislative(contributions, expenditures):
         members = [c for c in same if (c["elecName"] in want if want else re.search(rf"\b{re.escape(c['elecName'].split(',')[0])}\b", up))]
         j["members"] = [c["id"] for c in members]
         print(f"  LD {j['ld']} {j['party']} {j['name']}: {', '.join(c['candidate'] for c in members) or 'NO MEMBERS FOUND'}")
-    # keep candidates who have filed, or who share a joint committee that has
-    shared = {m for j in ents if j["type"] == "Joint" for m in j["members"]}
+    # Keep candidates who have filed, or who share a joint committee that is still filing. A closed
+    # committee proves nothing: LD 32's 2024 one named two people who never opened 2027 accounts.
+    latest = max((e["asOf"] for e in ents), default="")
+    shared = {m for j in ents if j["type"] == "Joint" and j["asOf"] == latest for m in j["members"]}
     kept = [e for e in ents if e["reports"] or e["id"] in shared]
-    none = sorted(((e["ld"], e["party"], e["candidate"]) for e in ents if e not in kept and not e["listed"]))
+    # named in the panel: opened a 2027 account (D-1 or A-1) but no quarterly yet; ELEC placeholders with no filings are left out
+    shown = {(e["ld"], e["party"], e["candidate"]) for e in kept if e["type"] == "Candidate"}
+    none = sorted({(e["ld"], e["party"], e["candidate"]) for e in ents
+                   if e["type"] == "Candidate" and e not in kept and not e["listed"] and e["opened"]} - shown)
     for e in ents:
         if e["listed"] != e["reports"]:
             print(f"  INCOMPLETE {e['elecName']}: {e['reports']} of {e['listed']} reports loaded")
     for e in kept:
-        e.pop("elecName"); e.pop("listed")
+        e.pop("elecName"); e.pop("listed"); e.pop("opened")
     rs = [(r["year"], r["quarter"]) for r in parsed["reports"]]
     return kept, {"year": parsed["year"], "through": "Q{1} {0}".format(*max(rs)) if rs else "",
                   "notFiled": [{"ld": a, "party": b, "candidate": c} for a, b, c in none]}

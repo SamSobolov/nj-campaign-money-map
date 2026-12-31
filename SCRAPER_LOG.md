@@ -49,6 +49,8 @@ What works, what doesn't, and what carries over from county to legislative to lo
 - **Bucco Q1 2024** (3809596) reports $632.63 in-kind with no Schedule 2 detail. Shown as filed.
 - **Schepisi Q2 2024** (3848374): Schedule 11 and the balance don't add up on the form. Shown as filed.
 - **Balances that don't carry over** between quarters: Gopal Q3 2024 ($6,600), Pou and Turner (small). Shown as filed.
+- **An ELEC 2027 record isn't proof of a candidacy** (2026-12-31). LD 32's Allen and Ramirez have empty 2027 records and appeared only through a joint committee that closed in April 2024. Members without their own reports now show only while the committee is still filing.
+- **2025 general accounts can keep filing in 2026** (2026-12-31). Bhalla's Q1 2026 report is under the 2025 account, so it isn't on the map. The 2025 accounts haven't been scraped.
 - `parse_legislative.py` reuses reports it has already parsed, so a quarterly refresh is quick.
 
 ## Next: local
