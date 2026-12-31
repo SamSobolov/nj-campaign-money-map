@@ -6,6 +6,7 @@ BUCKET_RULES below is the mapping to review.
 import csv, json, os, re
 
 from parse_r3 import BIZ, POLITICAL, UNION, contributor_type
+from scrape_elec import person_key
 
 KEY = {
     "M": "Mail",
@@ -97,6 +98,70 @@ def hide_home_addresses(contributions, expenditures):
     print("addresses hidden for names that look like people:", n)
 
 
+def add_rows(entity_id, reports, contributions, expenditures):
+    for r in reports:
+        for c in r["contributions"]:
+            contributions.append({"entityId": entity_id, "name": c["name"], "type": "In-kind" if c["inKind"] and c["type"] == "Business" else c["type"],
+                                  "amount": c["amount"], "date": c["date"], "employer": c["employer"], "occupation": c["occupation"],
+                                  "address": "" if c["type"] == "Individual" else c["address"], "inKind": c["inKind"], "q": r["quarter"]})
+        for x in r["expenses"]:
+            expenditures.append({"entityId": entity_id, "vendor": x["vendor"],
+                                 "address": "" if contributor_type(x["vendor"], "", "") == "Individual" else x["address"],
+                                 "amount": x["amount"], "date": x["date"], "purpose": x["purpose"],
+                                 "code": bucket(x["purpose"], x["schedule"]), "schedule": x["schedule"], "q": r["quarter"]})
+
+
+def figures(accounts):
+    """Header figures for one or more ELEC accounts, each a date-ordered list of reports."""
+    rs = sorted((r for a in accounts for r in a), key=lambda r: (r["year"], r["quarter"]))
+    label = lambda r: f"Q{r['quarter']} {r['year']}"
+    return {"cashOnHand": round(sum(a[-1]["closing"] for a in accounts), 2),
+            "asOf": f"{rs[-1]['year']}-{QDAY[rs[-1]['quarter']]}" if rs else "",
+            "unitemized": round(sum(r["unitemized"] for r in rs), 2), "reports": len(rs),
+            "first": label(rs[0]) if rs else "", "last": label(rs[-1]) if rs else ""}
+
+
+def carryover(people, reports, prior, contributions, expenditures):
+    """2026 quarterlies that current candidates still file under their last campaign's account. Kept as separate
+    entries: that money can move into the 2027 account, so adding the two together could count it twice."""
+    path = f"data/elec_index_carryover_{prior}.json"
+    if not os.path.exists(path):
+        return []
+    index = [e for e in json.load(open(path))["entities"]
+             if any(r["year"] > prior and (r["opening"] or r["receipts"] or r["closing"]) for r in reports.get(e["entityId"], []))]
+    rs = lambda e: sorted((r for r in reports[e["entityId"]] if r["year"] > prior), key=lambda r: (r["year"], r["quarter"]))
+    out, own = [], {}
+    for e in index:
+        if "JOINT" not in e["office"]:
+            own.setdefault(person_key(e), []).append(e)
+    joints = [e for e in index if "JOINT" in e["office"]]
+    entry = {}
+    for p in people:
+        k = person_key({"name": p["elecName"], "party": p["party"], "location": str(p["ld"])})
+        mine = own.get(k, [])
+        shared = [j for j in joints if int(re.match(r"\s*(\d+)", j["location"]).group(1)) == p["ld"] and j["party"][0] == p["party"]
+                  and re.search(rf"\b{re.escape(p['elecName'].split(',')[0])}\b", j["name"].upper())]
+        if k in entry or not (mine or shared):
+            continue
+        accounts = [rs(e) for e in mine]
+        ent = {"id": p["id"] + f"-{prior}", "type": "Candidate", "prior": prior, "party": p["party"], "ld": p["ld"], "county": "",
+               "name": title(accounts[-1][-1]["committee"]) if accounts else "", "candidate": p["candidate"], "office": p["office"], **figures(accounts)}
+        entry[k] = ent; out.append(ent)
+        for a in accounts:
+            add_rows(ent["id"], a, contributions, expenditures)
+        for j in shared:
+            j.setdefault("members", []).append(ent["id"])
+    for j in joints:
+        if j.get("members"):
+            a = rs(j)
+            names = re.split(r"\s+(?:&|AND)\s+", re.sub(r"\s+", " ", j["name"]).upper())
+            assert len(names) == 2, f"check how many members {j['name']} has"
+            out.append({"id": f"LD-{j['entityId']}", "type": "Joint", "prior": prior, "party": j["party"][0], "ld": int(re.match(r"\s*(\d+)", j["location"]).group(1)),
+                        "county": "", "name": title(re.sub(r"\s+", " ", j["name"])), "members": j["members"], "of": len(names), **figures([a])})
+            add_rows(f"LD-{j['entityId']}", a, contributions, expenditures)
+    return out
+
+
 def legislative(contributions, expenditures):
     """Candidate and joint committee accounts for the Legislative Districts layer."""
     if not os.path.exists("data/legislative.json"):
@@ -123,16 +188,7 @@ def legislative(contributions, expenditures):
         if not joint:
             ent["candidate"], ent["office"] = person(e["name"]), title(e["office"])
         ents.append(ent)
-        for r in rs:
-            for c in r["contributions"]:
-                contributions.append({"entityId": ent["id"], "name": c["name"], "type": "In-kind" if c["inKind"] and c["type"] == "Business" else c["type"],
-                                      "amount": c["amount"], "date": c["date"], "employer": c["employer"], "occupation": c["occupation"],
-                                      "address": "" if c["type"] == "Individual" else c["address"], "inKind": c["inKind"], "q": r["quarter"]})
-            for x in r["expenses"]:
-                expenditures.append({"entityId": ent["id"], "vendor": x["vendor"],
-                                     "address": "" if contributor_type(x["vendor"], "", "") == "Individual" else x["address"],
-                                     "amount": x["amount"], "date": x["date"], "purpose": x["purpose"],
-                                     "code": bucket(x["purpose"], x["schedule"]), "schedule": x["schedule"], "q": r["quarter"]})
+        add_rows(ent["id"], rs, contributions, expenditures)
     for j in (e for e in ents if e["type"] == "Joint"):
         same = [c for c in ents if c["type"] == "Candidate" and (c["ld"], c["party"]) == (j["ld"], j["party"])]
         want = JOINT_MEMBERS.get(j["elecName"])
@@ -152,8 +208,12 @@ def legislative(contributions, expenditures):
     for e in ents:
         if e["listed"] != e["reports"]:
             print(f"  INCOMPLETE {e['elecName']}: {e['reports']} of {e['listed']} reports loaded")
+    people = [e for e in ents if e["type"] == "Candidate" and (e in kept or e["opened"])]
+    people.sort(key=lambda e: -e["reports"])         # one entry per person, from their active 2027 record
+    prior = carryover(people, reports, parsed["year"] - 2, contributions, expenditures)
     for e in kept:
         e.pop("elecName"); e.pop("listed"); e.pop("opened")
+    kept += prior
     rs = [(r["year"], r["quarter"]) for r in parsed["reports"]]
     return kept, {"year": parsed["year"], "through": "Q{1} {0}".format(*max(rs)) if rs else "",
                   "notFiled": [{"ld": a, "party": b, "candidate": c} for a, b, c in none]}

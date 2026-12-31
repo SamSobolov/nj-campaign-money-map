@@ -50,7 +50,10 @@ What works, what doesn't, and what carries over from county to legislative to lo
 - **Schepisi Q2 2024** (3848374): Schedule 11 and the balance don't add up on the form. Shown as filed.
 - **Balances that don't carry over** between quarters: Gopal Q3 2024 ($6,600), Pou and Turner (small). Shown as filed.
 - **An ELEC 2027 record isn't proof of a candidacy** (2026-12-31). LD 32's Allen and Ramirez have empty 2027 records and appeared only through a joint committee that closed in April 2024. Members without their own reports now show only while the committee is still filing.
-- **2025 general accounts can keep filing in 2026** (2026-12-31). Bhalla's Q1 2026 report is under the 2025 account, so it isn't on the map. The 2025 accounts haven't been scraped.
+- **2025 accounts can keep filing in 2026** (added 2026-12-31). `python3 scrape_elec.py carryover 2025` finds them for people with a 2027 record: 266 accounts checked, 64 reports downloaded, 54 of them for 2026, 63 of 64 reconcile. They are listed as `R-1` with period 4 and up; only the PDF says which quarter it is.
+- **Never add a 2025 account to the same person's 2027 account.** Balances move between them (Barlas and others emptied theirs in 2026), so they are separate entries and only current balances shade the map.
+- **Rowan Q2 2026** (3944854): the form lists one bank account ($11,154.37) against an $81,704.37 balance. Shown as filed.
+- **Not covered:** 2025 nominees with no 2027 record, including some sitting members.
 - `parse_legislative.py` reuses reports it has already parsed, so a quarterly refresh is quick.
 
 ## Next: local

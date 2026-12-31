@@ -1,0 +1,4322 @@
+{
+ "generated": "2026-12-31T00:53:58",
+ "entities": [
+  {
+   "entityId": "476744",
+   "name": "WIMBERLY, BENJIE",
+   "location": "35TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE SENATE",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-04-16",
+     "docId": "3928372"
+    },
+    {
+     "form": "R-1",
+     "period": 5,
+     "amendment": 2,
+     "received": "2026-10-15",
+     "docId": "3960424"
+    },
+    {
+     "form": "R-1",
+     "period": 6,
+     "amendment": 0,
+     "received": "2026-10-15",
+     "docId": "3960691"
+    }
+   ]
+  },
+  {
+   "entityId": "461214",
+   "name": "WIMBERLY, BENJIE E",
+   "location": "35TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE SENATE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "471408",
+   "name": "ABDELAZIZ, ALAA",
+   "location": "35TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 4,
+     "amendment": 1,
+     "received": "2026-01-12",
+     "docId": "3914541"
+    }
+   ]
+  },
+  {
+   "entityId": "475702",
+   "name": "ABDELAZIZ, ALAA",
+   "location": "35TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "D-1",
+    "R-1"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-04-15",
+     "docId": "3927950"
+    }
+   ]
+  },
+  {
+   "entityId": "459683",
+   "name": "ALLEN, JOHN",
+   "location": "32ND LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "470865",
+   "name": "ANGELOZZI, ANTHONY",
+   "location": " 8TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474353",
+   "name": "ANGELOZZI, ANTHONY",
+   "location": " 8TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474504",
+   "name": "AZZARITI, JOHN V JR",
+   "location": "39TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "459261",
+   "name": "AZZARITI, JOHN V JR",
+   "location": "39TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "459276",
+   "name": "BAGOLIE, ROSAURA",
+   "location": "27TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474076",
+   "name": "BAGOLIE, ROSAURA",
+   "location": "27TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "459539",
+   "name": "BAILEY, DAVE JR",
+   "location": " 3RD LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "475572",
+   "name": "BAILEY, DAVE JR",
+   "location": " 3RD LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "454553",
+   "name": "BARLAS, AL",
+   "location": "40TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "476754",
+   "name": "BARLAS, AL",
+   "location": "40TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "R-1"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-04-15",
+     "docId": "3928019"
+    },
+    {
+     "form": "R-1",
+     "period": 5,
+     "amendment": 0,
+     "received": "2026-07-07",
+     "docId": "3942633"
+    },
+    {
+     "form": "R-1",
+     "period": 6,
+     "amendment": 0,
+     "received": "2026-08-06",
+     "docId": "3946308"
+    }
+   ]
+  },
+  {
+   "entityId": "458984",
+   "name": "BARRANCO, CHRISTIAN",
+   "location": "25TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474360",
+   "name": "BARRANCO, CHRISTIAN",
+   "location": "25TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "459021",
+   "name": "BERGEN, BRIAN",
+   "location": "26TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474678",
+   "name": "BERGEN, BRIAN",
+   "location": "26TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "476735",
+   "name": "BHALLA, RAVI",
+   "location": "32ND LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "R-1"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-04-16",
+     "docId": "3928423"
+    }
+   ]
+  },
+  {
+   "entityId": "470888",
+   "name": "BHALLA, RAVI S",
+   "location": "32ND LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "DX",
+    "PFD-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "466260",
+   "name": "BRENNAN, KATIE",
+   "location": "32ND LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "COS",
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "476734",
+   "name": "BRENNAN, KATIE",
+   "location": "32ND LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "460813",
+   "name": "CALABRESE, CLINTON",
+   "location": "36TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "DX",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474041",
+   "name": "CALABRESE, CLINTON",
+   "location": "36TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "DX",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "449348",
+   "name": "CAPUTO, RALPH R",
+   "location": "34TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "RQ-2022",
+    "RQ-2023",
+    "RQ-2024",
+    "RQ-2025"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "454565",
+   "name": "CARTER, LINDA",
+   "location": "22ND LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "473973",
+   "name": "CARTER, LINDA",
+   "location": "22ND LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "459058",
+   "name": "CITRON, GUY",
+   "location": "23RD LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "473832",
+   "name": "CITRON, GUY",
+   "location": "23RD LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "DX",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474375",
+   "name": "CLIFTON, ROBERT",
+   "location": "12TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "460145",
+   "name": "CLIFTON, ROBERT",
+   "location": "12TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474307",
+   "name": "COLLAZOS-GILL, ALIXON",
+   "location": "27TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "461611",
+   "name": "COLLAZOS-GILL, ALIXON",
+   "location": "27TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "471843",
+   "name": "CORLEY, JASON M",
+   "location": "13TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "A-1",
+    "D-1",
+    "PFD-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "473935",
+   "name": "CORLEY, JASON M SR",
+   "location": "13TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "A-1",
+    "C-1",
+    "D-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "459061",
+   "name": "COUGHLIN, CRAIG",
+   "location": "19TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "473963",
+   "name": "COUGHLIN, CRAIG",
+   "location": "19TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "476456",
+   "name": "DANIELSEN, JOE",
+   "location": "17TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "D-1",
+    "R-1"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-07-16",
+     "docId": "3945018"
+    }
+   ]
+  },
+  {
+   "entityId": "459595",
+   "name": "DANIELSEN, JOSEPH",
+   "location": "17TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "454563",
+   "name": "DEANGELO, WAYNE P",
+   "location": "14TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "473936",
+   "name": "DEANGELO, WAYNE P",
+   "location": "14TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "476753",
+   "name": "DEPHILLIPS, CHRISTOPHER",
+   "location": "40TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-04-15",
+     "docId": "3928351"
+    },
+    {
+     "form": "R-1",
+     "period": 5,
+     "amendment": 0,
+     "received": "2026-07-15",
+     "docId": "3944747"
+    }
+   ]
+  },
+  {
+   "entityId": "466384",
+   "name": "DEPHILLIPS, CHRISTOPHER P",
+   "location": "40TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "458983",
+   "name": "DIMAIO, JOHN",
+   "location": "23RD LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474361",
+   "name": "DIMAIO, JOHN",
+   "location": "23RD LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474066",
+   "name": "DONLON, MARGIE",
+   "location": "11TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "459583",
+   "name": "DONLON, MARGIE",
+   "location": "11TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "461447",
+   "name": "DRULIS, MITCHELLE",
+   "location": "16TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474302",
+   "name": "DRULIS, MITCHELLE",
+   "location": "16TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474337",
+   "name": "DUNN, AURA",
+   "location": "25TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "458988",
+   "name": "DUNN, AURA K",
+   "location": "25TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "476455",
+   "name": "EGAN, KEVIN",
+   "location": "17TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-04-16",
+     "docId": "3928389"
+    },
+    {
+     "form": "R-1",
+     "period": 5,
+     "amendment": 0,
+     "received": "2026-07-06",
+     "docId": "3942359"
+    },
+    {
+     "form": "R-1",
+     "period": 6,
+     "amendment": 2,
+     "received": "2026-12-22",
+     "docId": "3971290"
+    }
+   ]
+  },
+  {
+   "entityId": "457294",
+   "name": "EGAN, KEVIN P",
+   "location": "17TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474365",
+   "name": "FANTASIA, DAWN",
+   "location": "24TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "460883",
+   "name": "FANTASIA, DAWN",
+   "location": "24TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474382",
+   "name": "FLYNN, VICTORIA",
+   "location": "13TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "458992",
+   "name": "FLYNN, VICTORIA",
+   "location": "13TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474301",
+   "name": "FREIMAN, ROY",
+   "location": "16TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "461606",
+   "name": "FREIMAN, ROY D",
+   "location": "16TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474582",
+   "name": "GREENWALD, LOUIS",
+   "location": " 6TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "454566",
+   "name": "GREENWALD, LOUIS",
+   "location": " 6TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "473843",
+   "name": "GUARDIAN, DON",
+   "location": " 2ND LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-23",
+     "docId": "3916590"
+    }
+   ]
+  },
+  {
+   "entityId": "454545",
+   "name": "GUARDIAN, DON",
+   "location": " 2ND LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2023",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "461367",
+   "name": "HAIDER, SHAMA",
+   "location": "37TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "475431",
+   "name": "HAIDER, SHAMA",
+   "location": "37TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474330",
+   "name": "HUTCHISON, DAN",
+   "location": " 4TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "454602",
+   "name": "HUTCHISON, DAN",
+   "location": " 4TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "460256",
+   "name": "INGANAMORT, MICHAEL",
+   "location": "24TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "476705",
+   "name": "INGANAMORT, MICHAEL",
+   "location": "24TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "475150",
+   "name": "KANE, MELINDA",
+   "location": " 6TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "471163",
+   "name": "KANE, MELINDA",
+   "location": " 6TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474309",
+   "name": "KANITRA, PAUL",
+   "location": "10TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-29",
+     "docId": "3916808"
+    }
+   ]
+  },
+  {
+   "entityId": "459047",
+   "name": "KANITRA, PAUL",
+   "location": "10TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 4,
+     "amendment": 0,
+     "received": "2025-07-03",
+     "docId": "3878546"
+    }
+   ]
+  },
+  {
+   "entityId": "474045",
+   "name": "KARABINCHAK, ROBERT",
+   "location": "18TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "DX",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "454605",
+   "name": "KARABINCHAK, ROBERT J",
+   "location": "18TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "DX",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "454619",
+   "name": "KATZ, ANDREA",
+   "location": " 8TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474352",
+   "name": "KATZ, ANDREA",
+   "location": " 8TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474677",
+   "name": "KEAN, SEAN",
+   "location": "30TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "DX",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "459023",
+   "name": "KEAN, SEAN",
+   "location": "30TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "DX",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "473975",
+   "name": "KEARNEY, VINCENT",
+   "location": "21ST LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "471690",
+   "name": "KEARNEY, VINCENT M",
+   "location": "21ST LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "460821",
+   "name": "KENNEDY, JAMES",
+   "location": "22ND LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "473972",
+   "name": "KENNEDY, JAMES",
+   "location": "22ND LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "D-1",
+    "R-1"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-04-15",
+     "docId": "3928362"
+    },
+    {
+     "form": "R-1",
+     "period": 5,
+     "amendment": 1,
+     "received": "2026-10-15",
+     "docId": "3960533"
+    },
+    {
+     "form": "R-1",
+     "period": 6,
+     "amendment": 0,
+     "received": "2026-10-15",
+     "docId": "3960595"
+    }
+   ]
+  },
+  {
+   "entityId": "473971",
+   "name": "LOPEZ, YVONNE",
+   "location": "19TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "460815",
+   "name": "LOPEZ, YVONNE",
+   "location": "19TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "DX",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "466267",
+   "name": "MACURDY, ANDREW",
+   "location": "21ST LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474314",
+   "name": "MACURDY, ANDREW",
+   "location": "21ST LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-04-15",
+     "docId": "3928139"
+    }
+   ]
+  },
+  {
+   "entityId": "446401",
+   "name": "MAREK, WAYNE B",
+   "location": "26TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "RDE"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "476274",
+   "name": "MCCLELLAN, ANTWAN",
+   "location": " 1ST LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [],
+   "reports": []
+  },
+  {
+   "entityId": "461599",
+   "name": "MCCLELLAN, ANTWAN",
+   "location": " 1ST LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "PFD-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "461748",
+   "name": "MCCOY, TENNILLE",
+   "location": "14TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "476451",
+   "name": "MCCOY, TENNILLE",
+   "location": "14TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "459046",
+   "name": "MCGUCKIN, GREGORY P",
+   "location": "10TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474310",
+   "name": "MCGUCKIN, GREGORY P",
+   "location": "10TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-29",
+     "docId": "3916809"
+    }
+   ]
+  },
+  {
+   "entityId": "474331",
+   "name": "MILLER, CODY",
+   "location": " 4TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "454603",
+   "name": "MILLER, CODY D",
+   "location": " 4TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "475012",
+   "name": "MOEN, WILLIAM",
+   "location": " 5TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "458998",
+   "name": "MOEN, WILLIAM F JR",
+   "location": " 5TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474311",
+   "name": "MORALES, CARMEN",
+   "location": "34TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "459383",
+   "name": "MORALES, CARMEN",
+   "location": "34TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "461373",
+   "name": "MURPHY, CAROL A",
+   "location": " 7TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "475008",
+   "name": "MURPHY, CAROL A",
+   "location": " 7TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474680",
+   "name": "MYHRE, GREG",
+   "location": " 9TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "459020",
+   "name": "MYHRE, GREG",
+   "location": " 9TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "476709",
+   "name": "ONYEMA, CHIGOZIE",
+   "location": "28TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-04-17",
+     "docId": "3928675"
+    }
+   ]
+  },
+  {
+   "entityId": "471742",
+   "name": "ONYEMA, CHIGOZIE",
+   "location": "28TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "461716",
+   "name": "PARK, ELLEN J",
+   "location": "37TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "475432",
+   "name": "PARK, ELLEN J",
+   "location": "37TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "470944",
+   "name": "PAYNE, CATHERINE",
+   "location": "16TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "473976",
+   "name": "PAYNE, CATHERINE",
+   "location": "16TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-03-30",
+     "docId": "3923281"
+    }
+   ]
+  },
+  {
+   "entityId": "459584",
+   "name": "PETERPAUL, LUANNE",
+   "location": "11TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474067",
+   "name": "PETERPAUL, LUANNE",
+   "location": "11TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "471734",
+   "name": "PETERSON, ERIK",
+   "location": "23RD LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "A-1",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "476106",
+   "name": "PETERSON, ERIK",
+   "location": "23RD LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "A-1",
+    "D-1",
+    "R-1"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 4,
+     "amendment": 1,
+     "received": "2026-07-16",
+     "docId": "3945025"
+    },
+    {
+     "form": "R-1",
+     "period": 5,
+     "amendment": 0,
+     "received": "2026-07-16",
+     "docId": "3945028"
+    }
+   ]
+  },
+  {
+   "entityId": "459080",
+   "name": "PINTOR MARIN, ELIANA",
+   "location": "29TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2023",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474683",
+   "name": "PINTOR-MARIN, ELIANA",
+   "location": "29TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "473833",
+   "name": "POWELL, TYLER",
+   "location": "23RD LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "DX",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "459059",
+   "name": "POWELL, TYLER",
+   "location": "23RD LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474362",
+   "name": "QUIJANO, ANNETTE",
+   "location": "20TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "DX",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "454568",
+   "name": "QUIJANO, ANNETTE",
+   "location": "20TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "DX",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "459684",
+   "name": "RAMIREZ, JESSICA",
+   "location": "32ND LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-16",
+     "docId": "3916028"
+    },
+    {
+     "form": "R-1",
+     "period": 5,
+     "amendment": 0,
+     "received": "2026-04-10",
+     "docId": "3926674"
+    },
+    {
+     "form": "R-1",
+     "period": 6,
+     "amendment": 0,
+     "received": "2026-07-07",
+     "docId": "3942616"
+    },
+    {
+     "form": "R-1",
+     "period": 7,
+     "amendment": 0,
+     "received": "2026-10-05",
+     "docId": "3950409"
+    }
+   ]
+  },
+  {
+   "entityId": "476454",
+   "name": "REYNOLDS-JACKSON, VERLINA",
+   "location": "15TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "D-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "461713",
+   "name": "REYNOLDS-JACKSON, VERLINA",
+   "location": "15TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "PFD-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "476460",
+   "name": "RODRIGUEZ, ED",
+   "location": "20TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "470823",
+   "name": "RODRIGUEZ, EDUARDO J",
+   "location": "20TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "461470",
+   "name": "RODRIGUEZ, GABRIEL",
+   "location": "33RD LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "475010",
+   "name": "RODRIGUEZ, GABRIEL",
+   "location": "33RD LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "D-1",
+    "R-1"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-08-19",
+     "docId": "3946877"
+    }
+   ]
+  },
+  {
+   "entityId": "476276",
+   "name": "ROWAN, MAUREEN",
+   "location": " 2ND LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "D-1",
+    "R-1"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 5,
+     "amendment": 0,
+     "received": "2026-07-15",
+     "docId": "3944854"
+    }
+   ]
+  },
+  {
+   "entityId": "471521",
+   "name": "ROWAN, MAUREEN",
+   "location": " 2ND LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "PFD-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "459019",
+   "name": "RUMPF, BRIAN",
+   "location": " 9TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474679",
+   "name": "RUMPF, BRIAN",
+   "location": " 9TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "476722",
+   "name": "SAMPSON, WILLIAM",
+   "location": "31ST LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "D-1",
+    "R-1"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 4,
+     "amendment": 1,
+     "received": "2026-09-04",
+     "docId": "3948559"
+    },
+    {
+     "form": "R-1",
+     "period": 5,
+     "amendment": 1,
+     "received": "2026-09-04",
+     "docId": "3948560"
+    },
+    {
+     "form": "R-1",
+     "period": 6,
+     "amendment": 0,
+     "received": "2026-10-14",
+     "docId": "3960241"
+    }
+   ]
+  },
+  {
+   "entityId": "460257",
+   "name": "SAMPSON, WILLIAM B IV",
+   "location": "31ST LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-09-08",
+     "docId": "3948553"
+    },
+    {
+     "form": "R-1",
+     "period": 5,
+     "amendment": 0,
+     "received": "2026-09-04",
+     "docId": "3948554"
+    }
+   ]
+  },
+  {
+   "entityId": "474363",
+   "name": "SAUICKIE, ALEXANDER",
+   "location": "12TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "459269",
+   "name": "SAUICKIE, ALEXANDER",
+   "location": "12TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "460031",
+   "name": "SCHAER, GARY",
+   "location": "36TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "DX",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474890",
+   "name": "SCHAER, GARY",
+   "location": "36TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "DX",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "458991",
+   "name": "SCHARFENBERGER, GERARD",
+   "location": "13TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474381",
+   "name": "SCHARFENBERGER, GERARD",
+   "location": "13TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "476712",
+   "name": "SCHNALL, ALEXANDER",
+   "location": "30TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-04-14",
+     "docId": "3927838"
+    }
+   ]
+  },
+  {
+   "entityId": "466214",
+   "name": "SCHNALL, ALEXANDER",
+   "location": "30TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "459538",
+   "name": "SIMMONS, HEATHER",
+   "location": " 3RD LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "475571",
+   "name": "SIMMONS, HEATHER",
+   "location": " 3RD LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "461598",
+   "name": "SIMONSEN, ERIK",
+   "location": " 1ST LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "PFD-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "476273",
+   "name": "SIMONSEN, ERIK",
+   "location": " 1ST LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [],
+   "reports": []
+  },
+  {
+   "entityId": "474119",
+   "name": "SINGH, BALVIR",
+   "location": " 7TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "466293",
+   "name": "SINGH, BALVIR",
+   "location": " 7TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "458999",
+   "name": "SPEARMAN, WILLIAM",
+   "location": " 5TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "475013",
+   "name": "SPEARMAN, WILLIAM",
+   "location": " 5TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "476710",
+   "name": "SPEIGHT, SHANIQUE",
+   "location": "29TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "D-1",
+    "R-1"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-06-29",
+     "docId": "3939161"
+    },
+    {
+     "form": "R-1",
+     "period": 5,
+     "amendment": 0,
+     "received": "2026-08-04",
+     "docId": "3946164"
+    }
+   ]
+  },
+  {
+   "entityId": "466359",
+   "name": "SPEIGHT, SHANIQUE",
+   "location": "29TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "473970",
+   "name": "STANLEY, STERLEY",
+   "location": "18TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "454618",
+   "name": "STANLEY, STERLEY",
+   "location": "18TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "471206",
+   "name": "STEWART, KENYATTA",
+   "location": "35TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "475086",
+   "name": "STEWART, KENYATTA",
+   "location": "35TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "461366",
+   "name": "SWAIN, LISA",
+   "location": "38TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474304",
+   "name": "SWAIN, LISA",
+   "location": "38TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "471365",
+   "name": "SWEENEY, MARISA",
+   "location": "25TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "PFD-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474104",
+   "name": "SWEENEY, MARISA",
+   "location": "25TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "A-1",
+    "D-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "454546",
+   "name": "SWIFT, CLAIRE",
+   "location": " 2ND LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2023",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "473844",
+   "name": "SWIFT, CLAIRE",
+   "location": " 2ND LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-02-04",
+     "docId": "3917163"
+    }
+   ]
+  },
+  {
+   "entityId": "461612",
+   "name": "TULLY, PETER C",
+   "location": "38TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474305",
+   "name": "TULLY, PETER C",
+   "location": "38TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474118",
+   "name": "VENEZIA, MICHAEL",
+   "location": "34TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "459537",
+   "name": "VENEZIA, MICHAEL",
+   "location": "34TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "459704",
+   "name": "VERRELLI, ANTHONY",
+   "location": "15TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "DX",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474127",
+   "name": "VERRELLI, ANTHONY",
+   "location": "15TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "DX",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "471309",
+   "name": "WALKER, JERRY",
+   "location": "31ST LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "PFD-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "476723",
+   "name": "WALKER, JERRY",
+   "location": "31ST LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "476707",
+   "name": "WEBBER, JAY",
+   "location": "26TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "461144",
+   "name": "WEBBER, JAY",
+   "location": "26TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1",
+    "PFD-1",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "459026",
+   "name": "WILKES, BARRY",
+   "location": "38TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "DX",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "473769",
+   "name": "WILKES, BARRY C",
+   "location": "38TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "STATE ASSEMBLY",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-1",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "472252",
+   "name": "ABENE & ENGLESE DISTRICT 39 DEMOCRATS",
+   "location": "39TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "A-2",
+    "C-1",
+    "D-2"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "473567",
+   "name": "ACOSTA & SCHULMAN ACOSTA SCHULMAN FOR 31 ASSEMBLY",
+   "location": "31ST LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "A-2",
+    "D-2"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "481871",
+   "name": "ACOSTA & SCHUMAN",
+   "location": "31ST LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "GENERAL",
+   "allForms": [
+    "A-2",
+    "C-1",
+    "D-2"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "466354",
+   "name": "AURIEMMA & AURIEMMA FOR LD 36",
+   "location": "36TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "A-2",
+    "C-1",
+    "D-2"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "473218",
+   "name": "AUTH & AZZARITI FOR ASSEMBLY",
+   "location": "39TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 4,
+     "amendment": 0,
+     "received": "2025-10-06",
+     "docId": "3892088"
+    }
+   ]
+  },
+  {
+   "entityId": "481749",
+   "name": "AUTH & AZZARITI FOR ASSEMBLY",
+   "location": "39TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 4,
+     "amendment": 2,
+     "received": "2026-05-18",
+     "docId": "3934619"
+    }
+   ]
+  },
+  {
+   "entityId": "481870",
+   "name": "BISHOP & PATEL",
+   "location": "32ND LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "GENERAL",
+   "allForms": [
+    "A-2",
+    "C-1",
+    "D-2"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "473566",
+   "name": "BISHOP & PATEL BISHOP PATEL FOR 32 ASSEMBLY",
+   "location": "32ND LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "A-2",
+    "C-1",
+    "D-2"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "473220",
+   "name": "BONANNO & WEEKS",
+   "location": " 2ND LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "509458",
+   "name": "BONOMO & ROBINSON",
+   "location": "38TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [],
+   "reports": []
+  },
+  {
+   "entityId": "481858",
+   "name": "BRANGAN & SYKES",
+   "location": " 6TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "472301",
+   "name": "BRANGAN & SYKES FOR ASSEMBLY",
+   "location": " 6TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "A-2",
+    "C-1",
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "481879",
+   "name": "BRENNAN & BHALLA",
+   "location": "32ND LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "GENERAL",
+   "allForms": [
+    "R-1"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-04-16",
+     "docId": "3928429"
+    }
+   ]
+  },
+  {
+   "entityId": "471678",
+   "name": "BRENNAN & BHALLA",
+   "location": "32ND LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "459060",
+   "name": "CITRON & POWELL LD 23 DEMOCRATS",
+   "location": "23RD LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-2",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "473834",
+   "name": "CITRON & POWELL LD 32 DEMOCRATS",
+   "location": "23RD LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "DX",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474823",
+   "name": "COLON & GARCIA  FOR ASSEMBLY",
+   "location": "19TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "475176",
+   "name": "COUGHLIN & LOPEZ 19TH DISTRICT DEMOCRATS",
+   "location": "19TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-04-15",
+     "docId": "3928249"
+    },
+    {
+     "form": "R-1",
+     "period": 5,
+     "amendment": 0,
+     "received": "2026-07-15",
+     "docId": "3944777"
+    }
+   ]
+  },
+  {
+   "entityId": "473238",
+   "name": "COUGHLIN & LOPEZ 19TH DISTRICT DEMOCRATS",
+   "location": "19TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "473568",
+   "name": "DEPICE & VALDES DEPICE VALDES FOR 33 ASSEMBLY",
+   "location": "33RD LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "A-2",
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "481886",
+   "name": "DEPICE & VALDES FOR 33 ASSEMBLY",
+   "location": "33RD LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "481278",
+   "name": "DILLON & JOHNSON CTE FOR ASSEMBLY",
+   "location": " 7TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "GENERAL",
+   "allForms": [
+    "A-2",
+    "C-1",
+    "D-2"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "472228",
+   "name": "DILLON & JOHNSON FOR ASSEMBLY",
+   "location": " 7TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "A-2",
+    "D-2"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "472232",
+   "name": "DITZEL & GONZALEZ",
+   "location": " 5TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "A-2",
+    "C-1",
+    "D-2"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474357",
+   "name": "DITZEL & GONZALEZ FOR LD5 ASSEMBLY",
+   "location": " 5TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "A-2",
+    "C-1",
+    "D-2"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474068",
+   "name": "DONLON & PETERPAUL",
+   "location": "11TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-04-15",
+     "docId": "3928329"
+    },
+    {
+     "form": "R-1",
+     "period": 5,
+     "amendment": 0,
+     "received": "2026-07-15",
+     "docId": "3944757"
+    },
+    {
+     "form": "R-1",
+     "period": 6,
+     "amendment": 0,
+     "received": "2026-10-15",
+     "docId": "3960668"
+    }
+   ]
+  },
+  {
+   "entityId": "459585",
+   "name": "DONLON & PETERPAUL FOR LD 11",
+   "location": "11TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "471828",
+   "name": "ESPOSITO & MCMANUS FOR ASSEMBLY",
+   "location": " 4TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "GENERAL",
+   "allForms": [
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "471967",
+   "name": "ESPOSITO & MCMANUS FOR ASSEMBLY",
+   "location": " 4TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "473529",
+   "name": "FABRIZIO & CAULDER",
+   "location": "22ND LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "A-2",
+    "C-1",
+    "D-2"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "473229",
+   "name": "FILIPPELLI PEREZ-MUNOZ & MARCADO-DURAN NJ-35 REPUBLICANS",
+   "location": "35TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "476466",
+   "name": "FILIPPELLI PEREZ-MUNOZ & MERCADO-DURAN NJ 35 REPUBLICANS",
+   "location": "35TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "GENERAL",
+   "allForms": [
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "473695",
+   "name": "FLYNN & STILLWELL FOR ASSEMBLY",
+   "location": "14TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "A-2",
+    "C-1",
+    "D-2"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "481875",
+   "name": "FLYNN & STILLWELL FOR ASSEMBLY",
+   "location": "14TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "R-1"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-29",
+     "docId": "3916830"
+    }
+   ]
+  },
+  {
+   "entityId": "471173",
+   "name": "FONSECA & PU",
+   "location": "32ND LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-2",
+    "R-1"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 4,
+     "amendment": 0,
+     "received": "2025-10-23",
+     "docId": "3896657"
+    }
+   ]
+  },
+  {
+   "entityId": "461607",
+   "name": "FREIMAN & DRULIS",
+   "location": "16TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474303",
+   "name": "FREIMAN & DRULIS 16TH DISTRICT DEMOCRATS",
+   "location": "16TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "454547",
+   "name": "GUARDIAN & SWIFT",
+   "location": " 2ND LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1",
+    "RQ-2023",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "473845",
+   "name": "GUARDIAN & SWIFT FOR ASSEMBLY",
+   "location": " 2ND LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-03-19",
+     "docId": "3922847"
+    }
+   ]
+  },
+  {
+   "entityId": "475433",
+   "name": "HAIDER & PARK FOR ASSEMBLY",
+   "location": "37TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "GENERAL",
+   "allForms": [
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "473674",
+   "name": "HAIDER & PARK FOR ASSEMBLY",
+   "location": "37TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "471602",
+   "name": "HECTOR & ALONSO FOR ASSEMBLY",
+   "location": "33RD LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "C-1",
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "471741",
+   "name": "HOLLOWAY & RYAN FOR ASSEMBLY",
+   "location": " 6TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "471413",
+   "name": "HUTCHISON & MILLER",
+   "location": " 4TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474332",
+   "name": "HUTCHISON & MILLER FOR ASSEMBLY",
+   "location": " 4TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-02-12",
+     "docId": "3917845"
+    }
+   ]
+  },
+  {
+   "entityId": "473369",
+   "name": "KAISER & WILKES",
+   "location": "38TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "473777",
+   "name": "KAISER & WILKES FOR STATE ASSEMBLY",
+   "location": "38TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "471348",
+   "name": "KARABINCHAK & STANLEY",
+   "location": "18TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474065",
+   "name": "KARABINCHAK & STANLEY",
+   "location": "18TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "471414",
+   "name": "KATZ & ANGELOZZI",
+   "location": " 8TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474354",
+   "name": "KATZ & ANGELOZZI FOR ASSEMBLY",
+   "location": " 8TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 4,
+     "amendment": 0,
+     "received": "2025-12-23",
+     "docId": "3909623"
+    }
+   ]
+  },
+  {
+   "entityId": "473974",
+   "name": "KENNEDY & CARTER",
+   "location": "22ND LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "GENERAL",
+   "allForms": [
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "460822",
+   "name": "KENNEDY & CARTER",
+   "location": "22ND LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-2",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "481829",
+   "name": "KONAWEL & MOORE FRIENDS OF K&M",
+   "location": " 3RD LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "473248",
+   "name": "KONAWEL & MOORE FRIENDS OF KM",
+   "location": " 3RD LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "A-2",
+    "C-1",
+    "D-2"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "470875",
+   "name": "LABRUNO & JIANG CTE",
+   "location": "39TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474024",
+   "name": "MEEHAN & NAVARRO",
+   "location": "37TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "A-2",
+    "C-1",
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474676",
+   "name": "MIERLARCZYK & MANCUSO",
+   "location": "26TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "GENERAL",
+   "allForms": [
+    "A-2",
+    "D-2"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "471683",
+   "name": "MORALES & VENEZIA FOR ASSEMBLY",
+   "location": "34TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474312",
+   "name": "MORALES & VENEZIA FOR ASSEMBLY",
+   "location": "34TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474098",
+   "name": "MUNOZ & MATSIKOUDIS",
+   "location": "21ST LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "471272",
+   "name": "MUSTO & DEBIASE FOR ASSEMBLY",
+   "location": "36TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "A-2",
+    "C-1",
+    "D-2"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474320",
+   "name": "MUSTO & DEBIASE FOR ASSEMBLY",
+   "location": "36TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "471621",
+   "name": "NAVARRO & MEEHAN FOR ASSEMBLY",
+   "location": "37TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "A-2",
+    "C-1",
+    "D-2"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "473546",
+   "name": "NUFRIO & DI DONATO",
+   "location": "10TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "A-2",
+    "C-1",
+    "D-2"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "466376",
+   "name": "PARK & WARBURG FOR ASSEMBLY",
+   "location": "37TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474384",
+   "name": "PYLYPCHUK & SWEENEY",
+   "location": "25TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "471366",
+   "name": "PYLYPCHUK & SWEENEY CTE",
+   "location": "25TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "471693",
+   "name": "QUIJANO & GRANADOS FOR ASSEMBLY",
+   "location": "20TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 4,
+     "amendment": 0,
+     "received": "2025-10-02",
+     "docId": "3890926"
+    }
+   ]
+  },
+  {
+   "entityId": "475011",
+   "name": "RODRIGUEZ & WAINSTEIN FOR ASSEMBLY",
+   "location": "33RD LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 4,
+     "amendment": 4,
+     "received": "2026-12-01",
+     "docId": "3970108"
+    }
+   ]
+  },
+  {
+   "entityId": "471509",
+   "name": "RODRIGUEZ & WAINSTEIN FOR ASSEMBLY",
+   "location": "33RD LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "471622",
+   "name": "RODRIGUEZ & WIMBUSH EFO",
+   "location": "20TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474681",
+   "name": "RUMPF & MHYRE",
+   "location": " 9TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "466186",
+   "name": "RUMPF & MYHRE FOR ASSEMBLY",
+   "location": " 9TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-2",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "466300",
+   "name": "RUSH & SAFFOLD",
+   "location": " 1ST LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "DX",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "471310",
+   "name": "SAMPSON & WALKER CTE",
+   "location": "31ST LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "482034",
+   "name": "SAMPSON AND WALKER",
+   "location": "31ST LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "GENERAL",
+   "allForms": [
+    "R-1"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-02-02",
+     "docId": "3917019"
+    }
+   ]
+  },
+  {
+   "entityId": "460146",
+   "name": "SAUICKIE & CLIFTON",
+   "location": "12TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-2",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474376",
+   "name": "SAUICKIE & CLIFTON",
+   "location": "12TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "GENERAL",
+   "allForms": [
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "481309",
+   "name": "SCHAER & CALABRESE DISTRICT 36 DEMOCRATS 2025",
+   "location": "36TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "GENERAL",
+   "allForms": [
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "475573",
+   "name": "SIMMONS & BAILEY FOR ASSEMBLY",
+   "location": " 3RD LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-04-16",
+     "docId": "3928393"
+    },
+    {
+     "form": "R-1",
+     "period": 5,
+     "amendment": 0,
+     "received": "2026-07-23",
+     "docId": "3945608"
+    }
+   ]
+  },
+  {
+   "entityId": "459866",
+   "name": "SIMMONS & BAILEY FOR ASSEMBLY",
+   "location": " 3RD LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "461600",
+   "name": "SIMONSEN & MCCLELLAN",
+   "location": " 1ST LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "481697",
+   "name": "SIMONSEN & MCCLELLAN FRIENDS OF",
+   "location": " 1ST LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "473978",
+   "name": "SIPOS & PAYNE",
+   "location": "16TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-03-30",
+     "docId": "3923280"
+    }
+   ]
+  },
+  {
+   "entityId": "471322",
+   "name": "SIPOS & PAYNE FOR ASSEMBLY",
+   "location": "16TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "471503",
+   "name": "STERN & HERNANDEZ-CARROLL FOR ASSEMBLY",
+   "location": "37TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-01-14",
+     "docId": "3915437"
+    },
+    {
+     "form": "R-1",
+     "period": 5,
+     "amendment": 0,
+     "received": "2026-01-14",
+     "docId": "3915438"
+    }
+   ]
+  },
+  {
+   "entityId": "474306",
+   "name": "SWAIN & TULLY",
+   "location": "38TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "461614",
+   "name": "SWAIN & TULLY FRIENDS OF LD 38",
+   "location": "38TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "72/24 HR",
+    "D-2",
+    "R-1",
+    "RQ-2024"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "470936",
+   "name": "VELEZ & CLAYBROOKS",
+   "location": "34TH LEGISLATIVE DISTRICT",
+   "party": "DEMOCRAT",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  },
+  {
+   "entityId": "474044",
+   "name": "WARDELL & FORD",
+   "location": "11TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "GENERAL",
+   "allForms": [
+    "72/24 HR",
+    "A-2",
+    "D-2",
+    "R-1"
+   ],
+   "reports": [
+    {
+     "form": "R-1",
+     "period": 4,
+     "amendment": 0,
+     "received": "2026-02-27",
+     "docId": "3919547"
+    }
+   ]
+  },
+  {
+   "entityId": "471494",
+   "name": "WARDELL & FORD FOR ASSEMBLY",
+   "location": "11TH LEGISLATIVE DISTRICT",
+   "party": "REPUBLICAN",
+   "office": "JOINT CANDIDATES CMTE",
+   "electionType": "PRIMARY",
+   "allForms": [
+    "D-2",
+    "R-1"
+   ],
+   "reports": []
+  }
+ ]
+}

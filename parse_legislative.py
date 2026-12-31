@@ -11,6 +11,7 @@ from multiprocessing import Pool
 from parse_r3 import contributor_type, parse_report
 
 FOLDER, OUT = "reports/legislative", "data/legislative.json"
+CARRYOVER = "data/elec_index_carryover_{}.json"      # older accounts still filing (scrape_elec.py carryover)
 
 
 def work(f):
@@ -22,6 +23,8 @@ def work(f):
 
 def main(year, fresh):
     index = json.load(open(f"data/elec_index_legislative_{year}.json"))["entities"]
+    if os.path.exists(CARRYOVER.format(year - 2)):
+        index += json.load(open(CARRYOVER.format(year - 2)))["entities"]
     owner = {f"{d['docId']}.pdf": (e, d) for e in index for d in e["reports"]}
     done = {}
     if os.path.exists(OUT) and not fresh:
@@ -33,7 +36,8 @@ def main(year, fresh):
             if err or not r:
                 print("FAILED", f, owner[f][0]["name"], err or "not a quarterly report"); continue
             e, d = owner[f]
-            if (r["year"], r["quarter"]) != (int(d["form"][-4:]), d["period"]):
+            # R-1 periods count reports since the election, so there only the PDF says which quarter it is
+            if d["form"].startswith("RQ-") and (r["year"], r["quarter"]) != (int(d["form"][-4:]), d["period"]):
                 print("PERIOD MISMATCH", f, e["name"], d["form"], d["period"], "PDF says", r["year"], r["quarter"], "- using ELEC's")
                 r["year"], r["quarter"] = int(d["form"][-4:]), d["period"]
             r["entityId"] = e["entityId"]

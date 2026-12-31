@@ -43,6 +43,7 @@ python3 check_r3.py                                   # reconcile parsed schedul
 # legislative candidates and joint committees (Form R-1), collected by the scraper
 mkdir -p .build && swiftc -O ocr_page.swift -o .build/ocr_page   # once; reads PDF pages that are pictures (macOS only)
 python3 scrape_elec.py legislative 2027 --download    # index + PDFs (kept local)
+python3 scrape_elec.py carryover 2025 --download      # 2026 reports still filed under 2025 accounts
 python3 parse_legislative.py 2027                     # -> data/legislative.json (kept local)
 python3 check_reports.py data/legislative.json reports/legislative
 python3 build_data.py                                 # site data model + spending buckets

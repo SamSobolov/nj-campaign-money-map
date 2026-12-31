@@ -253,6 +253,7 @@ function entitiesFor(layer, geo, party) {
 // Candidates in an LD for the switcher (individual candidates only)
 function ldCandidates(ld, party) { return entitiesFor("ld", ld, party).filter(e => e.type === "Candidate"); }
 // joint committees that include this candidate (a candidate can be in more than one)
+const jointShare = j => 1 / (j.of || j.members.length);   // j.of: true size when some members have no 2027 account
 function ldJoints(id) { return DATA.entities.filter(e => e.type === "Joint" && e.members.includes(id)); }
 
 // Rows for the current selection. Joint committee rows are split evenly across members.
@@ -266,7 +267,7 @@ function currentRows() {
   if (S.layer === "ld") {
     const cand = ENT[S.entity]; if (!cand) return out;
     add(cand, 1);
-    ldJoints(cand.id).forEach(j => add(j, 1 / j.members.length));
+    ldJoints(cand.id).forEach(j => add(j, jointShare(j)));
   } else {
     entitiesFor("county", S.geo, S.party).filter(e => S.acct === "all" || e.id === S.acct).forEach(e => add(e, 1));
     const com = DATA.committees[`${S.geo}|${S.party}`];
@@ -278,12 +279,17 @@ function currentRows() {
   return out;
 }
 
+const LD_LATEST = DATA.entities.reduce((m, e) => e.ld && e.asOf > m ? e.asOf : m, "");
 function geoCash(layer, geo, party) {
   // Map shading: cash on hand from the latest filing; null when nothing is filed for that place
   const ents = entitiesFor(layer, geo, party);
   if (!ents.length) return null;
   const com = layer === "county" && DATA.committees[`${geo}|${party}`];
-  return com ? com.cashOnHand : ents.reduce((s, e) => s + e.cashOnHand, 0);
+  if (com) return com.cashOnHand;
+  // older accounts count only while current, since their money may since have moved to a 2027 account
+  const amt = e => e.cashOnHand * (e.of ? e.members.length / e.of : 1);
+  const newest = ents.reduce((m, e) => e.asOf > m ? e.asOf : m, ""), now = ents.filter(e => !e.prior || e.asOf === LD_LATEST);
+  return (now.length ? now : ents.filter(e => e.asOf === newest)).reduce((s, e) => s + amt(e), 0);
 }
 
 /* =========================================================================
@@ -348,6 +354,8 @@ function openGeo(id) {
 }
 function closePanel() { S.geo = null; panel.hidden = true; drawMap(); }
 
+// date the balance when it isn't from the latest quarter
+function pillDate(c) { const d = [c, ...ldJoints(c.id)].reduce((m, e) => e.asOf > m ? e.asOf : m, ""); return d < LD_LATEST ? ` (${fdate(d)})` : ""; }
 function renderPanel() {
   if (!S.geo) return;
   const partyName = S.party === "D" ? "Democratic" : "Republican";
@@ -357,9 +365,9 @@ function renderPanel() {
   if (S.layer === "ld") {
     const cands = ldCandidates(S.geo, S.party);
     if (cands.length && !cands.some(c => c.id === S.entity)) S.entity = cands[0].id;
-    switcher = cands.length ? `<div class="pills" role="group" aria-label="Candidate">${cands.map(c => `<button class="pill" data-ent="${c.id}" aria-pressed="${c.id === S.entity}"><span>${esc(c.candidate.replace(/ \(LD \d+\)$/, ""))}</span><small>${esc(c.office)} · Cash on hand ${usd(c.cashOnHand + ldJoints(c.id).reduce((s, j) => s + j.cashOnHand / j.members.length, 0))}</small></button>`).join("")}</div>` : "";
+    switcher = cands.length ? `<div class="pills" role="group" aria-label="Candidate">${cands.map(c => `<button class="pill" data-ent="${c.id}" aria-pressed="${c.id === S.entity}"><span>${esc(c.candidate.replace(/ \(LD \d+\)$/, ""))}</span><small>${c.prior ? c.prior + " account" : esc(c.office)} · Cash on hand ${usd(c.cashOnHand + ldJoints(c.id).reduce((s, j) => s + j.cashOnHand * jointShare(j), 0))}${pillDate(c)}</small></button>`).join("")}</div>` : "";
     const cand = ENT[S.entity], none = (DATA.legislative?.notFiled || []).filter(x => x.ld === S.geo && x.party === S.party);
-    if (cand) note = `<div class="p-note">${cand.reports ? `${esc(cand.name)} · ${cand.reports} quarterly report${cand.reports > 1 ? "s" : ""}, ${esc(cand.reports > 1 ? cand.first + " to " + cand.last : cand.last)}` : "No quarterly reports of their own yet"}${ldJoints(cand.id).map(j => `. Includes a 1/${j.members.length} share of <b>${esc(j.name)}</b>, split evenly across its ${j.members.length} members`).join("")}.</div>`;
+    if (cand) note = `<div class="p-note">${cand.prior ? `<b>Older account.</b> 2026 reports filed under the ${cand.prior} campaign, kept apart from any 2027 money because funds can move between the two. ` : ""}${cand.reports ? `${esc(cand.name)} · ${cand.reports} quarterly report${cand.reports > 1 ? "s" : ""}, ${esc(cand.reports > 1 ? cand.first + " to " + cand.last : cand.last)}` : "No quarterly reports of their own yet"}${ldJoints(cand.id).map(j => `. Includes a 1/${j.of || j.members.length} share of <b>${esc(j.name)}</b>, split evenly across its ${j.of || j.members.length} members`).join("")}.</div>`;
     if (none.length) note += `<div class="p-note">Opened a 2027 account, no quarterly reports yet: ${none.map(x => esc(x.candidate)).join(", ")}.</div>`;
   } else if (ents.length) {
     switcher = `<div class="pills" role="group" aria-label="Account">${[{ id: "all", account: "All accounts combined" }, ...ents].map(e => `<button class="pill" data-acct="${e.id}" aria-pressed="${S.acct === e.id}"><span>${esc(e.account)}</span><small>${e.id === "all" ? ents.length + " ELEC account" + (ents.length > 1 ? "s" : "") : "Cash on hand " + usd(e.cashOnHand)}</small></button>`).join("")}</div>`;
@@ -514,7 +522,7 @@ function renderExpend(body) {
   body.innerHTML = `
     <div class="kpis" style="--cols:4">
       <div class="kpi hl"><span class="k">Cash on hand</span><span class="v">${usd(coh)}</span><span class="s">as of ${fdate(asOf)}</span></div>
-      <div class="kpi"><span class="k">Total spent</span><span class="v">${usd(total)}</span><span class="s">${S.layer === "ld" ? "2027 primary cycle to date" : "__PERIOD__"}</span></div>
+      <div class="kpi"><span class="k">Total spent</span><span class="v">${usd(total)}</span><span class="s">${S.layer === "ld" ? (ENT[S.entity]?.prior ? `2026 reports, ${ENT[S.entity].prior} account` : "2027 primary cycle to date") : "__PERIOD__"}</span></div>
       <div class="kpi"><span class="k">Expenditures</span><span class="v">${rows.length.toLocaleString()}</span><span class="s">line items</span></div>
       <div class="kpi"><span class="k">Vendors</span><span class="v">${vendors.length}</span><span class="s">after merging names</span></div>
     </div>
