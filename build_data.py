@@ -64,15 +64,12 @@ LEFT_OFF = {
     (2, "R", "Claire Swift"): "lost 2025 general",
     (13, "D", "Jason M Corley Sr"): "lost 2025 general",
     (16, "R", "Catherine Payne"): "lost 2025 general",
-    (23, "D", "Guy Citron"): "lost 2025 general",
     (23, "D", "Tyler Powell"): "lost 2025 general",
     (25, "R", "Christian E Barranco"): "lost 2025 general",
     (38, "R", "Barry C Wilkes"): "lost 2025 general",
     (16, "R", "Michael Pappas"): "lost 2023 Senate general",
     (3, "R", "Edward R Durr Jr"): "lost 2023 Senate general",
-    (26, "R", "Thomas Mastrangelo"): "lost 2023 Senate primary",
     (16, "R", "Jeffrey E Grant"): "lost 2021 Senate primary",
-    (28, "D", "Quadir Selby"): "lost 2021 Senate general",
 }
 DISPLAY_NAMES = {"POU, NELLI": "Nellie Pou"}     # misspelled in ELEC's index; her committee uses Nellie
 # joint committees whose filed name doesn't contain each member's surname as ELEC lists it

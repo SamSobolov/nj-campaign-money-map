@@ -54,7 +54,7 @@ What works, what doesn't, and what carries over from county to legislative to lo
 - **Never add a 2025 account to the same person's 2027 account.** Balances move between them (Barlas and others emptied theirs in 2026), so they are separate entries and only current balances shade the map.
 - **Rowan Q2 2026** (3944854): the form lists one bank account ($11,154.37) against an $81,704.37 balance. Shown as filed.
 - **Not covered:** 2025 nominees with no 2027 record, including some sitting members.
-- **ELEC doesn't record who lost or left office** (2026-12-31). `LEFT_OFF` in `build_data.py` lists 13 people kept off the map, each with the reason, from the state's official results. Review it after every election; some have opened 2027 accounts and may run again.
+- **ELEC doesn't record who lost or left office** (2026-12-31). `LEFT_OFF` in `build_data.py` lists 10 people kept off the map, each with the reason, from the state's official results. Review it after every election; some have opened 2027 accounts and may run again. Guy Citron, Quadir Selby and Thomas Mastrangelo were put back on 2027-01-01 because they have declared for 2027.
 - `parse_legislative.py` reuses reports it has already parsed, so a quarterly refresh is quick.
 
 ## Next: local

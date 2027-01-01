@@ -382,7 +382,7 @@ function renderPanel() {
       ${switcher}${note}
       ${has ? `<div><div class="seg" role="group" aria-label="Report side"><button data-side="c" aria-pressed="${S.side === "c"}">Contributions</button><button data-side="e" aria-pressed="${S.side === "e"}">Expenditures</button></div></div>` : ""}
     </div>
-    <div class="p-body" id="pbody">${has ? "" : `<div class="empty-state">${S.layer === "ld" ? `<b>No reports to show</b>There are no quarterly reports from current ${partyName} candidates for ${esc(title)}. People who lost their last race or moved to another office are left off.` : `<b>No filings yet</b>No ${partyName} county committee reports are in the data for ${esc(title)}.`}</div>`}</div>`;
+    <div class="p-body" id="pbody">${has ? "" : `<div class="empty-state">${S.layer === "ld" ? `<b>No reports to show</b>There are no quarterly reports from current ${partyName} candidates for ${esc(title)}. People who lost their last race or moved to another office are left off unless they have declared for 2027.` : `<b>No filings yet</b>No ${partyName} county committee reports are in the data for ${esc(title)}.`}</div>`}</div>`;
   panel.querySelector("#close").onclick = closePanel;
   panel.querySelectorAll("[data-ent]").forEach(b => b.onclick = () => { S.entity = b.dataset.ent; S.open = {}; renderPanel(); });
   panel.querySelectorAll("[data-acct]").forEach(b => b.onclick = () => { S.acct = b.dataset.acct; S.open = {}; renderPanel(); });
